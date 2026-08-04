@@ -2268,5 +2268,200 @@
   ],
   "embedding": []
 }
+,
+{
+  "id": "NCERT_MATH_12_MAT_01",
+  "chapter": "Matrices",
+  "grade": 12,
+  "description": "A matrix is a rectangular arrangement of numbers, symbols, or algebraic expressions organized into rows and columns. The order of a matrix is represented as m × n, where m is the number of rows and n is the number of columns. The order determines which matrix operations are possible.",
+  "keywords": [
+    "matrix",
+    "order of matrix",
+    "rows and columns",
+    "matrix notation",
+    "m by n matrix",
+    "types of matrices",
+    "matrix basics",
+    "matrix dimensions"
+  ],
+  "misconceptions": [
+    "Confusing rows with columns.",
+    "Writing the order as columns × rows instead of rows × columns.",
+    "Assuming matrices of different orders can always be added."
+  ],
+  "learning_objectives": [
+    "Define a matrix and its order.",
+    "Represent matrices using standard notation.",
+    "Determine the order of a given matrix."
+  ],
+  "revision_suggestions": [
+    "Practice identifying rows, columns, and matrix order.",
+    "Classify matrices by their dimensions.",
+    "Review notation used for matrices."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_MAT_02",
+  "chapter": "Matrices",
+  "grade": 12,
+  "description": "Matrix addition is defined only for matrices of the same order and is performed by adding corresponding elements. Scalar multiplication involves multiplying every element of a matrix by the same constant.",
+  "keywords": [
+    "matrix addition",
+    "scalar multiplication",
+    "same order matrices",
+    "add matrices",
+    "multiply matrix by scalar",
+    "matrix operations",
+    "corresponding elements",
+    "matrix arithmetic"
+  ],
+  "misconceptions": [
+    "Adding matrices of different orders.",
+    "Multiplying only selected elements during scalar multiplication.",
+    "Confusing scalar multiplication with matrix multiplication."
+  ],
+  "learning_objectives": [
+    "Add matrices of the same order.",
+    "Perform scalar multiplication correctly.",
+    "Recognize when matrix addition is undefined."
+  ],
+  "revision_suggestions": [
+    "Practice addition problems involving different matrix sizes.",
+    "Review scalar multiplication with positive and negative constants.",
+    "Verify matrix orders before performing operations."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_MAT_03",
+  "chapter": "Matrices",
+  "grade": 12,
+  "description": "Matrix multiplication is defined only when the number of columns of the first matrix equals the number of rows of the second matrix. Unlike ordinary multiplication, matrix multiplication is generally not commutative, meaning AB is not necessarily equal to BA.",
+  "keywords": [
+    "matrix multiplication",
+    "AB not equal BA",
+    "matrix product",
+    "matrix multiplication condition",
+    "columns equals rows",
+    "non commutative",
+    "order of multiplication",
+    "compatible matrices"
+  ],
+  "misconceptions": [
+    "Trying to multiply matrices with incompatible orders.",
+    "Assuming AB always equals BA.",
+    "Multiplying corresponding elements instead of using row-column multiplication."
+  ],
+  "learning_objectives": [
+    "Determine whether two matrices can be multiplied.",
+    "Perform matrix multiplication correctly.",
+    "Explain why matrix multiplication is generally non-commutative."
+  ],
+  "revision_suggestions": [
+    "Check matrix compatibility before multiplying.",
+    "Practice row-by-column multiplication.",
+    "Compare AB and BA using simple examples."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_12_MAT_04",
+  "chapter": "Matrices",
+  "grade": 12,
+  "description": "The transpose of a matrix is obtained by interchanging its rows and columns. If A is an m × n matrix, then its transpose Aᵀ is an n × m matrix. The transpose operation preserves addition and scalar multiplication and reverses the order of matrix multiplication.",
+  "keywords": [
+    "transpose of matrix",
+    "A transpose",
+    "rows become columns",
+    "columns become rows",
+    "matrix transpose",
+    "transpose properties",
+    "Aᵀ",
+    "transpose operation"
+  ],
+  "misconceptions": [
+    "Changing the values of matrix elements instead of only their positions.",
+    "Assuming the transpose has the same order as the original matrix.",
+    "Believing (AB)ᵀ = AᵀBᵀ instead of (AB)ᵀ = BᵀAᵀ."
+  ],
+  "learning_objectives": [
+    "Find the transpose of any matrix.",
+    "Determine the order of the transpose matrix.",
+    "Apply the basic properties of matrix transposition."
+  ],
+  "revision_suggestions": [
+    "Practice finding transposes of rectangular and square matrices.",
+    "Verify transpose properties using small matrices.",
+    "Compare a matrix with its transpose visually."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_MAT_05",
+  "chapter": "Matrices",
+  "grade": 12,
+  "description": "A square matrix is symmetric if its transpose equals the original matrix, and skew-symmetric if its transpose equals the negative of the original matrix. These special matrices have important algebraic properties and applications in higher mathematics.",
+  "keywords": [
+    "symmetric matrix",
+    "skew symmetric matrix",
+    "A transpose equals A",
+    "A transpose equals minus A",
+    "square matrix",
+    "matrix properties",
+    "transpose comparison",
+    "special matrices"
+  ],
+  "misconceptions": [
+    "Applying the definitions to non-square matrices.",
+    "Confusing symmetric and skew-symmetric matrices.",
+    "Forgetting that diagonal elements of a skew-symmetric matrix are always zero."
+  ],
+  "learning_objectives": [
+    "Identify symmetric and skew-symmetric matrices.",
+    "Verify symmetry using the transpose definition.",
+    "Distinguish between the two matrix types."
+  ],
+  "revision_suggestions": [
+    "Practice classifying square matrices as symmetric or skew-symmetric.",
+    "Review transpose properties before solving classification problems.",
+    "Observe why diagonal entries of skew-symmetric matrices are zero."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_MAT_06",
+  "chapter": "Matrices",
+  "grade": 12,
+  "description": "The identity matrix is a square matrix with ones on the principal diagonal and zeros elsewhere. The inverse of a non-singular matrix is another matrix that, when multiplied by the original matrix, produces the identity matrix. Matrix inverses are used to solve systems of linear equations and perform matrix algebra.",
+  "keywords": [
+    "identity matrix",
+    "inverse matrix",
+    "non singular matrix",
+    "matrix inverse",
+    "AI equals I",
+    "multiplicative inverse",
+    "invertible matrix",
+    "matrix equation"
+  ],
+  "misconceptions": [
+    "Assuming every square matrix has an inverse.",
+    "Confusing the inverse of a matrix with its transpose.",
+    "Thinking matrix division is performed like ordinary number division.",
+    "Ignoring the requirement that the determinant must be non-zero for an inverse to exist."
+  ],
+  "learning_objectives": [
+    "Identify the identity matrix.",
+    "Determine whether a matrix is invertible.",
+    "Understand the relationship between a matrix and its inverse."
+  ],
+  "revision_suggestions": [
+    "Verify inverses by checking whether AA⁻¹ = I.",
+    "Practice identifying singular and non-singular matrices.",
+    "Review the role of determinants in finding inverses."
+  ],
+  "embedding": []
+}
 
 ]
