@@ -963,5 +963,296 @@
   ],
   "embedding": []
 }
+,
+{
+  "id": "NCERT_MATH_11_TRIG_01",
+  "chapter": "Trigonometric Functions",
+  "grade": 11,
+  "description": "Radian measure is the standard unit for measuring angles in higher mathematics and calculus. Unlike degrees, radians are directly related to the radius and arc length of a circle, making them essential for trigonometric functions, limits, and derivatives.",
+  "keywords": [
+    "radian",
+    "degree",
+    "radian vs degree",
+    "angle measure",
+    "pi radians",
+    "convert degrees to radians",
+    "arc length",
+    "why radians"
+  ],
+  "misconceptions": [
+    "Believing degrees and radians are different types of angles rather than different units.",
+    "Using degree values directly in calculus formulas that require radians.",
+    "Confusing π radians with 180 degrees."
+  ],
+  "learning_objectives": [
+    "Convert angles between degrees and radians.",
+    "Explain why radians are preferred in calculus.",
+    "Interpret radian measure geometrically using the unit circle."
+  ],
+  "revision_suggestions": [
+    "Practice degree-radian conversion exercises.",
+    "Draw the unit circle showing common angles in both units.",
+    "Memorize frequently used radian values."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_TRIG_02",
+  "chapter": "Trigonometric Functions",
+  "grade": 11,
+  "description": "Standard trigonometric ratios are the exact values of sine, cosine, tangent, cosecant, secant, and cotangent at commonly used angles such as 0°, 30°, 45°, 60°, and 90°. These values form the basis for solving trigonometric equations and simplifying identities.",
+  "keywords": [
+    "standard angles",
+    "sin 30",
+    "cos 60",
+    "tan 45",
+    "exact values",
+    "unit circle",
+    "trigonometric ratios",
+    "memorize trig values"
+  ],
+  "misconceptions": [
+    "Memorizing values without understanding their geometric origin.",
+    "Confusing sine and cosine values at complementary angles.",
+    "Using incorrect values for tangent at undefined angles."
+  ],
+  "learning_objectives": [
+    "Recall exact trigonometric ratios of standard angles.",
+    "Use standard values to solve trigonometric problems.",
+    "Relate exact values to the unit circle."
+  ],
+  "revision_suggestions": [
+    "Practice deriving standard values using special triangles.",
+    "Create flashcards for commonly used trigonometric ratios.",
+    "Verify values using the unit circle."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_TRIG_03",
+  "chapter": "Trigonometric Functions",
+  "grade": 11,
+  "description": "The sign of each trigonometric function depends on the quadrant in which the angle lies. Using the ASTC (All Students Take Calculus) rule or unit circle reasoning helps determine whether sine, cosine, and tangent are positive or negative.",
+  "keywords": [
+    "quadrants",
+    "ASTC",
+    "signs of trigonometric functions",
+    "positive sine",
+    "negative cosine",
+    "unit circle",
+    "quadrant rule",
+    "trigonometric signs"
+  ],
+  "misconceptions": [
+    "Assuming trigonometric ratios are always positive.",
+    "Confusing quadrant numbering.",
+    "Applying incorrect signs while simplifying identities or solving equations."
+  ],
+  "learning_objectives": [
+    "Determine the sign of trigonometric functions in each quadrant.",
+    "Apply quadrant rules while evaluating expressions.",
+    "Interpret trigonometric signs using the unit circle."
+  ],
+  "revision_suggestions": [
+    "Draw the unit circle showing the sign of each function in every quadrant.",
+    "Practice evaluating trigonometric ratios for different quadrants.",
+    "Review ASTC with multiple examples."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_11_TRIG_04",
+  "chapter": "Trigonometric Functions",
+  "grade": 11,
+  "description": "Fundamental trigonometric identities establish relationships between trigonometric functions and are used to simplify expressions, verify identities, and solve equations. These identities are derived from the Pythagorean theorem and properties of the unit circle.",
+  "keywords": [
+    "trigonometric identities",
+    "fundamental identities",
+    "Pythagorean identity",
+    "sin squared plus cos squared",
+    "identity proof",
+    "verify identity",
+    "simplify trigonometric expression",
+    "trig formulas"
+  ],
+  "misconceptions": [
+    "Applying identities incorrectly by changing one side of an equation without justification.",
+    "Confusing trigonometric identities with trigonometric equations.",
+    "Using identities without checking domain restrictions."
+  ],
+  "learning_objectives": [
+    "Recall and apply fundamental trigonometric identities.",
+    "Simplify expressions using appropriate identities.",
+    "Verify trigonometric identities through logical transformations."
+  ],
+  "revision_suggestions": [
+    "Create a formula sheet containing all fundamental identities.",
+    "Practice identity verification by transforming one side only.",
+    "Review derivations using the unit circle."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_TRIG_05",
+  "chapter": "Trigonometric Functions",
+  "grade": 11,
+  "description": "Sum and difference formulae express the trigonometric ratios of the sum or difference of two angles in terms of individual angles. These formulae are essential for proving identities, solving equations, and deriving multiple-angle relationships.",
+  "keywords": [
+    "sum formula",
+    "difference formula",
+    "sin(A+B)",
+    "cos(A+B)",
+    "tan(A+B)",
+    "angle addition",
+    "angle subtraction",
+    "trigonometric formula"
+  ],
+  "misconceptions": [
+    "Interchanging the signs in sine and cosine addition formulas.",
+    "Using the same formula for both sine and cosine.",
+    "Memorizing formulas without understanding their derivation."
+  ],
+  "learning_objectives": [
+    "Apply sum and difference formulae correctly.",
+    "Use addition formulas to evaluate trigonometric expressions.",
+    "Derive related identities from angle addition formulas."
+  ],
+  "revision_suggestions": [
+    "Practice deriving double-angle formulas from addition formulas.",
+    "Create comparison tables for sine, cosine, and tangent formulas.",
+    "Solve identity proofs involving angle addition."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_TRIG_06",
+  "chapter": "Trigonometric Functions",
+  "grade": 11,
+  "description": "Multiple-angle and sub-multiple-angle formulae express trigonometric functions of angles such as 2A, 3A, and A/2 in terms of A. These formulas simplify calculations and are widely used in solving equations, proving identities, and calculus applications.",
+  "keywords": [
+    "double angle",
+    "triple angle",
+    "half angle",
+    "multiple angle formulas",
+    "sub multiple angle",
+    "cos2A",
+    "sin2A",
+    "trigonometric transformations"
+  ],
+  "misconceptions": [
+    "Confusing double-angle formulas with addition formulas.",
+    "Using incorrect signs in half-angle formulas.",
+    "Applying formulas without considering quadrant restrictions."
+  ],
+  "learning_objectives": [
+    "Apply multiple-angle and half-angle formulas accurately.",
+    "Transform expressions into simpler forms using angle identities.",
+    "Select the appropriate formula based on the given expression."
+  ],
+  "revision_suggestions": [
+    "Prepare a summary sheet of double-angle, triple-angle, and half-angle formulas.",
+    "Practice converting expressions between equivalent forms.",
+    "Solve mixed problems requiring several angle transformation formulas."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_11_TRIG_07",
+  "chapter": "Trigonometric Functions",
+  "grade": 11,
+  "description": "Trigonometric equations often have infinitely many solutions because trigonometric functions are periodic. The general solution combines the principal solution with the periodic nature of the function to represent all possible solutions.",
+  "keywords": [
+    "general solution",
+    "trigonometric equations",
+    "principal solution",
+    "periodicity",
+    "all solutions",
+    "solve trig equation",
+    "sin x equals",
+    "cos x equals"
+  ],
+  "misconceptions": [
+    "Reporting only the principal solution instead of the general solution.",
+    "Using the wrong period for sine, cosine, or tangent.",
+    "Confusing the general solution with the solutions in a specified interval."
+  ],
+  "learning_objectives": [
+    "Determine the principal solution of trigonometric equations.",
+    "Write the complete general solution using periodicity.",
+    "Distinguish between general solutions and interval-based solutions."
+  ],
+  "revision_suggestions": [
+    "Practice writing both principal and general solutions for common trigonometric equations.",
+    "Review the periods of sine, cosine, and tangent functions.",
+    "Use the unit circle to verify multiple valid solutions."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_TRIG_08",
+  "chapter": "Trigonometric Functions",
+  "grade": 11,
+  "description": "Graphs of trigonometric functions illustrate their periodic nature, amplitude, symmetry, and intercepts. Understanding these graphs helps students visualize transformations, identify maxima and minima, and interpret trigonometric equations graphically.",
+  "keywords": [
+    "graph of sine",
+    "graph of cosine",
+    "graph of tangent",
+    "periodic graph",
+    "trigonometric graphs",
+    "amplitude",
+    "period",
+    "graph transformations"
+  ],
+  "misconceptions": [
+    "Confusing the graphs of sine and cosine.",
+    "Assuming tangent has a maximum or minimum value.",
+    "Ignoring vertical asymptotes while sketching tangent graphs."
+  ],
+  "learning_objectives": [
+    "Sketch graphs of sine, cosine, and tangent functions.",
+    "Identify important graphical properties such as period and amplitude.",
+    "Interpret solutions of trigonometric equations using graphs."
+  ],
+  "revision_suggestions": [
+    "Draw graphs over one complete period before extending them.",
+    "Compare the graphs of sine, cosine, and tangent on the same axes.",
+    "Practice identifying intercepts, maxima, minima, and asymptotes."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_TRIG_09",
+  "chapter": "Trigonometric Functions",
+  "grade": 11,
+  "description": "The domain of a trigonometric function consists of all input values for which the function is defined, while the range consists of all possible output values. Understanding domain and range helps identify restrictions and correctly solve trigonometric equations.",
+  "keywords": [
+    "domain",
+    "range",
+    "domain of sine",
+    "range of cosine",
+    "domain of tangent",
+    "undefined values",
+    "function restrictions",
+    "trigonometric domain"
+  ],
+  "misconceptions": [
+    "Assuming all trigonometric functions have the same domain and range.",
+    "Forgetting that tangent and cotangent are undefined at specific values.",
+    "Confusing the domain of a function with the interval over which it is drawn."
+  ],
+  "learning_objectives": [
+    "Determine the domain and range of basic trigonometric functions.",
+    "Identify values where trigonometric functions are undefined.",
+    "Use domain restrictions while solving trigonometric equations."
+  ],
+  "revision_suggestions": [
+    "Create a summary table of the domains and ranges of all six trigonometric functions.",
+    "Practice identifying undefined values using the unit circle.",
+    "Solve problems involving domain restrictions before graphing functions."
+  ],
+  "embedding": []
+}
 
 ]
