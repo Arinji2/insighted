@@ -1775,5 +1775,239 @@
   ],
   "embedding": []
 }
+,
+{
+  "id": "NCERT_MATH_12_PROB_01",
+  "chapter": "Probability",
+  "grade": 12,
+  "description": "Conditional probability measures the probability of an event occurring given that another event has already occurred. The reduced sample space changes the likelihood of outcomes and forms the basis for advanced probability concepts such as Bayes' Theorem and statistical inference.",
+  "keywords": [
+    "conditional probability",
+    "given that",
+    "reduced sample space",
+    "P(A|B)",
+    "condition given",
+    "dependent events",
+    "probability given event",
+    "conditional event",
+    "given B find A"
+  ],
+  "misconceptions": [
+    "Treating conditional probability as ordinary probability.",
+    "Ignoring the reduction in the sample space after the given condition.",
+    "Confusing conditional probability with the multiplication theorem."
+  ],
+  "learning_objectives": [
+    "Define conditional probability.",
+    "Calculate conditional probability using the standard formula.",
+    "Interpret conditional probability using reduced sample spaces."
+  ],
+  "revision_suggestions": [
+    "Draw Venn diagrams before applying the conditional probability formula.",
+    "Practice identifying the reduced sample space in word problems.",
+    "Compare ordinary probability with conditional probability using similar examples."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_PROB_02",
+  "chapter": "Probability",
+  "grade": 12,
+  "description": "The Multiplication Theorem is used to determine the probability that two events occur together. It combines conditional probability with joint probability and applies to both dependent and independent events.",
+  "keywords": [
+    "multiplication theorem",
+    "joint probability",
+    "P(A and B)",
+    "probability of both events",
+    "dependent events",
+    "independent events",
+    "product rule",
+    "and probability"
+  ],
+  "misconceptions": [
+    "Multiplying probabilities directly without checking independence.",
+    "Using the multiplication theorem instead of the addition theorem.",
+    "Confusing 'and' with 'or' in probability questions."
+  ],
+  "learning_objectives": [
+    "Apply the multiplication theorem to dependent events.",
+    "Differentiate between multiplication and addition theorems.",
+    "Interpret joint probabilities correctly."
+  ],
+  "revision_suggestions": [
+    "Underline keywords such as 'and' before choosing a probability formula.",
+    "Solve separate examples involving dependent and independent events.",
+    "Draw probability trees for multi-stage experiments."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_PROB_03",
+  "chapter": "Probability",
+  "grade": 12,
+  "description": "Two events are independent if the occurrence of one event does not affect the probability of the other. Independence is determined mathematically using probability relationships rather than intuition.",
+  "keywords": [
+    "independent events",
+    "event independence",
+    "P(A and B)",
+    "P(A)P(B)",
+    "does not affect",
+    "probability independence",
+    "independent probability",
+    "difference between independent and mutually exclusive"
+  ],
+  "misconceptions": [
+    "Believing mutually exclusive events are always independent.",
+    "Judging independence based only on common sense instead of probability definitions.",
+    "Applying the independence formula to dependent events."
+  ],
+  "learning_objectives": [
+    "Determine whether two events are independent.",
+    "Apply the independence condition correctly.",
+    "Differentiate independent events from mutually exclusive events."
+  ],
+  "revision_suggestions": [
+    "Create a comparison table between independent and mutually exclusive events.",
+    "Practice identifying independence from probability values.",
+    "Review examples where intuition differs from the mathematical definition."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_12_PROB_04",
+  "chapter": "Probability",
+  "grade": 12,
+  "description": "Bayes' Theorem provides a systematic method for updating the probability of an event when new information becomes available. It relates conditional probabilities and is widely used in decision-making, medical diagnosis, machine learning, and statistical inference.",
+  "keywords": [
+    "Bayes theorem",
+    "Bayes rule",
+    "posterior probability",
+    "prior probability",
+    "conditional probability",
+    "reverse probability",
+    "medical diagnosis probability",
+    "probability update",
+    "Bayes formula"
+  ],
+  "misconceptions": [
+    "Confusing P(A|B) with P(B|A).",
+    "Applying Bayes' Theorem without identifying prior and conditional probabilities correctly.",
+    "Using Bayes' Theorem when simple conditional probability is sufficient."
+  ],
+  "learning_objectives": [
+    "State and apply Bayes' Theorem.",
+    "Differentiate prior, likelihood, and posterior probabilities.",
+    "Solve probability problems involving updated information."
+  ],
+  "revision_suggestions": [
+    "Draw probability trees before applying Bayes' Theorem.",
+    "Practice identifying known and unknown probabilities from word problems.",
+    "Compare Bayes' Theorem with ordinary conditional probability."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_PROB_05",
+  "chapter": "Probability",
+  "grade": 12,
+  "description": "A random variable assigns a numerical value to each outcome of a random experiment. Its probability distribution describes the probability associated with every possible value of the random variable and forms the basis for statistical analysis.",
+  "keywords": [
+    "random variable",
+    "probability distribution",
+    "discrete random variable",
+    "probability table",
+    "distribution function",
+    "expected values",
+    "random experiment",
+    "numerical outcomes"
+  ],
+  "misconceptions": [
+    "Thinking a random variable is itself an event.",
+    "Confusing the value of a random variable with its probability.",
+    "Assigning probabilities that do not sum to one."
+  ],
+  "learning_objectives": [
+    "Define a discrete random variable.",
+    "Construct probability distributions.",
+    "Interpret probability distribution tables correctly."
+  ],
+  "revision_suggestions": [
+    "Create probability tables from simple experiments.",
+    "Verify that probabilities sum to one.",
+    "Practice distinguishing outcomes from random variable values."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_PROB_06",
+  "chapter": "Probability",
+  "grade": 12,
+  "description": "The mean of a random variable represents its expected value, while the variance measures the spread of its probability distribution around the mean. These numerical measures summarize the long-term behavior of random experiments.",
+  "keywords": [
+    "expected value",
+    "mean of random variable",
+    "variance",
+    "probability distribution",
+    "expected outcome",
+    "spread",
+    "dispersion",
+    "statistical measures"
+  ],
+  "misconceptions": [
+    "Assuming the expected value must always be one of the possible outcomes.",
+    "Confusing variance with standard deviation.",
+    "Using incorrect probability values while calculating the mean."
+  ],
+  "learning_objectives": [
+    "Calculate the mean of a discrete random variable.",
+    "Compute the variance of a probability distribution.",
+    "Interpret the meaning of expected value and variance."
+  ],
+  "revision_suggestions": [
+    "Construct probability distribution tables before calculation.",
+    "Verify intermediate calculations while computing expected value.",
+    "Compare probability distributions having the same mean but different variances."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_12_PROB_07",
+  "chapter": "Probability",
+  "grade": 12,
+  "description": "A Bernoulli trial is a random experiment with exactly two possible outcomes: success and failure. A sequence of independent Bernoulli trials with a constant probability of success follows the Binomial Distribution, which is used to calculate the probability of obtaining a specific number of successes in a fixed number of trials.",
+  "keywords": [
+    "Bernoulli trial",
+    "Binomial distribution",
+    "success and failure",
+    "independent trials",
+    "fixed number of trials",
+    "binomial probability",
+    "n trials",
+    "probability of success",
+    "exactly k successes",
+    "binomial experiment"
+  ],
+  "misconceptions": [
+    "Assuming every repeated experiment follows a Binomial Distribution.",
+    "Ignoring that the probability of success must remain constant across all trials.",
+    "Applying the binomial formula when trials are not independent.",
+    "Confusing Bernoulli trials with general random experiments."
+  ],
+  "learning_objectives": [
+    "Identify experiments that satisfy the conditions of Bernoulli trials.",
+    "Recognize when a Binomial Distribution can be applied.",
+    "Calculate the probability of obtaining a specified number of successes using the binomial formula.",
+    "Differentiate binomial experiments from other probability models."
+  ],
+  "revision_suggestions": [
+    "Verify the four conditions of a binomial experiment before applying the formula.",
+    "Practice problems involving coin tosses, quality testing, and multiple-choice guessing.",
+    "Compare Bernoulli trials with experiments where the probability of success changes between trials.",
+    "Review the relationship between nCr and the binomial probability formula."
+  ],
+  "embedding": []
+}
 
 ]
