@@ -46,6 +46,7 @@ class Insight(BaseModel):
     cluster_id: str
     title: str
     misconception: str
+    root_cause_prerequisite: Optional[str] = None
     explanation: str
     confidence: float
     diagnostic_questions: List[str]
