@@ -1,43 +1,55 @@
-from fastapi import APIRouter, UploadFile, File
+from fastapi import APIRouter, UploadFile, File, HTTPException
 from typing import List
+
 from models.schemas import (
-    RawDoubt, MetadataDoubt, EmbeddedDoubt, 
-    Cluster, GroundedCluster, Insight, Dashboard
+    RawDoubt, 
+     Insight, Dashboard, RemedialWorksheet
 )
 
-router = APIRouter()
+from services.parser import parse_uploaded_file
+from services.metadata import extract_metadata as extract_metadata_service
+from services.ai_service import generate_embeddings_for_doubts
+from services.cluster import semantic_clustering
+from services.grounding import ground_clusters
+from services.reasoning import generate_insights, generate_worksheet
+from services.dashboard import generate_dashboard as generate_dashboard_service
+
+router = APIRouter(prefix="/api/pipeline", tags=["Pipeline"])
 
 @router.post("/parse", response_model=List[RawDoubt])
 async def parse_input(file: UploadFile = File(...)):
-    # TODO: Read CSV/JSON and map to RawDoubt
-    pass
+    try:
+        content_bytes = await file.read()
+        filename = file.filename or "uploaded_file"
+        return parse_uploaded_file(filename, content_bytes)
+    except Exception as e:
+        raise HTTPException(status_code=400, detail=f"Parsing error: {str(e)}")
 
-@router.post("/metadata", response_model=List[MetadataDoubt])
-async def extract_metadata(doubts: List[RawDoubt]):
-    # TODO: Call Gemini Flash to extract subjects/keywords
-    pass
+@router.post("/worksheet", response_model=RemedialWorksheet)
+async def generate_remedial_worksheet(insight: Insight):
+    """FEATURE 1: Zero-Click Remedial Worksheet Endpoint."""
+    try:
+        return generate_worksheet(insight)
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Worksheet generation failed: {str(e)}")
 
-@router.post("/embeddings", response_model=List[EmbeddedDoubt])
-async def generate_embeddings(doubts: List[MetadataDoubt]):
-    # TODO: Call gemini-embeddings-001
-    pass
+@router.post("/run", response_model=Dashboard)
+async def run_full_pipeline(file: UploadFile = File(...)):
+    try:
+        bytes_data = await file.read()
+        filename = file.filename or "uploaded_file"
+        raw_doubts = parse_uploaded_file(filename, bytes_data)
+        if not raw_doubts:
+            raise ValueError("Uploaded file contained no valid doubts.")
 
-@router.post("/cluster", response_model=List[Cluster])
-async def semantic_clustering(doubts: List[EmbeddedDoubt]):
-    # TODO: Run HDBSCAN and Cosine Similarity
-    pass
+        meta_doubts = extract_metadata_service(raw_doubts)
+        embedded_doubts = generate_embeddings_for_doubts(meta_doubts)
+        clusters = semantic_clustering(embedded_doubts)
+        grounded_clusters = ground_clusters(clusters)
+        insights = generate_insights(grounded_clusters)
+        dashboard = generate_dashboard_service(insights, grounded_clusters)
 
-@router.post("/ground", response_model=List[GroundedCluster])
-async def ncert_grounding(clusters: List[Cluster]):
-    # TODO: Retrieve top 3 concepts from concepts.json
-    pass
+        return dashboard
 
-@router.post("/reason", response_model=List[Insight])
-async def classroom_reasoning(grounded_clusters: List[GroundedCluster]):
-    # TODO: Call Gemini Flash to generate teaching insights
-    pass
-
-@router.post("/dashboard", response_model=Dashboard)
-async def generate_dashboard(insights: List[Insight]):
-    # TODO: Aggregate insights into final Dashboard object
-    pass
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Pipeline execution error: {str(e)}")
