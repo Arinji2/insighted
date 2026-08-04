@@ -1,4 +1,4 @@
-from models.raw import RawDoubt
+from models.schemas import RawDoubt
 from services.parser import parse_input_file
 
 
