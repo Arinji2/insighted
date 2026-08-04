@@ -1545,5 +1545,235 @@
   ],
   "embedding": []
 }
+,
+{
+  "id": "NCERT_MATH_11_PROB_01",
+  "chapter": "Probability",
+  "grade": 11,
+  "description": "A random experiment is a process whose outcome cannot be predicted with certainty, although all possible outcomes are known. The collection of all possible outcomes of a random experiment is called the sample space, which forms the basis for defining probability.",
+  "keywords": [
+    "random experiment",
+    "sample space",
+    "possible outcomes",
+    "probability basics",
+    "coin toss",
+    "dice roll",
+    "outcomes",
+    "what is sample space",
+    "random event"
+  ],
+  "misconceptions": [
+    "Thinking every uncertain situation is a random experiment.",
+    "Listing incomplete sample spaces.",
+    "Confusing sample space with an event."
+  ],
+  "learning_objectives": [
+    "Define a random experiment and sample space.",
+    "Construct sample spaces for simple experiments.",
+    "Distinguish between outcomes and events."
+  ],
+  "revision_suggestions": [
+    "Draw tree diagrams for multi-stage experiments.",
+    "Practice writing sample spaces for coins, dice, and cards.",
+    "Verify that every possible outcome is included."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_PROB_02",
+  "chapter": "Probability",
+  "grade": 11,
+  "description": "An event is a subset of the sample space. Events may be simple, compound, impossible, certain, or mutually exclusive depending on the outcomes they contain. Correct classification of events is essential before applying probability rules.",
+  "keywords": [
+    "event",
+    "simple event",
+    "compound event",
+    "mutually exclusive",
+    "certain event",
+    "impossible event",
+    "event types",
+    "probability event"
+  ],
+  "misconceptions": [
+    "Confusing mutually exclusive events with independent events.",
+    "Treating every event as a single outcome.",
+    "Assuming compound events always contain many outcomes."
+  ],
+  "learning_objectives": [
+    "Identify different types of events.",
+    "Represent events using sample spaces.",
+    "Differentiate simple, compound, and mutually exclusive events."
+  ],
+  "revision_suggestions": [
+    "Represent events using Venn diagrams.",
+    "Practice classifying events from real-world examples.",
+    "Compare mutually exclusive and overlapping events."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_PROB_03",
+  "chapter": "Probability",
+  "grade": 11,
+  "description": "The axiomatic approach defines probability using mathematical rules rather than intuition alone. Every probability lies between 0 and 1, the probability of the sample space is 1, and probabilities of mutually exclusive events are additive.",
+  "keywords": [
+    "axiomatic probability",
+    "probability axioms",
+    "probability between 0 and 1",
+    "sample space probability",
+    "probability rules",
+    "Kolmogorov axioms",
+    "basic probability laws",
+    "axioms"
+  ],
+  "misconceptions": [
+    "Assigning probabilities greater than 1 or less than 0.",
+    "Believing every event has probability 0.5.",
+    "Ignoring the axioms while solving probability problems."
+  ],
+  "learning_objectives": [
+    "State the basic axioms of probability.",
+    "Apply probability axioms in simple situations.",
+    "Interpret probabilities mathematically."
+  ],
+  "revision_suggestions": [
+    "Review the three probability axioms with examples.",
+    "Check every computed probability lies between 0 and 1.",
+    "Practice validating answers using probability rules."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_11_PROB_04",
+  "chapter": "Probability",
+  "grade": 11,
+  "description": "The Addition Theorem of Probability is used to find the probability that at least one of two events occurs. For any two events A and B, the probability of their union is obtained by adding their individual probabilities and subtracting the probability of their intersection to avoid double counting.",
+  "keywords": [
+    "addition theorem",
+    "P(A union B)",
+    "union of events",
+    "at least one",
+    "probability addition rule",
+    "overlapping events",
+    "probability formula",
+    "or probability"
+  ],
+  "misconceptions": [
+    "Adding probabilities directly without subtracting the intersection.",
+    "Applying the general addition theorem to mutually exclusive events without simplification.",
+    "Confusing 'or' with 'and' while interpreting the problem statement."
+  ],
+  "learning_objectives": [
+    "Apply the addition theorem for two events.",
+    "Differentiate between overlapping and mutually exclusive events.",
+    "Interpret union of events using Venn diagrams."
+  ],
+  "revision_suggestions": [
+    "Draw Venn diagrams before applying the addition theorem.",
+    "Practice identifying the intersection of events.",
+    "Compare mutually exclusive and overlapping event problems."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_PROB_05",
+  "chapter": "Probability",
+  "grade": 11,
+  "description": "The probability of the complement of an event represents the chance that the event does not occur. Instead of calculating an event directly, many probability problems become simpler by first finding the probability of its complement.",
+  "keywords": [
+    "complement of event",
+    "probability of not happening",
+    "P(A complement)",
+    "at least one",
+    "none probability",
+    "complement rule",
+    "probability shortcut",
+    "not event"
+  ],
+  "misconceptions": [
+    "Treating the complement as a separate unrelated event.",
+    "Forgetting that P(A') = 1 − P(A).",
+    "Using the complement rule even when direct calculation is simpler."
+  ],
+  "learning_objectives": [
+    "Calculate probabilities using the complement rule.",
+    "Identify when complement is the easiest method.",
+    "Interpret complementary events correctly."
+  ],
+  "revision_suggestions": [
+    "Practice 'at least one' and 'none' type questions.",
+    "Draw sample spaces showing an event and its complement.",
+    "Verify that complementary probabilities add up to 1."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_PROB_06",
+  "chapter": "Probability",
+  "grade": 11,
+  "description": "Equally likely outcomes are outcomes that have the same chance of occurring. Classical probability assumes all outcomes in the sample space are equally likely, allowing probability to be calculated as the ratio of favourable outcomes to total outcomes.",
+  "keywords": [
+    "equally likely outcomes",
+    "classical probability",
+    "favourable outcomes",
+    "sample space",
+    "fair coin",
+    "fair dice",
+    "equally probable",
+    "probability formula"
+  ],
+  "misconceptions": [
+    "Assuming every real-world experiment has equally likely outcomes.",
+    "Confusing favourable outcomes with total outcomes.",
+    "Applying the classical probability formula when outcomes are not equally likely."
+  ],
+  "learning_objectives": [
+    "Identify equally likely outcomes.",
+    "Compute classical probability correctly.",
+    "Recognize situations where the assumption of equal likelihood is invalid."
+  ],
+  "revision_suggestions": [
+    "Practice probability questions involving coins, dice, and playing cards.",
+    "List favourable and total outcomes before calculating probability.",
+    "Discuss examples where outcomes are not equally likely."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_11_PROB_07",
+  "chapter": "Probability",
+  "grade": 11,
+  "description": "Theoretical probability is calculated using mathematical reasoning under the assumption of equally likely outcomes, whereas experimental probability is determined from the results of repeated trials or observations. As the number of trials increases, the experimental probability generally approaches the theoretical probability.",
+  "keywords": [
+    "experimental probability",
+    "theoretical probability",
+    "observed frequency",
+    "relative frequency",
+    "repeated trials",
+    "law of large numbers",
+    "actual results",
+    "expected probability",
+    "coin experiment",
+    "dice experiment"
+  ],
+  "misconceptions": [
+    "Believing experimental probability must always equal theoretical probability.",
+    "Assuming a small number of trials always produces accurate probabilities.",
+    "Confusing observed frequency with theoretical probability."
+  ],
+  "learning_objectives": [
+    "Differentiate between theoretical and experimental probability.",
+    "Calculate experimental probability using observed data.",
+    "Compare experimental results with theoretical predictions."
+  ],
+  "revision_suggestions": [
+    "Perform repeated coin toss or dice experiments and compare the observed probability with the theoretical value.",
+    "Create a table showing how experimental probability changes as the number of trials increases.",
+    "Discuss situations where theoretical probability cannot be applied directly because outcomes are not equally likely."
+  ],
+  "embedding": []
+}
 
 ]
