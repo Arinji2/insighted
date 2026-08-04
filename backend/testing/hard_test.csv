@@ -1,7 +1,0 @@
-id,student_id,text
-1,Student_A,"Sir (x^2-9)/(x-3) me x=3 put karne par 0/0 aata hai. 0/0 aur 1/0 me difference kya hai? Dono undefined hi to hotay hain?"
-2,Student_B,"Why is lim_{x->3} (x^2-9)/(x-3) equal to 6 when at x=3 the function value f(3) is clearly undefined due to zero in denominator?"
-3,Student_C,"Why is cos^-1(cos(7pi/6)) not equal to 7pi/6? Since cos^-1 and cos are inverse functions, shouldn't they cancel directly?"
-4,Student_D,"Inverse trig me principal value branch range restriction kyu hoti hai? Direct sin^-1(sin x) = x kyu nahi likh sakte har angle ke liye?"
-5,Student_E,"If two events A and B are mutually exclusive, does that mean they are automatically independent events too?"
-6,Student_F,"Mutually exclusive events aur independent events me exact difference kya hai? Sir P(A intersection B) = 0 dono cases me hota hai kya?"
