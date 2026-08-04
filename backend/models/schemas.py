@@ -1,5 +1,5 @@
 from pydantic import BaseModel
-from typing import List
+from typing import List, Optional
 
 class RawDoubt(BaseModel):
     id: str
@@ -43,6 +43,7 @@ class Insight(BaseModel):
     cluster_id: str
     title: str
     misconception: str
+    root_cause_prerequisite: Optional[str] = None
     explanation: str
     confidence: float
     diagnostic_questions: List[str]
