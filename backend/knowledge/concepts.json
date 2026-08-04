@@ -2,28 +2,350 @@
   {
     "id": "NCERT_MATH_11_LIM_01",
     "chapter": "Limits and Derivatives",
-    "grade": 12,
-    "description": "Understanding that the limit of f(x) as x approaches 'a' represents the value f(x) gets close to, not necessarily f(a). Direct substitution works only when the function is continuous at that point.",
+    "grade": 11,
+    "description": "A limit describes the value that a function approaches as the input variable approaches a specific point. The limit depends on the behavior of the function near the point rather than the actual value of the function at that point. Students should understand that a limit may exist even if the function is undefined at the point being considered.",
     "keywords": [
       "limit",
-      "substitution",
-      "indeterminate form",
-      "continuity",
-      "approaching zero",
-      "division by zero"
+      "approaching value",
+      "function behavior",
+      "limit of a function",
+      "approaches",
+      "neighbourhood",
+      "function value",
+      "undefined point"
     ],
     "misconceptions": [
-      "Believing 0/0 is equal to 0 or 1.",
-      "Assuming a limit cannot exist if direct substitution yields an undefined result.",
-      "Confusing f(a) with the limit of f(x) as x approaches a."
+      "Believing the limit is always equal to the function value at that point.",
+      "Assuming a limit cannot exist if the function is undefined.",
+      "Thinking a limit only depends on the value exactly at the point."
     ],
     "learning_objectives": [
-      "Evaluate simple algebraic limits using direct substitution.",
-      "Identify 0/0 indeterminate forms and apply factorization or rationalization before evaluating."
+      "Explain the intuitive meaning of the limit of a function.",
+      "Differentiate between the value of a function and the limit of the function.",
+      "Recognize situations where a limit exists even though the function value is undefined."
     ],
     "revision_suggestions": [
-      "Graph f(x) = (x^2 - 4)/(x - 2) and highlight the hole at x = 2.",
-      "Demonstrate tabular evaluation by plugging in values very close to x=2 (e.g., 1.999, 2.001)."
+      "Use graphs to compare function values and limiting values.",
+      "Evaluate limits by observing values approaching a point from nearby positions.",
+      "Discuss real-life examples where quantities approach a value without reaching it."
+    ],
+    "embedding": []
+  },
+  {
+    "id": "NCERT_MATH_11_LIM_02",
+    "chapter": "Limits and Derivatives",
+    "grade": 11,
+    "description": "The left-hand limit (LHL) and right-hand limit (RHL) describe the values a function approaches as the input approaches a point from the left and right respectively. A limit exists only when both one-sided limits exist and are equal.",
+    "keywords": [
+      "left hand limit",
+      "right hand limit",
+      "LHL",
+      "RHL",
+      "one sided limit",
+      "approach from left",
+      "approach from right",
+      "existence of limit"
+    ],
+    "misconceptions": [
+      "Assuming the left-hand limit alone determines the limit.",
+      "Believing unequal one-sided limits still produce a valid limit.",
+      "Confusing the direction of approach with the sign of the function."
+    ],
+    "learning_objectives": [
+      "Evaluate left-hand and right-hand limits separately.",
+      "Determine whether a limit exists by comparing LHL and RHL.",
+      "Interpret one-sided limits using graphical representations."
+    ],
+    "revision_suggestions": [
+      "Plot piecewise functions and compare LHL with RHL.",
+      "Practice evaluating limits from both sides using tables of values.",
+      "Use graphs to identify jump discontinuities where LHL and RHL differ."
+    ],
+    "embedding": []
+  },
+  {
+    "id": "NCERT_MATH_11_LIM_03",
+    "chapter": "Limits and Derivatives",
+    "grade": 11,
+    "description": "A limit exists at a point only if the function approaches the same finite value from both sides. The existence of a limit depends on the behavior of the function near the point and not on whether the function is defined there.",
+    "keywords": [
+      "existence of limit",
+      "equal limits",
+      "finite limit",
+      "LHL equals RHL",
+      "continuous behavior",
+      "approaching point"
+    ],
+    "misconceptions": [
+      "Thinking every function has a limit at every point.",
+      "Believing a limit exists whenever the function is defined.",
+      "Assuming discontinuous functions always have limits."
+    ],
+    "learning_objectives": [
+      "State the conditions required for the existence of a limit.",
+      "Identify situations where a limit does not exist.",
+      "Explain why equal one-sided limits are necessary."
+    ],
+    "revision_suggestions": [
+      "Analyze graphs where limits exist and where they fail to exist.",
+      "Compare removable and jump discontinuities.",
+      "Practice identifying existence of limits before computing them."
+    ],
+    "embedding": []
+  },
+  {
+    "id": "NCERT_MATH_11_LIM_04",
+    "chapter": "Limits and Derivatives",
+    "grade": 11,
+    "description": "The algebra of limits provides rules for evaluating limits involving sums, differences, products and quotients of functions. These properties simplify limit calculations provided the individual limits exist and the denominator does not approach zero in quotient expressions.",
+    "keywords": [
+      "algebra of limits",
+      "sum rule",
+      "difference rule",
+      "product rule",
+      "quotient rule",
+      "limit laws",
+      "limit properties",
+      "evaluation"
+    ],
+    "misconceptions": [
+      "Applying algebraic rules without checking whether individual limits exist.",
+      "Using the quotient rule when the denominator approaches zero.",
+      "Believing algebraic properties always work for indeterminate forms."
+    ],
+    "learning_objectives": [
+      "Apply standard algebraic laws of limits correctly.",
+      "Identify conditions under which algebraic limit rules are valid.",
+      "Recognize situations requiring alternative methods instead of direct application of limit laws."
+    ],
+    "revision_suggestions": [
+      "Solve exercises involving each algebraic limit property separately.",
+      "Compare problems where algebraic rules work directly with problems requiring factorization or rationalization.",
+      "Create a summary sheet of standard limit laws for revision."
+    ],
+    "embedding": []
+  },
+  {
+    "id": "NCERT_MATH_11_LIM_05",
+    "chapter": "Limits and Derivatives",
+    "grade": 11,
+    "description": "Indeterminate forms arise when direct substitution does not produce a meaningful limit, such as 0/0. These expressions do not represent the actual value of the limit but indicate that additional algebraic simplification, factorization, rationalization, or other limit techniques are required before evaluation.",
+    "keywords": [
+      "indeterminate form",
+      "0/0",
+      "undefined",
+      "factorization",
+      "rationalization",
+      "direct substitution",
+      "limit evaluation",
+      "algebraic simplification"
+    ],
+    "misconceptions": [
+      "Believing 0/0 is equal to 0.",
+      "Assuming 0/0 always means the limit does not exist.",
+      "Stopping the solution immediately after obtaining 0/0 by direct substitution."
+    ],
+    "learning_objectives": [
+      "Recognize indeterminate forms produced during limit evaluation.",
+      "Distinguish between undefined expressions and indeterminate forms.",
+      "Apply suitable algebraic techniques before evaluating the limit."
+    ],
+    "revision_suggestions": [
+      "Practice limits that require factorization before substitution.",
+      "Compare removable discontinuities with genuinely undefined expressions.",
+      "Create a checklist for identifying indeterminate forms before solving."
+    ],
+    "embedding": []
+  },
+  {
+    "id": "NCERT_MATH_11_LIM_06",
+    "chapter": "Limits and Derivatives",
+    "grade": 11,
+    "description": "Certain trigonometric limits, such as lim(x→0) sin(x)/x = 1, form the foundation for many derivative formulas and advanced calculus concepts. These standard limits are evaluated using geometric reasoning or established limit results rather than direct substitution.",
+    "keywords": [
+      "trigonometric limits",
+      "sin x by x",
+      "standard limits",
+      "limit at zero",
+      "cosine limit",
+      "tangent limit",
+      "calculus foundation",
+      "trigonometric identities"
+    ],
+    "misconceptions": [
+      "Trying to substitute x = 0 directly into every trigonometric limit.",
+      "Believing sin(x)/x equals 1 for every value of x.",
+      "Applying standard trigonometric limits outside their valid conditions."
+    ],
+    "learning_objectives": [
+      "Evaluate standard trigonometric limits correctly.",
+      "Identify situations where standard limit identities apply.",
+      "Relate trigonometric limits to derivative concepts."
+    ],
+    "revision_suggestions": [
+      "Memorize the standard trigonometric limit identities with their conditions.",
+      "Practice converting expressions into standard limit forms.",
+      "Use graphs to visualize why sin(x)/x approaches 1 as x approaches zero."
+    ],
+    "embedding": []
+  },
+  {
+    "id": "NCERT_MATH_11_LIM_07",
+    "chapter": "Limits and Derivatives",
+    "grade": 11,
+    "description": "Limits involving polynomial and rational functions are often evaluated using direct substitution when the function is continuous. If substitution produces an indeterminate form, algebraic techniques such as factorization or cancellation should be applied before evaluating the limit.",
+    "keywords": [
+      "polynomial limits",
+      "rational functions",
+      "factorization",
+      "continuous function",
+      "direct substitution",
+      "cancellation",
+      "limit evaluation",
+      "removable discontinuity"
+    ],
+    "misconceptions": [
+      "Always using direct substitution even after obtaining 0/0.",
+      "Cancelling terms incorrectly before factorization.",
+      "Assuming every rational function is discontinuous."
+    ],
+    "learning_objectives": [
+      "Evaluate limits of polynomial functions using direct substitution.",
+      "Solve rational function limits using algebraic simplification.",
+      "Recognize when continuity allows immediate evaluation."
+    ],
+    "revision_suggestions": [
+      "Practice rational function limits that require factorization.",
+      "Compare continuous and discontinuous rational functions graphically.",
+      "Review common algebraic identities used in limit simplification."
+    ],
+    "embedding": []
+  },
+  {
+    "id": "NCERT_MATH_11_LIM_08",
+    "chapter": "Limits and Derivatives",
+    "grade": 11,
+    "description": "A derivative represents the instantaneous rate of change of one quantity with respect to another. It measures how rapidly a function changes at a particular point and provides the mathematical foundation for describing motion, growth, and change in science and engineering.",
+    "keywords": [
+      "derivative",
+      "rate of change",
+      "instantaneous change",
+      "velocity",
+      "slope",
+      "change in function",
+      "calculus",
+      "motion"
+    ],
+    "misconceptions": [
+      "Confusing average rate of change with instantaneous rate of change.",
+      "Believing derivatives only apply to motion problems.",
+      "Assuming the derivative represents the value of the function rather than its rate of change."
+    ],
+    "learning_objectives": [
+      "Explain the derivative as an instantaneous rate of change.",
+      "Differentiate between average and instantaneous rates of change.",
+      "Relate derivatives to real-world applications involving changing quantities."
+    ],
+    "revision_suggestions": [
+      "Use distance-time graphs to compare average and instantaneous velocity.",
+      "Interpret derivatives using real-life examples such as population growth and speed.",
+      "Practice identifying quantities that represent rates of change."
+    ],
+    "embedding": []
+  },
+  {
+    "id": "NCERT_MATH_11_LIM_09",
+    "chapter": "Limits and Derivatives",
+    "grade": 11,
+    "description": "The derivative of a function at a point represents the slope of the tangent drawn to the curve at that point. Unlike the slope of a secant line, which measures the average rate of change between two points, the tangent gives the instantaneous rate of change exactly at one point.",
+    "keywords": [
+      "slope of tangent",
+      "tangent line",
+      "derivative",
+      "instantaneous slope",
+      "secant line",
+      "curve",
+      "gradient",
+      "rate of change"
+    ],
+    "misconceptions": [
+      "Believing the tangent touches the curve at multiple nearby points.",
+      "Confusing the slope of a secant line with the slope of a tangent.",
+      "Assuming every point on every curve has a tangent."
+    ],
+    "learning_objectives": [
+      "Interpret the derivative as the slope of the tangent to a curve.",
+      "Differentiate between secant and tangent lines.",
+      "Relate graphical interpretation of derivatives to rate of change."
+    ],
+    "revision_suggestions": [
+      "Draw secant and tangent lines on graphs to compare their slopes.",
+      "Use graphing software to visualize tangent lines at different points.",
+      "Solve graphical questions involving tangent slopes."
+    ],
+    "embedding": []
+  },
+  {
+    "id": "NCERT_MATH_11_LIM_10",
+    "chapter": "Limits and Derivatives",
+    "grade": 11,
+    "description": "The first principle of differentiation defines the derivative using limits. It measures the rate of change by finding the limit of the difference quotient as the change in the independent variable approaches zero. This definition forms the mathematical foundation for all derivative formulas.",
+    "keywords": [
+      "first principle",
+      "difference quotient",
+      "limit definition",
+      "derivative definition",
+      "delta x",
+      "increment",
+      "rate of change",
+      "foundation of differentiation"
+    ],
+    "misconceptions": [
+      "Treating the first principle as just another formula to memorize.",
+      "Cancelling terms before forming the difference quotient correctly.",
+      "Believing derivative formulas can be used without understanding their origin."
+    ],
+    "learning_objectives": [
+      "Compute derivatives using the first principle.",
+      "Interpret the difference quotient geometrically.",
+      "Understand how derivative formulas are derived from the limit definition."
+    ],
+    "revision_suggestions": [
+      "Practice deriving derivatives of simple polynomial functions using first principles.",
+      "Compare solutions obtained using first principles and standard formulas.",
+      "Review each algebraic manipulation involved in simplifying the difference quotient."
+    ],
+    "embedding": []
+  },
+  {
+    "id": "NCERT_MATH_11_LIM_11",
+    "chapter": "Limits and Derivatives",
+    "grade": 11,
+    "description": "Standard derivative formulas provide direct methods for differentiating commonly used functions without repeatedly applying the first principle. These formulas are derived from the limit definition and are used extensively in higher-level calculus and applications.",
+    "keywords": [
+      "standard derivatives",
+      "derivative formulas",
+      "power rule",
+      "constant rule",
+      "polynomial derivative",
+      "basic differentiation",
+      "formula",
+      "calculus"
+    ],
+    "misconceptions": [
+      "Applying derivative formulas without checking whether they are applicable.",
+      "Memorizing formulas without understanding the underlying concepts.",
+      "Confusing differentiation rules with algebraic simplification rules."
+    ],
+    "learning_objectives": [
+      "Apply standard derivative formulas accurately.",
+      "Identify appropriate formulas for different types of functions.",
+      "Relate standard formulas to the first principle of differentiation."
+    ],
+    "revision_suggestions": [
+      "Prepare a summary sheet of standard derivative formulas.",
+      "Practice identifying which derivative rule applies before solving.",
+      "Verify selected formulas by deriving them from the first principle."
     ],
     "embedding": []
   }
