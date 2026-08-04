@@ -2,29 +2,2466 @@
   {
     "id": "NCERT_MATH_11_LIM_01",
     "chapter": "Limits and Derivatives",
-    "grade": 12,
-    "description": "Understanding that the limit of f(x) as x approaches 'a' represents the value f(x) gets close to, not necessarily f(a). Direct substitution works only when the function is continuous at that point.",
+    "grade": 11,
+    "description": "A limit describes the value that a function approaches as the input variable approaches a specific point. The limit depends on the behavior of the function near the point rather than the actual value of the function at that point. Students should understand that a limit may exist even if the function is undefined at the point being considered.",
     "keywords": [
       "limit",
-      "substitution",
-      "indeterminate form",
-      "continuity",
-      "approaching zero",
-      "division by zero"
+      "approaching value",
+      "function behavior",
+      "limit of a function",
+      "approaches",
+      "neighbourhood",
+      "function value",
+      "undefined point"
     ],
     "misconceptions": [
-      "Believing 0/0 is equal to 0 or 1.",
-      "Assuming a limit cannot exist if direct substitution yields an undefined result.",
-      "Confusing f(a) with the limit of f(x) as x approaches a."
+      "Believing the limit is always equal to the function value at that point.",
+      "Assuming a limit cannot exist if the function is undefined.",
+      "Thinking a limit only depends on the value exactly at the point."
     ],
     "learning_objectives": [
-      "Evaluate simple algebraic limits using direct substitution.",
-      "Identify 0/0 indeterminate forms and apply factorization or rationalization before evaluating."
+      "Explain the intuitive meaning of the limit of a function.",
+      "Differentiate between the value of a function and the limit of the function.",
+      "Recognize situations where a limit exists even though the function value is undefined."
     ],
     "revision_suggestions": [
-      "Graph f(x) = (x^2 - 4)/(x - 2) and highlight the hole at x = 2.",
-      "Demonstrate tabular evaluation by plugging in values very close to x=2 (e.g., 1.999, 2.001)."
+      "Use graphs to compare function values and limiting values.",
+      "Evaluate limits by observing values approaching a point from nearby positions.",
+      "Discuss real-life examples where quantities approach a value without reaching it."
+    ],
+    "embedding": []
+  },
+  {
+    "id": "NCERT_MATH_11_LIM_02",
+    "chapter": "Limits and Derivatives",
+    "grade": 11,
+    "description": "The left-hand limit (LHL) and right-hand limit (RHL) describe the values a function approaches as the input approaches a point from the left and right respectively. A limit exists only when both one-sided limits exist and are equal.",
+    "keywords": [
+      "left hand limit",
+      "right hand limit",
+      "LHL",
+      "RHL",
+      "one sided limit",
+      "approach from left",
+      "approach from right",
+      "existence of limit"
+    ],
+    "misconceptions": [
+      "Assuming the left-hand limit alone determines the limit.",
+      "Believing unequal one-sided limits still produce a valid limit.",
+      "Confusing the direction of approach with the sign of the function."
+    ],
+    "learning_objectives": [
+      "Evaluate left-hand and right-hand limits separately.",
+      "Determine whether a limit exists by comparing LHL and RHL.",
+      "Interpret one-sided limits using graphical representations."
+    ],
+    "revision_suggestions": [
+      "Plot piecewise functions and compare LHL with RHL.",
+      "Practice evaluating limits from both sides using tables of values.",
+      "Use graphs to identify jump discontinuities where LHL and RHL differ."
+    ],
+    "embedding": []
+  },
+  {
+    "id": "NCERT_MATH_11_LIM_03",
+    "chapter": "Limits and Derivatives",
+    "grade": 11,
+    "description": "A limit exists at a point only if the function approaches the same finite value from both sides. The existence of a limit depends on the behavior of the function near the point and not on whether the function is defined there.",
+    "keywords": [
+      "existence of limit",
+      "equal limits",
+      "finite limit",
+      "LHL equals RHL",
+      "continuous behavior",
+      "approaching point"
+    ],
+    "misconceptions": [
+      "Thinking every function has a limit at every point.",
+      "Believing a limit exists whenever the function is defined.",
+      "Assuming discontinuous functions always have limits."
+    ],
+    "learning_objectives": [
+      "State the conditions required for the existence of a limit.",
+      "Identify situations where a limit does not exist.",
+      "Explain why equal one-sided limits are necessary."
+    ],
+    "revision_suggestions": [
+      "Analyze graphs where limits exist and where they fail to exist.",
+      "Compare removable and jump discontinuities.",
+      "Practice identifying existence of limits before computing them."
+    ],
+    "embedding": []
+  },
+  {
+    "id": "NCERT_MATH_11_LIM_04",
+    "chapter": "Limits and Derivatives",
+    "grade": 11,
+    "description": "The algebra of limits provides rules for evaluating limits involving sums, differences, products and quotients of functions. These properties simplify limit calculations provided the individual limits exist and the denominator does not approach zero in quotient expressions.",
+    "keywords": [
+      "algebra of limits",
+      "sum rule",
+      "difference rule",
+      "product rule",
+      "quotient rule",
+      "limit laws",
+      "limit properties",
+      "evaluation"
+    ],
+    "misconceptions": [
+      "Applying algebraic rules without checking whether individual limits exist.",
+      "Using the quotient rule when the denominator approaches zero.",
+      "Believing algebraic properties always work for indeterminate forms."
+    ],
+    "learning_objectives": [
+      "Apply standard algebraic laws of limits correctly.",
+      "Identify conditions under which algebraic limit rules are valid.",
+      "Recognize situations requiring alternative methods instead of direct application of limit laws."
+    ],
+    "revision_suggestions": [
+      "Solve exercises involving each algebraic limit property separately.",
+      "Compare problems where algebraic rules work directly with problems requiring factorization or rationalization.",
+      "Create a summary sheet of standard limit laws for revision."
+    ],
+    "embedding": []
+  },
+  {
+    "id": "NCERT_MATH_11_LIM_05",
+    "chapter": "Limits and Derivatives",
+    "grade": 11,
+    "description": "Indeterminate forms arise when direct substitution does not produce a meaningful limit, such as 0/0. These expressions do not represent the actual value of the limit but indicate that additional algebraic simplification, factorization, rationalization, or other limit techniques are required before evaluation.",
+    "keywords": [
+      "indeterminate form",
+      "0/0",
+      "undefined",
+      "factorization",
+      "rationalization",
+      "direct substitution",
+      "limit evaluation",
+      "algebraic simplification"
+    ],
+    "misconceptions": [
+      "Believing 0/0 is equal to 0.",
+      "Assuming 0/0 always means the limit does not exist.",
+      "Stopping the solution immediately after obtaining 0/0 by direct substitution."
+    ],
+    "learning_objectives": [
+      "Recognize indeterminate forms produced during limit evaluation.",
+      "Distinguish between undefined expressions and indeterminate forms.",
+      "Apply suitable algebraic techniques before evaluating the limit."
+    ],
+    "revision_suggestions": [
+      "Practice limits that require factorization before substitution.",
+      "Compare removable discontinuities with genuinely undefined expressions.",
+      "Create a checklist for identifying indeterminate forms before solving."
+    ],
+    "embedding": []
+  },
+  {
+    "id": "NCERT_MATH_11_LIM_06",
+    "chapter": "Limits and Derivatives",
+    "grade": 11,
+    "description": "Certain trigonometric limits, such as lim(x→0) sin(x)/x = 1, form the foundation for many derivative formulas and advanced calculus concepts. These standard limits are evaluated using geometric reasoning or established limit results rather than direct substitution.",
+    "keywords": [
+      "trigonometric limits",
+      "sin x by x",
+      "standard limits",
+      "limit at zero",
+      "cosine limit",
+      "tangent limit",
+      "calculus foundation",
+      "trigonometric identities"
+    ],
+    "misconceptions": [
+      "Trying to substitute x = 0 directly into every trigonometric limit.",
+      "Believing sin(x)/x equals 1 for every value of x.",
+      "Applying standard trigonometric limits outside their valid conditions."
+    ],
+    "learning_objectives": [
+      "Evaluate standard trigonometric limits correctly.",
+      "Identify situations where standard limit identities apply.",
+      "Relate trigonometric limits to derivative concepts."
+    ],
+    "revision_suggestions": [
+      "Memorize the standard trigonometric limit identities with their conditions.",
+      "Practice converting expressions into standard limit forms.",
+      "Use graphs to visualize why sin(x)/x approaches 1 as x approaches zero."
+    ],
+    "embedding": []
+  },
+  {
+    "id": "NCERT_MATH_11_LIM_07",
+    "chapter": "Limits and Derivatives",
+    "grade": 11,
+    "description": "Limits involving polynomial and rational functions are often evaluated using direct substitution when the function is continuous. If substitution produces an indeterminate form, algebraic techniques such as factorization or cancellation should be applied before evaluating the limit.",
+    "keywords": [
+      "polynomial limits",
+      "rational functions",
+      "factorization",
+      "continuous function",
+      "direct substitution",
+      "cancellation",
+      "limit evaluation",
+      "removable discontinuity"
+    ],
+    "misconceptions": [
+      "Always using direct substitution even after obtaining 0/0.",
+      "Cancelling terms incorrectly before factorization.",
+      "Assuming every rational function is discontinuous."
+    ],
+    "learning_objectives": [
+      "Evaluate limits of polynomial functions using direct substitution.",
+      "Solve rational function limits using algebraic simplification.",
+      "Recognize when continuity allows immediate evaluation."
+    ],
+    "revision_suggestions": [
+      "Practice rational function limits that require factorization.",
+      "Compare continuous and discontinuous rational functions graphically.",
+      "Review common algebraic identities used in limit simplification."
+    ],
+    "embedding": []
+  },
+  {
+    "id": "NCERT_MATH_11_LIM_08",
+    "chapter": "Limits and Derivatives",
+    "grade": 11,
+    "description": "A derivative represents the instantaneous rate of change of one quantity with respect to another. It measures how rapidly a function changes at a particular point and provides the mathematical foundation for describing motion, growth, and change in science and engineering.",
+    "keywords": [
+      "derivative",
+      "rate of change",
+      "instantaneous change",
+      "velocity",
+      "slope",
+      "change in function",
+      "calculus",
+      "motion"
+    ],
+    "misconceptions": [
+      "Confusing average rate of change with instantaneous rate of change.",
+      "Believing derivatives only apply to motion problems.",
+      "Assuming the derivative represents the value of the function rather than its rate of change."
+    ],
+    "learning_objectives": [
+      "Explain the derivative as an instantaneous rate of change.",
+      "Differentiate between average and instantaneous rates of change.",
+      "Relate derivatives to real-world applications involving changing quantities."
+    ],
+    "revision_suggestions": [
+      "Use distance-time graphs to compare average and instantaneous velocity.",
+      "Interpret derivatives using real-life examples such as population growth and speed.",
+      "Practice identifying quantities that represent rates of change."
+    ],
+    "embedding": []
+  },
+  {
+    "id": "NCERT_MATH_11_LIM_09",
+    "chapter": "Limits and Derivatives",
+    "grade": 11,
+    "description": "The derivative of a function at a point represents the slope of the tangent drawn to the curve at that point. Unlike the slope of a secant line, which measures the average rate of change between two points, the tangent gives the instantaneous rate of change exactly at one point.",
+    "keywords": [
+      "slope of tangent",
+      "tangent line",
+      "derivative",
+      "instantaneous slope",
+      "secant line",
+      "curve",
+      "gradient",
+      "rate of change"
+    ],
+    "misconceptions": [
+      "Believing the tangent touches the curve at multiple nearby points.",
+      "Confusing the slope of a secant line with the slope of a tangent.",
+      "Assuming every point on every curve has a tangent."
+    ],
+    "learning_objectives": [
+      "Interpret the derivative as the slope of the tangent to a curve.",
+      "Differentiate between secant and tangent lines.",
+      "Relate graphical interpretation of derivatives to rate of change."
+    ],
+    "revision_suggestions": [
+      "Draw secant and tangent lines on graphs to compare their slopes.",
+      "Use graphing software to visualize tangent lines at different points.",
+      "Solve graphical questions involving tangent slopes."
+    ],
+    "embedding": []
+  },
+  {
+    "id": "NCERT_MATH_11_LIM_10",
+    "chapter": "Limits and Derivatives",
+    "grade": 11,
+    "description": "The first principle of differentiation defines the derivative using limits. It measures the rate of change by finding the limit of the difference quotient as the change in the independent variable approaches zero. This definition forms the mathematical foundation for all derivative formulas.",
+    "keywords": [
+      "first principle",
+      "difference quotient",
+      "limit definition",
+      "derivative definition",
+      "delta x",
+      "increment",
+      "rate of change",
+      "foundation of differentiation"
+    ],
+    "misconceptions": [
+      "Treating the first principle as just another formula to memorize.",
+      "Cancelling terms before forming the difference quotient correctly.",
+      "Believing derivative formulas can be used without understanding their origin."
+    ],
+    "learning_objectives": [
+      "Compute derivatives using the first principle.",
+      "Interpret the difference quotient geometrically.",
+      "Understand how derivative formulas are derived from the limit definition."
+    ],
+    "revision_suggestions": [
+      "Practice deriving derivatives of simple polynomial functions using first principles.",
+      "Compare solutions obtained using first principles and standard formulas.",
+      "Review each algebraic manipulation involved in simplifying the difference quotient."
+    ],
+    "embedding": []
+  },
+  {
+    "id": "NCERT_MATH_11_LIM_11",
+    "chapter": "Limits and Derivatives",
+    "grade": 11,
+    "description": "Standard derivative formulas provide direct methods for differentiating commonly used functions without repeatedly applying the first principle. These formulas are derived from the limit definition and are used extensively in higher-level calculus and applications.",
+    "keywords": [
+      "standard derivatives",
+      "derivative formulas",
+      "power rule",
+      "constant rule",
+      "polynomial derivative",
+      "basic differentiation",
+      "formula",
+      "calculus"
+    ],
+    "misconceptions": [
+      "Applying derivative formulas without checking whether they are applicable.",
+      "Memorizing formulas without understanding the underlying concepts.",
+      "Confusing differentiation rules with algebraic simplification rules."
+    ],
+    "learning_objectives": [
+      "Apply standard derivative formulas accurately.",
+      "Identify appropriate formulas for different types of functions.",
+      "Relate standard formulas to the first principle of differentiation."
+    ],
+    "revision_suggestions": [
+      "Prepare a summary sheet of standard derivative formulas.",
+      "Practice identifying which derivative rule applies before solving.",
+      "Verify selected formulas by deriving them from the first principle."
     ],
     "embedding": []
   }
+  ,
+{
+  "id": "NCERT_MATH_12_CONT_01",
+  "chapter": "Continuity and Differentiability",
+  "grade": 12,
+  "description": "A function is continuous at a point if its value, left-hand limit, and right-hand limit all exist and are equal at that point. Continuity describes an unbroken graph with no jumps, holes, or abrupt interruptions.",
+  "keywords": [
+    "continuity",
+    "continuous function",
+    "continuous at a point",
+    "LHL equals RHL",
+    "function value",
+    "hole in graph",
+    "jump discontinuity",
+    "is this function continuous"
+  ],
+  "misconceptions": [
+    "Believing a graph is continuous simply because it can be drawn without lifting the pencil.",
+    "Assuming continuity depends only on the existence of the function value.",
+    "Thinking equal left-hand and right-hand limits alone guarantee continuity."
+  ],
+  "learning_objectives": [
+    "State the mathematical conditions for continuity at a point.",
+    "Determine whether a function is continuous using limits and function values.",
+    "Interpret continuity using graphs."
+  ],
+  "revision_suggestions": [
+    "Practice identifying holes, jumps, and removable discontinuities from graphs.",
+    "Verify continuity using the three mathematical conditions.",
+    "Compare continuous and discontinuous functions graphically."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_CONT_02",
+  "chapter": "Continuity and Differentiability",
+  "grade": 12,
+  "description": "Continuous functions remain continuous under algebraic operations such as addition, subtraction, multiplication, composition, and division wherever the denominator is non-zero. These properties simplify the analysis of complex functions.",
+  "keywords": [
+    "algebra of continuous functions",
+    "sum of continuous functions",
+    "product of continuous functions",
+    "quotient of continuous functions",
+    "composition of functions",
+    "continuous operations",
+    "continuity rules"
+  ],
+  "misconceptions": [
+    "Assuming every quotient of continuous functions is continuous.",
+    "Ignoring points where the denominator becomes zero.",
+    "Believing continuity is lost whenever multiple functions are combined."
+  ],
+  "learning_objectives": [
+    "Apply continuity properties to combined functions.",
+    "Identify restrictions on continuity for quotient functions.",
+    "Analyze continuity after algebraic operations."
+  ],
+  "revision_suggestions": [
+    "Solve continuity questions involving composite functions.",
+    "Identify domain restrictions before applying continuity rules.",
+    "Review examples involving rational functions."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_CONT_03",
+  "chapter": "Continuity and Differentiability",
+  "grade": 12,
+  "description": "A function is differentiable at a point if its derivative exists at that point. Differentiability implies that the function has a unique tangent and changes smoothly without sharp corners, cusps, or vertical tangents.",
+  "keywords": [
+    "differentiability",
+    "derivative exists",
+    "smooth curve",
+    "tangent",
+    "sharp corner",
+    "cusp",
+    "is this function differentiable",
+    "derivative at a point"
+  ],
+  "misconceptions": [
+    "Believing every continuous function is differentiable.",
+    "Thinking sharp corners still have derivatives.",
+    "Confusing continuity with differentiability."
+  ],
+  "learning_objectives": [
+    "Define differentiability at a point.",
+    "Identify graphs where derivatives do not exist.",
+    "Differentiate between continuous and differentiable functions."
+  ],
+  "revision_suggestions": [
+    "Study graphs with cusps, corners, and vertical tangents.",
+    "Compare differentiable and non-differentiable functions visually.",
+    "Practice identifying differentiability before calculating derivatives."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_CONT_04",
+  "chapter": "Continuity and Differentiability",
+  "grade": 12,
+  "description": "Every differentiable function is continuous, but the converse is not always true. A function may be continuous yet fail to be differentiable due to sharp turns, cusps, or abrupt changes in direction.",
+  "keywords": [
+    "continuity vs differentiability",
+    "differentiable implies continuous",
+    "continuous not differentiable",
+    "corner point",
+    "cusp",
+    "relationship",
+    "continuity theorem"
+  ],
+  "misconceptions": [
+    "Believing continuity automatically guarantees differentiability.",
+    "Assuming differentiability and continuity are identical concepts.",
+    "Ignoring graphical features that prevent differentiability."
+  ],
+  "learning_objectives": [
+    "Explain the relationship between continuity and differentiability.",
+    "Provide examples where continuity does not imply differentiability.",
+    "Interpret the relationship using graphical reasoning."
+  ],
+  "revision_suggestions": [
+    "Compare graphs that are continuous but not differentiable.",
+    "Summarize the implication 'Differentiable ⇒ Continuous' with examples.",
+    "Solve conceptual questions distinguishing the two properties."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_12_CONT_05",
+  "chapter": "Continuity and Differentiability",
+  "grade": 12,
+  "description": "The Chain Rule is used to differentiate composite functions where one function is nested inside another. Instead of differentiating the entire expression directly, the derivative is obtained by multiplying the derivative of the outer function by the derivative of the inner function.",
+  "keywords": [
+    "chain rule",
+    "composite function",
+    "nested function",
+    "outer function",
+    "inner function",
+    "differentiation",
+    "composite differentiation",
+    "function inside function"
+  ],
+  "misconceptions": [
+    "Differentiating only the outer function and ignoring the inner function.",
+    "Applying the Chain Rule to functions that are not composite.",
+    "Confusing the Chain Rule with the Product Rule."
+  ],
+  "learning_objectives": [
+    "Identify composite functions that require the Chain Rule.",
+    "Apply the Chain Rule correctly to differentiate composite functions.",
+    "Distinguish between Chain Rule and other differentiation rules."
+  ],
+  "revision_suggestions": [
+    "Practice identifying inner and outer functions before differentiating.",
+    "Compare Chain Rule problems with Product Rule examples.",
+    "Solve increasingly complex composite function questions."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_CONT_06",
+  "chapter": "Continuity and Differentiability",
+  "grade": 12,
+  "description": "Implicit differentiation is used when a relationship between variables is given without expressing one variable explicitly as a function of the other. By differentiating both sides with respect to the independent variable and applying differentiation rules, the required derivative can be obtained.",
+  "keywords": [
+    "implicit differentiation",
+    "implicit function",
+    "dy/dx",
+    "differentiate both sides",
+    "implicit equation",
+    "chain rule",
+    "derivative",
+    "equation involving x and y"
+  ],
+  "misconceptions": [
+    "Treating y as a constant while differentiating.",
+    "Forgetting to multiply by dy/dx when differentiating terms containing y.",
+    "Attempting to rewrite every implicit equation into explicit form before differentiating."
+  ],
+  "learning_objectives": [
+    "Recognize equations requiring implicit differentiation.",
+    "Differentiate implicit functions correctly.",
+    "Solve for dy/dx after differentiating both sides."
+  ],
+  "revision_suggestions": [
+    "Practice implicit differentiation using circles and conic equations.",
+    "Review Chain Rule applications involving dependent variables.",
+    "Verify solutions by checking the final expression for dy/dx."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_CONT_07",
+  "chapter": "Continuity and Differentiability",
+  "grade": 12,
+  "description": "Derivatives of inverse trigonometric functions are obtained using standard differentiation formulas under their principal value domains. These derivatives are widely used in calculus problems involving composite functions and implicit differentiation.",
+  "keywords": [
+    "inverse trigonometric derivatives",
+    "sin inverse",
+    "cos inverse",
+    "tan inverse",
+    "principal value",
+    "inverse trigonometric functions",
+    "standard derivative formulas",
+    "arc functions"
+  ],
+  "misconceptions": [
+    "Confusing inverse trigonometric functions with reciprocal trigonometric functions.",
+    "Ignoring domain restrictions while applying derivative formulas.",
+    "Using incorrect signs in inverse trigonometric derivative formulas."
+  ],
+  "learning_objectives": [
+    "Apply derivative formulas for inverse trigonometric functions.",
+    "Differentiate between inverse and reciprocal trigonometric functions.",
+    "Use inverse trigonometric derivatives within composite functions."
+  ],
+  "revision_suggestions": [
+    "Prepare a summary sheet of inverse trigonometric derivative formulas.",
+    "Practice mixed differentiation problems involving inverse trigonometric functions.",
+    "Review principal value branches before solving derivative questions."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_12_CONT_08",
+  "chapter": "Continuity and Differentiability",
+  "grade": 12,
+  "description": "Logarithmic differentiation is a technique used to differentiate functions where both the base and exponent involve variables or when a function is expressed as a product, quotient, or power of several factors. Taking the natural logarithm simplifies the expression before differentiation.",
+  "keywords": [
+    "logarithmic differentiation",
+    "natural logarithm",
+    "ln",
+    "variable exponent",
+    "power function",
+    "product of functions",
+    "quotient of functions",
+    "differentiate using logarithms"
+  ],
+  "misconceptions": [
+    "Applying logarithmic differentiation to every function unnecessarily.",
+    "Forgetting to differentiate both sides after taking logarithms.",
+    "Ignoring logarithmic properties while simplifying expressions."
+  ],
+  "learning_objectives": [
+    "Identify functions that require logarithmic differentiation.",
+    "Apply logarithmic properties before differentiation.",
+    "Differentiate exponential and variable-power functions correctly."
+  ],
+  "revision_suggestions": [
+    "Practice problems involving x^x and similar variable exponent functions.",
+    "Review logarithm identities before differentiation.",
+    "Compare ordinary differentiation with logarithmic differentiation for the same function."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_CONT_09",
+  "chapter": "Continuity and Differentiability",
+  "grade": 12,
+  "description": "Parametric differentiation is used when both x and y are expressed as functions of a third variable. The derivative dy/dx is obtained by dividing dy/dt by dx/dt, provided dx/dt is non-zero.",
+  "keywords": [
+    "parametric differentiation",
+    "parametric equations",
+    "dy by dx",
+    "dx by dt",
+    "dy by dt",
+    "parameter",
+    "parametric curve",
+    "chain rule"
+  ],
+  "misconceptions": [
+    "Differentiating y directly with respect to x instead of the parameter.",
+    "Forgetting to divide dy/dt by dx/dt.",
+    "Ignoring cases where dx/dt equals zero."
+  ],
+  "learning_objectives": [
+    "Recognize parametric equations.",
+    "Compute dy/dx using parametric differentiation.",
+    "Interpret the derivative of a parametric curve geometrically."
+  ],
+  "revision_suggestions": [
+    "Practice differentiating common parametric curves.",
+    "Review Chain Rule concepts before solving parametric problems.",
+    "Verify each step by calculating both dy/dt and dx/dt separately."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_CONT_10",
+  "chapter": "Continuity and Differentiability",
+  "grade": 12,
+  "description": "The second-order derivative measures how the first derivative changes with respect to the independent variable. It provides information about the curvature of a graph and is widely used to study concavity, points of inflection, and optimization problems.",
+  "keywords": [
+    "second order derivative",
+    "second derivative",
+    "d2y by dx2",
+    "curvature",
+    "concavity",
+    "point of inflection",
+    "higher order derivatives",
+    "optimization"
+  ],
+  "misconceptions": [
+    "Thinking the second derivative is simply the square of the first derivative.",
+    "Confusing first-order and second-order derivatives.",
+    "Using the second derivative test without checking whether the first derivative is zero."
+  ],
+  "learning_objectives": [
+    "Compute second-order derivatives correctly.",
+    "Interpret the physical and graphical meaning of the second derivative.",
+    "Use second-order derivatives in curve analysis and optimization."
+  ],
+  "revision_suggestions": [
+    "Practice differentiating functions twice.",
+    "Relate second derivatives to graph concavity using graphical examples.",
+    "Solve optimization problems using both first and second derivative tests."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_12_INT_01",
+  "chapter": "Integrals",
+  "grade": 12,
+  "description": "Integration is the inverse process of differentiation. If differentiating a function produces another function, integration is used to recover the original function, known as the antiderivative. Since the derivative of a constant is zero, every indefinite integral includes an arbitrary constant of integration (C).",
+  "keywords": [
+    "integration",
+    "antiderivative",
+    "inverse of differentiation",
+    "indefinite integral",
+    "constant of integration",
+    "integral meaning",
+    "what is integration",
+    "recover original function",
+    "integration basics"
+  ],
+  "misconceptions": [
+    "Believing integration simply reverses differentiation without adding the constant of integration.",
+    "Thinking every function has only one antiderivative.",
+    "Confusing indefinite integrals with definite integrals."
+  ],
+  "learning_objectives": [
+    "Explain integration as the inverse operation of differentiation.",
+    "Determine antiderivatives of elementary functions.",
+    "Understand the necessity of the constant of integration."
+  ],
+  "revision_suggestions": [
+    "Create a comparison chart between differentiation and integration.",
+    "Practice finding antiderivatives of basic polynomial functions.",
+    "Review why different antiderivatives differ only by a constant."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_INT_02",
+  "chapter": "Integrals",
+  "grade": 12,
+  "description": "The method of substitution simplifies an integral by replacing a complicated expression with a new variable. This technique is especially useful when the integrand contains a composite function whose derivative is also present.",
+  "keywords": [
+    "integration by substitution",
+    "u substitution",
+    "change of variable",
+    "composite function",
+    "when to use substitution",
+    "u method",
+    "chain rule reverse",
+    "integration technique"
+  ],
+  "misconceptions": [
+    "Choosing substitution even when the derivative of the inner function is absent.",
+    "Forgetting to change the differential while substituting.",
+    "Failing to substitute back into the original variable after integration."
+  ],
+  "learning_objectives": [
+    "Identify integrals suitable for substitution.",
+    "Apply substitution correctly to simplify integrals.",
+    "Convert the final answer back to the original variable."
+  ],
+  "revision_suggestions": [
+    "Practice recognizing composite functions before selecting substitution.",
+    "Compare substitution problems with integration by parts questions.",
+    "Create a checklist for applying substitution correctly."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_INT_03",
+  "chapter": "Integrals",
+  "grade": 12,
+  "description": "Integration by partial fractions is used to integrate rational functions by decomposing them into simpler fractions. The method requires factorizing the denominator completely before expressing the function as a sum of simpler rational expressions.",
+  "keywords": [
+    "partial fractions",
+    "rational function",
+    "factorization",
+    "integration of rational functions",
+    "proper fraction",
+    "improper fraction",
+    "partial fraction decomposition",
+    "when to use partial fractions"
+  ],
+  "misconceptions": [
+    "Applying partial fractions before factorizing the denominator completely.",
+    "Using partial fractions for expressions that are not rational functions.",
+    "Ignoring improper fractions that should first be converted into proper fractions."
+  ],
+  "learning_objectives": [
+    "Recognize rational functions suitable for partial fraction decomposition.",
+    "Decompose rational expressions into simpler fractions.",
+    "Integrate each partial fraction accurately."
+  ],
+  "revision_suggestions": [
+    "Review factorization techniques before practicing partial fractions.",
+    "Solve examples with repeated and distinct linear factors.",
+    "Practice deciding whether substitution or partial fractions is the better method."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_12_INT_04",
+  "chapter": "Integrals",
+  "grade": 12,
+  "description": "Integration by parts is based on the reverse application of the Product Rule of differentiation. It is particularly useful when the integrand is a product of two functions where one function becomes simpler upon differentiation and the other can be integrated easily.",
+  "keywords": [
+    "integration by parts",
+    "product rule reverse",
+    "LIATE rule",
+    "ILATE rule",
+    "when to use integration by parts",
+    "product of functions",
+    "integration technique",
+    "uv formula"
+  ],
+  "misconceptions": [
+    "Applying integration by parts when substitution is a simpler method.",
+    "Choosing the wrong function as the first function (u).",
+    "Forgetting the negative sign while applying the formula.",
+    "Stopping after one application when repeated application is required."
+  ],
+  "learning_objectives": [
+    "Identify integrals suitable for integration by parts.",
+    "Select appropriate functions using LIATE/ILATE guidelines.",
+    "Apply the integration by parts formula accurately."
+  ],
+  "revision_suggestions": [
+    "Create a decision tree for choosing between substitution and integration by parts.",
+    "Practice selecting the correct function as u before solving.",
+    "Solve examples requiring repeated application of integration by parts."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_INT_05",
+  "chapter": "Integrals",
+  "grade": 12,
+  "description": "Some integrals involving rational, irrational, exponential, logarithmic, or trigonometric expressions require special algebraic identities or standard transformations before integration. Selecting the appropriate technique is often the most important step in solving these problems.",
+  "keywords": [
+    "special integrals",
+    "irrational functions",
+    "rational functions",
+    "trigonometric integrals",
+    "logarithmic integrals",
+    "standard forms",
+    "which integration method",
+    "integration techniques"
+  ],
+  "misconceptions": [
+    "Trying to solve every integral using the same method.",
+    "Ignoring algebraic simplification before integration.",
+    "Applying standard formulas without checking whether the expression matches the required form."
+  ],
+  "learning_objectives": [
+    "Recognize different categories of special integrals.",
+    "Choose appropriate integration techniques based on the integrand.",
+    "Apply algebraic simplifications before integration whenever necessary."
+  ],
+  "revision_suggestions": [
+    "Prepare a chart matching common integral forms with suitable methods.",
+    "Practice identifying the first step before performing calculations.",
+    "Review standard trigonometric identities used in integration."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_INT_06",
+  "chapter": "Integrals",
+  "grade": 12,
+  "description": "A definite integral can be interpreted as the limit of a sum of infinitely many small quantities. This interpretation provides the mathematical foundation for calculating areas, accumulated quantities, and other applications of integration.",
+  "keywords": [
+    "definite integral",
+    "limit of a sum",
+    "riemann sum",
+    "area under curve",
+    "accumulation",
+    "partition",
+    "small intervals",
+    "integration meaning"
+  ],
+  "misconceptions": [
+    "Thinking a definite integral is simply an indefinite integral with limits.",
+    "Ignoring the geometric interpretation of the definite integral.",
+    "Confusing the interval of integration with the function being integrated."
+  ],
+  "learning_objectives": [
+    "Interpret a definite integral as the limit of a Riemann sum.",
+    "Relate definite integrals to accumulated quantities.",
+    "Connect the geometric meaning of integration with area."
+  ],
+  "revision_suggestions": [
+    "Draw rectangles under curves to visualize Riemann sums.",
+    "Study how increasing the number of partitions improves approximation.",
+    "Compare numerical approximations with exact integral values."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_12_INT_07",
+  "chapter": "Integrals",
+  "grade": 12,
+  "description": "The Fundamental Theorem of Calculus establishes the connection between differentiation and definite integration. It states that differentiation and integration are inverse processes under appropriate conditions, allowing definite integrals to be evaluated using antiderivatives.",
+  "keywords": [
+    "fundamental theorem of calculus",
+    "FTC",
+    "integration and differentiation",
+    "inverse operations",
+    "definite integral evaluation",
+    "antiderivative",
+    "calculus theorem",
+    "evaluation of definite integrals"
+  ],
+  "misconceptions": [
+    "Believing the theorem applies to every function without continuity conditions.",
+    "Confusing the Fundamental Theorem of Calculus with the definition of an indefinite integral.",
+    "Thinking differentiation and integration always cancel each other without considering limits."
+  ],
+  "learning_objectives": [
+    "State the Fundamental Theorem of Calculus.",
+    "Explain the relationship between differentiation and definite integration.",
+    "Evaluate definite integrals using antiderivatives."
+  ],
+  "revision_suggestions": [
+    "Review the connection between derivatives and antiderivatives using graphical examples.",
+    "Practice evaluating definite integrals directly using the theorem.",
+    "Compare numerical area estimation with exact evaluation using the theorem."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_INT_08",
+  "chapter": "Integrals",
+  "grade": 12,
+  "description": "Definite integrals satisfy several algebraic and symmetry properties that simplify calculations without performing complete integration. These include interval reversal, additive properties over adjacent intervals, and symmetry identities for even and odd functions.",
+  "keywords": [
+    "properties of definite integrals",
+    "symmetry",
+    "even function",
+    "odd function",
+    "interval reversal",
+    "integral properties",
+    "definite integral identities",
+    "shortcut methods"
+  ],
+  "misconceptions": [
+    "Applying symmetry properties to functions that are neither even nor odd.",
+    "Ignoring changes in sign when reversing the limits of integration.",
+    "Memorizing properties without understanding when they apply."
+  ],
+  "learning_objectives": [
+    "Apply standard properties of definite integrals correctly.",
+    "Recognize symmetry in integrals involving even and odd functions.",
+    "Simplify definite integrals using algebraic identities."
+  ],
+  "revision_suggestions": [
+    "Prepare a summary sheet of important definite integral properties.",
+    "Practice identifying symmetry before attempting calculations.",
+    "Solve problems that can be simplified using interval properties."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_INT_09",
+  "chapter": "Integrals",
+  "grade": 12,
+  "description": "Definite integrals involving substitution require changing both the variable and the corresponding limits of integration. Updating the limits correctly eliminates the need to substitute back into the original variable after integration.",
+  "keywords": [
+    "definite integral substitution",
+    "change of limits",
+    "u substitution",
+    "variable substitution",
+    "definite integration",
+    "change of variable",
+    "integration technique",
+    "updating limits"
+  ],
+  "misconceptions": [
+    "Changing the variable but forgetting to change the limits of integration.",
+    "Substituting back into the original variable after already changing the limits.",
+    "Using the original limits after substitution."
+  ],
+  "learning_objectives": [
+    "Apply substitution correctly in definite integrals.",
+    "Update integration limits after changing variables.",
+    "Evaluate definite integrals efficiently without unnecessary back-substitution."
+  ],
+  "revision_suggestions": [
+    "Practice substitution problems where the limits change after variable transformation.",
+    "Create a step-by-step checklist for definite integral substitution.",
+    "Compare solutions using changed limits versus back-substitution to understand both approaches."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_11_TRIG_01",
+  "chapter": "Trigonometric Functions",
+  "grade": 11,
+  "description": "Radian measure is the standard unit for measuring angles in higher mathematics and calculus. Unlike degrees, radians are directly related to the radius and arc length of a circle, making them essential for trigonometric functions, limits, and derivatives.",
+  "keywords": [
+    "radian",
+    "degree",
+    "radian vs degree",
+    "angle measure",
+    "pi radians",
+    "convert degrees to radians",
+    "arc length",
+    "why radians"
+  ],
+  "misconceptions": [
+    "Believing degrees and radians are different types of angles rather than different units.",
+    "Using degree values directly in calculus formulas that require radians.",
+    "Confusing π radians with 180 degrees."
+  ],
+  "learning_objectives": [
+    "Convert angles between degrees and radians.",
+    "Explain why radians are preferred in calculus.",
+    "Interpret radian measure geometrically using the unit circle."
+  ],
+  "revision_suggestions": [
+    "Practice degree-radian conversion exercises.",
+    "Draw the unit circle showing common angles in both units.",
+    "Memorize frequently used radian values."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_TRIG_02",
+  "chapter": "Trigonometric Functions",
+  "grade": 11,
+  "description": "Standard trigonometric ratios are the exact values of sine, cosine, tangent, cosecant, secant, and cotangent at commonly used angles such as 0°, 30°, 45°, 60°, and 90°. These values form the basis for solving trigonometric equations and simplifying identities.",
+  "keywords": [
+    "standard angles",
+    "sin 30",
+    "cos 60",
+    "tan 45",
+    "exact values",
+    "unit circle",
+    "trigonometric ratios",
+    "memorize trig values"
+  ],
+  "misconceptions": [
+    "Memorizing values without understanding their geometric origin.",
+    "Confusing sine and cosine values at complementary angles.",
+    "Using incorrect values for tangent at undefined angles."
+  ],
+  "learning_objectives": [
+    "Recall exact trigonometric ratios of standard angles.",
+    "Use standard values to solve trigonometric problems.",
+    "Relate exact values to the unit circle."
+  ],
+  "revision_suggestions": [
+    "Practice deriving standard values using special triangles.",
+    "Create flashcards for commonly used trigonometric ratios.",
+    "Verify values using the unit circle."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_TRIG_03",
+  "chapter": "Trigonometric Functions",
+  "grade": 11,
+  "description": "The sign of each trigonometric function depends on the quadrant in which the angle lies. Using the ASTC (All Students Take Calculus) rule or unit circle reasoning helps determine whether sine, cosine, and tangent are positive or negative.",
+  "keywords": [
+    "quadrants",
+    "ASTC",
+    "signs of trigonometric functions",
+    "positive sine",
+    "negative cosine",
+    "unit circle",
+    "quadrant rule",
+    "trigonometric signs"
+  ],
+  "misconceptions": [
+    "Assuming trigonometric ratios are always positive.",
+    "Confusing quadrant numbering.",
+    "Applying incorrect signs while simplifying identities or solving equations."
+  ],
+  "learning_objectives": [
+    "Determine the sign of trigonometric functions in each quadrant.",
+    "Apply quadrant rules while evaluating expressions.",
+    "Interpret trigonometric signs using the unit circle."
+  ],
+  "revision_suggestions": [
+    "Draw the unit circle showing the sign of each function in every quadrant.",
+    "Practice evaluating trigonometric ratios for different quadrants.",
+    "Review ASTC with multiple examples."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_11_TRIG_04",
+  "chapter": "Trigonometric Functions",
+  "grade": 11,
+  "description": "Fundamental trigonometric identities establish relationships between trigonometric functions and are used to simplify expressions, verify identities, and solve equations. These identities are derived from the Pythagorean theorem and properties of the unit circle.",
+  "keywords": [
+    "trigonometric identities",
+    "fundamental identities",
+    "Pythagorean identity",
+    "sin squared plus cos squared",
+    "identity proof",
+    "verify identity",
+    "simplify trigonometric expression",
+    "trig formulas"
+  ],
+  "misconceptions": [
+    "Applying identities incorrectly by changing one side of an equation without justification.",
+    "Confusing trigonometric identities with trigonometric equations.",
+    "Using identities without checking domain restrictions."
+  ],
+  "learning_objectives": [
+    "Recall and apply fundamental trigonometric identities.",
+    "Simplify expressions using appropriate identities.",
+    "Verify trigonometric identities through logical transformations."
+  ],
+  "revision_suggestions": [
+    "Create a formula sheet containing all fundamental identities.",
+    "Practice identity verification by transforming one side only.",
+    "Review derivations using the unit circle."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_TRIG_05",
+  "chapter": "Trigonometric Functions",
+  "grade": 11,
+  "description": "Sum and difference formulae express the trigonometric ratios of the sum or difference of two angles in terms of individual angles. These formulae are essential for proving identities, solving equations, and deriving multiple-angle relationships.",
+  "keywords": [
+    "sum formula",
+    "difference formula",
+    "sin(A+B)",
+    "cos(A+B)",
+    "tan(A+B)",
+    "angle addition",
+    "angle subtraction",
+    "trigonometric formula"
+  ],
+  "misconceptions": [
+    "Interchanging the signs in sine and cosine addition formulas.",
+    "Using the same formula for both sine and cosine.",
+    "Memorizing formulas without understanding their derivation."
+  ],
+  "learning_objectives": [
+    "Apply sum and difference formulae correctly.",
+    "Use addition formulas to evaluate trigonometric expressions.",
+    "Derive related identities from angle addition formulas."
+  ],
+  "revision_suggestions": [
+    "Practice deriving double-angle formulas from addition formulas.",
+    "Create comparison tables for sine, cosine, and tangent formulas.",
+    "Solve identity proofs involving angle addition."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_TRIG_06",
+  "chapter": "Trigonometric Functions",
+  "grade": 11,
+  "description": "Multiple-angle and sub-multiple-angle formulae express trigonometric functions of angles such as 2A, 3A, and A/2 in terms of A. These formulas simplify calculations and are widely used in solving equations, proving identities, and calculus applications.",
+  "keywords": [
+    "double angle",
+    "triple angle",
+    "half angle",
+    "multiple angle formulas",
+    "sub multiple angle",
+    "cos2A",
+    "sin2A",
+    "trigonometric transformations"
+  ],
+  "misconceptions": [
+    "Confusing double-angle formulas with addition formulas.",
+    "Using incorrect signs in half-angle formulas.",
+    "Applying formulas without considering quadrant restrictions."
+  ],
+  "learning_objectives": [
+    "Apply multiple-angle and half-angle formulas accurately.",
+    "Transform expressions into simpler forms using angle identities.",
+    "Select the appropriate formula based on the given expression."
+  ],
+  "revision_suggestions": [
+    "Prepare a summary sheet of double-angle, triple-angle, and half-angle formulas.",
+    "Practice converting expressions between equivalent forms.",
+    "Solve mixed problems requiring several angle transformation formulas."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_11_TRIG_07",
+  "chapter": "Trigonometric Functions",
+  "grade": 11,
+  "description": "Trigonometric equations often have infinitely many solutions because trigonometric functions are periodic. The general solution combines the principal solution with the periodic nature of the function to represent all possible solutions.",
+  "keywords": [
+    "general solution",
+    "trigonometric equations",
+    "principal solution",
+    "periodicity",
+    "all solutions",
+    "solve trig equation",
+    "sin x equals",
+    "cos x equals"
+  ],
+  "misconceptions": [
+    "Reporting only the principal solution instead of the general solution.",
+    "Using the wrong period for sine, cosine, or tangent.",
+    "Confusing the general solution with the solutions in a specified interval."
+  ],
+  "learning_objectives": [
+    "Determine the principal solution of trigonometric equations.",
+    "Write the complete general solution using periodicity.",
+    "Distinguish between general solutions and interval-based solutions."
+  ],
+  "revision_suggestions": [
+    "Practice writing both principal and general solutions for common trigonometric equations.",
+    "Review the periods of sine, cosine, and tangent functions.",
+    "Use the unit circle to verify multiple valid solutions."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_TRIG_08",
+  "chapter": "Trigonometric Functions",
+  "grade": 11,
+  "description": "Graphs of trigonometric functions illustrate their periodic nature, amplitude, symmetry, and intercepts. Understanding these graphs helps students visualize transformations, identify maxima and minima, and interpret trigonometric equations graphically.",
+  "keywords": [
+    "graph of sine",
+    "graph of cosine",
+    "graph of tangent",
+    "periodic graph",
+    "trigonometric graphs",
+    "amplitude",
+    "period",
+    "graph transformations"
+  ],
+  "misconceptions": [
+    "Confusing the graphs of sine and cosine.",
+    "Assuming tangent has a maximum or minimum value.",
+    "Ignoring vertical asymptotes while sketching tangent graphs."
+  ],
+  "learning_objectives": [
+    "Sketch graphs of sine, cosine, and tangent functions.",
+    "Identify important graphical properties such as period and amplitude.",
+    "Interpret solutions of trigonometric equations using graphs."
+  ],
+  "revision_suggestions": [
+    "Draw graphs over one complete period before extending them.",
+    "Compare the graphs of sine, cosine, and tangent on the same axes.",
+    "Practice identifying intercepts, maxima, minima, and asymptotes."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_TRIG_09",
+  "chapter": "Trigonometric Functions",
+  "grade": 11,
+  "description": "The domain of a trigonometric function consists of all input values for which the function is defined, while the range consists of all possible output values. Understanding domain and range helps identify restrictions and correctly solve trigonometric equations.",
+  "keywords": [
+    "domain",
+    "range",
+    "domain of sine",
+    "range of cosine",
+    "domain of tangent",
+    "undefined values",
+    "function restrictions",
+    "trigonometric domain"
+  ],
+  "misconceptions": [
+    "Assuming all trigonometric functions have the same domain and range.",
+    "Forgetting that tangent and cotangent are undefined at specific values.",
+    "Confusing the domain of a function with the interval over which it is drawn."
+  ],
+  "learning_objectives": [
+    "Determine the domain and range of basic trigonometric functions.",
+    "Identify values where trigonometric functions are undefined.",
+    "Use domain restrictions while solving trigonometric equations."
+  ],
+  "revision_suggestions": [
+    "Create a summary table of the domains and ranges of all six trigonometric functions.",
+    "Practice identifying undefined values using the unit circle.",
+    "Solve problems involving domain restrictions before graphing functions."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_11_PNC_01",
+  "chapter": "Permutations and Combinations",
+  "grade": 11,
+  "description": "The Fundamental Principle of Counting states that if one task can be completed in m ways and another independent task can be completed in n ways, then both tasks together can be completed in m × n ways. It forms the foundation for solving counting problems before applying permutations or combinations.",
+  "keywords": [
+    "fundamental principle of counting",
+    "counting principle",
+    "multiplication principle",
+    "counting methods",
+    "number of ways",
+    "independent events",
+    "arrangements",
+    "basic counting"
+  ],
+  "misconceptions": [
+    "Adding the number of ways instead of multiplying for sequential independent tasks.",
+    "Applying the counting principle when choices are not independent.",
+    "Using permutations when simple counting is sufficient."
+  ],
+  "learning_objectives": [
+    "Apply the Fundamental Principle of Counting to multi-step problems.",
+    "Distinguish between addition and multiplication principles.",
+    "Recognize situations where direct counting is sufficient."
+  ],
+  "revision_suggestions": [
+    "Draw tree diagrams before applying counting rules.",
+    "Practice multi-stage counting problems.",
+    "Compare counting principle problems with permutation questions."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_PNC_02",
+  "chapter": "Permutations and Combinations",
+  "grade": 11,
+  "description": "Factorial notation represents the product of all positive integers from 1 to a given natural number. Factorials are widely used in counting arrangements, permutations, combinations, and probability calculations.",
+  "keywords": [
+    "factorial",
+    "n factorial",
+    "0 factorial",
+    "factorial notation",
+    "counting",
+    "permutations",
+    "combinations",
+    "factorial formula"
+  ],
+  "misconceptions": [
+    "Believing 0! equals 0 instead of 1.",
+    "Confusing n! with n × n.",
+    "Applying factorial notation to negative integers."
+  ],
+  "learning_objectives": [
+    "Evaluate factorial expressions accurately.",
+    "Explain why 0! is defined as 1.",
+    "Use factorials in permutation and combination formulas."
+  ],
+  "revision_suggestions": [
+    "Practice simplifying factorial expressions through cancellation.",
+    "Review the mathematical reasoning behind 0! = 1.",
+    "Solve problems involving factorial identities."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_PNC_03",
+  "chapter": "Permutations and Combinations",
+  "grade": 11,
+  "description": "A permutation is an arrangement of objects in which the order of selection matters. Different arrangements of the same objects are considered different permutations, making order the defining feature of permutation problems.",
+  "keywords": [
+    "permutation",
+    "order matters",
+    "arrangement",
+    "nPr",
+    "distinct objects",
+    "arranging objects",
+    "ordered selection",
+    "permutation formula"
+  ],
+  "misconceptions": [
+    "Treating permutations and combinations as the same concept.",
+    "Ignoring the importance of order in arrangement problems.",
+    "Using the permutation formula when repetition is allowed."
+  ],
+  "learning_objectives": [
+    "Identify problems involving permutations.",
+    "Apply the permutation formula correctly.",
+    "Recognize when the order of selection is important."
+  ],
+  "revision_suggestions": [
+    "Compare problems where order matters and where it does not.",
+    "Practice arranging letters and numbers using permutations.",
+    "Create a decision chart for choosing between permutations and combinations."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_11_PNC_04",
+  "chapter": "Permutations and Combinations",
+  "grade": 11,
+  "description": "Permutations with repetition involve arranging objects when one or more objects may appear multiple times in an arrangement. The counting method differs from ordinary permutations because repeated selections or repeated objects affect the total number of distinct arrangements.",
+  "keywords": [
+    "permutations with repetition",
+    "repeated objects",
+    "repetition allowed",
+    "arrangements with repetition",
+    "counting repeated objects",
+    "repeated letters",
+    "permutation with duplicates",
+    "repetition formula"
+  ],
+  "misconceptions": [
+    "Using the ordinary permutation formula when repetition is allowed.",
+    "Assuming repeated objects always create different arrangements.",
+    "Confusing repetition in selection with repetition of identical objects."
+  ],
+  "learning_objectives": [
+    "Identify situations where repetition is allowed.",
+    "Distinguish between ordinary permutations and permutations involving repetition.",
+    "Apply the appropriate counting method for repeated selections."
+  ],
+  "revision_suggestions": [
+    "Compare problems with and without repetition.",
+    "Practice arranging letters of words containing repeated characters.",
+    "Review examples involving repeated selections in counting problems."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_PNC_05",
+  "chapter": "Permutations and Combinations",
+  "grade": 11,
+  "description": "Permutation problems with restrictions require arranging objects while satisfying given conditions, such as specific objects remaining together, staying apart, or occupying fixed positions. Correct interpretation of the restriction is essential before applying permutation formulas.",
+  "keywords": [
+    "permutations with restrictions",
+    "arrangements with conditions",
+    "objects together",
+    "objects apart",
+    "fixed positions",
+    "restricted arrangements",
+    "counting with conditions",
+    "conditional permutations"
+  ],
+  "misconceptions": [
+    "Ignoring the given restriction before calculating permutations.",
+    "Treating grouped objects as separate instead of a single unit when required.",
+    "Applying unrestricted permutation formulas directly."
+  ],
+  "learning_objectives": [
+    "Interpret restrictions in arrangement problems correctly.",
+    "Solve permutation problems involving grouped or fixed objects.",
+    "Apply suitable counting strategies for restricted arrangements."
+  ],
+  "revision_suggestions": [
+    "Practice problems involving people sitting together or apart.",
+    "Draw simple arrangement diagrams before solving.",
+    "Compare unrestricted and restricted permutation problems."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_PNC_06",
+  "chapter": "Permutations and Combinations",
+  "grade": 11,
+  "description": "A combination is a selection of objects in which the order of selection does not matter. Different arrangements of the same selected objects are considered identical, making combinations suitable for choosing rather than arranging.",
+  "keywords": [
+    "combination",
+    "nCr",
+    "selection",
+    "order does not matter",
+    "choose objects",
+    "combination formula",
+    "unordered selection",
+    "selection problems"
+  ],
+  "misconceptions": [
+    "Using permutations when order is irrelevant.",
+    "Believing combinations count different arrangements of the same objects.",
+    "Confusing the combination formula with the permutation formula."
+  ],
+  "learning_objectives": [
+    "Identify problems involving combinations.",
+    "Apply the combination formula correctly.",
+    "Recognize situations where order is not important."
+  ],
+  "revision_suggestions": [
+    "Compare selection problems with arrangement problems.",
+    "Practice choosing committees, teams, and groups.",
+    "Create examples illustrating when order does and does not matter."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_11_PNC_07",
+  "chapter": "Permutations and Combinations",
+  "grade": 11,
+  "description": "The key distinction between permutations and combinations is whether the order of selection matters. Permutations count ordered arrangements, whereas combinations count unordered selections. Choosing the correct approach is the first step in solving counting problems.",
+  "keywords": [
+    "permutation vs combination",
+    "nPr vs nCr",
+    "order matters",
+    "order does not matter",
+    "arrangement or selection",
+    "which formula to use",
+    "counting problems",
+    "difference between nPr and nCr"
+  ],
+  "misconceptions": [
+    "Using nPr when the problem only requires selecting objects.",
+    "Assuming every counting problem requires permutations.",
+    "Believing permutations and combinations always produce similar answers."
+  ],
+  "learning_objectives": [
+    "Differentiate between permutations and combinations.",
+    "Identify whether order is important in a counting problem.",
+    "Select the correct counting formula based on the problem statement."
+  ],
+  "revision_suggestions": [
+    "Solve mixed problems and justify whether permutations or combinations should be used.",
+    "Create a comparison table highlighting the differences between nPr and nCr.",
+    "Underline keywords in questions that indicate whether order matters."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_PNC_08",
+  "chapter": "Permutations and Combinations",
+  "grade": 11,
+  "description": "Circular permutations involve arranging objects around a circle, where rotations of the same arrangement are considered identical. Unlike linear arrangements, there is no fixed starting position, reducing the total number of distinct arrangements.",
+  "keywords": [
+    "circular permutation",
+    "arrangement in circle",
+    "round table",
+    "clockwise arrangement",
+    "anticlockwise arrangement",
+    "circular seating",
+    "rotational symmetry",
+    "round arrangement"
+  ],
+  "misconceptions": [
+    "Applying the linear permutation formula to circular arrangements.",
+    "Treating rotated arrangements as different.",
+    "Confusing circular arrangements with reflection-based arrangements."
+  ],
+  "learning_objectives": [
+    "Identify situations involving circular permutations.",
+    "Apply the formula for circular arrangements correctly.",
+    "Distinguish between linear and circular arrangements."
+  ],
+  "revision_suggestions": [
+    "Practice seating arrangement problems involving round tables.",
+    "Draw circular diagrams before applying formulas.",
+    "Compare linear and circular arrangement examples."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_PNC_09",
+  "chapter": "Permutations and Combinations",
+  "grade": 11,
+  "description": "When identical objects are present, the total number of distinct permutations decreases because exchanging identical objects does not create a new arrangement. The formula for permutations of non-distinct objects accounts for repeated elements by dividing by the factorial of each repeated frequency.",
+  "keywords": [
+    "non distinct objects",
+    "identical objects",
+    "repeated letters",
+    "duplicate objects",
+    "arrangements of letters",
+    "multiset permutation",
+    "word arrangement",
+    "identical permutations"
+  ],
+  "misconceptions": [
+    "Counting arrangements obtained by swapping identical objects as different.",
+    "Applying the ordinary permutation formula without accounting for repeated objects.",
+    "Confusing repeated selections with repeated identical objects."
+  ],
+  "learning_objectives": [
+    "Calculate permutations involving identical objects.",
+    "Apply the appropriate formula for repeated elements.",
+    "Explain why repeated objects reduce the number of distinct arrangements."
+  ],
+  "revision_suggestions": [
+    "Practice arranging words containing repeated letters such as 'BALLOON' or 'MISSISSIPPI'.",
+    "Compare arrangements of distinct and identical objects.",
+    "Review why division by factorials removes duplicate arrangements."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_11_PROB_01",
+  "chapter": "Probability",
+  "grade": 11,
+  "description": "A random experiment is a process whose outcome cannot be predicted with certainty, although all possible outcomes are known. The collection of all possible outcomes of a random experiment is called the sample space, which forms the basis for defining probability.",
+  "keywords": [
+    "random experiment",
+    "sample space",
+    "possible outcomes",
+    "probability basics",
+    "coin toss",
+    "dice roll",
+    "outcomes",
+    "what is sample space",
+    "random event"
+  ],
+  "misconceptions": [
+    "Thinking every uncertain situation is a random experiment.",
+    "Listing incomplete sample spaces.",
+    "Confusing sample space with an event."
+  ],
+  "learning_objectives": [
+    "Define a random experiment and sample space.",
+    "Construct sample spaces for simple experiments.",
+    "Distinguish between outcomes and events."
+  ],
+  "revision_suggestions": [
+    "Draw tree diagrams for multi-stage experiments.",
+    "Practice writing sample spaces for coins, dice, and cards.",
+    "Verify that every possible outcome is included."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_PROB_02",
+  "chapter": "Probability",
+  "grade": 11,
+  "description": "An event is a subset of the sample space. Events may be simple, compound, impossible, certain, or mutually exclusive depending on the outcomes they contain. Correct classification of events is essential before applying probability rules.",
+  "keywords": [
+    "event",
+    "simple event",
+    "compound event",
+    "mutually exclusive",
+    "certain event",
+    "impossible event",
+    "event types",
+    "probability event"
+  ],
+  "misconceptions": [
+    "Confusing mutually exclusive events with independent events.",
+    "Treating every event as a single outcome.",
+    "Assuming compound events always contain many outcomes."
+  ],
+  "learning_objectives": [
+    "Identify different types of events.",
+    "Represent events using sample spaces.",
+    "Differentiate simple, compound, and mutually exclusive events."
+  ],
+  "revision_suggestions": [
+    "Represent events using Venn diagrams.",
+    "Practice classifying events from real-world examples.",
+    "Compare mutually exclusive and overlapping events."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_PROB_03",
+  "chapter": "Probability",
+  "grade": 11,
+  "description": "The axiomatic approach defines probability using mathematical rules rather than intuition alone. Every probability lies between 0 and 1, the probability of the sample space is 1, and probabilities of mutually exclusive events are additive.",
+  "keywords": [
+    "axiomatic probability",
+    "probability axioms",
+    "probability between 0 and 1",
+    "sample space probability",
+    "probability rules",
+    "Kolmogorov axioms",
+    "basic probability laws",
+    "axioms"
+  ],
+  "misconceptions": [
+    "Assigning probabilities greater than 1 or less than 0.",
+    "Believing every event has probability 0.5.",
+    "Ignoring the axioms while solving probability problems."
+  ],
+  "learning_objectives": [
+    "State the basic axioms of probability.",
+    "Apply probability axioms in simple situations.",
+    "Interpret probabilities mathematically."
+  ],
+  "revision_suggestions": [
+    "Review the three probability axioms with examples.",
+    "Check every computed probability lies between 0 and 1.",
+    "Practice validating answers using probability rules."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_11_PROB_04",
+  "chapter": "Probability",
+  "grade": 11,
+  "description": "The Addition Theorem of Probability is used to find the probability that at least one of two events occurs. For any two events A and B, the probability of their union is obtained by adding their individual probabilities and subtracting the probability of their intersection to avoid double counting.",
+  "keywords": [
+    "addition theorem",
+    "P(A union B)",
+    "union of events",
+    "at least one",
+    "probability addition rule",
+    "overlapping events",
+    "probability formula",
+    "or probability"
+  ],
+  "misconceptions": [
+    "Adding probabilities directly without subtracting the intersection.",
+    "Applying the general addition theorem to mutually exclusive events without simplification.",
+    "Confusing 'or' with 'and' while interpreting the problem statement."
+  ],
+  "learning_objectives": [
+    "Apply the addition theorem for two events.",
+    "Differentiate between overlapping and mutually exclusive events.",
+    "Interpret union of events using Venn diagrams."
+  ],
+  "revision_suggestions": [
+    "Draw Venn diagrams before applying the addition theorem.",
+    "Practice identifying the intersection of events.",
+    "Compare mutually exclusive and overlapping event problems."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_PROB_05",
+  "chapter": "Probability",
+  "grade": 11,
+  "description": "The probability of the complement of an event represents the chance that the event does not occur. Instead of calculating an event directly, many probability problems become simpler by first finding the probability of its complement.",
+  "keywords": [
+    "complement of event",
+    "probability of not happening",
+    "P(A complement)",
+    "at least one",
+    "none probability",
+    "complement rule",
+    "probability shortcut",
+    "not event"
+  ],
+  "misconceptions": [
+    "Treating the complement as a separate unrelated event.",
+    "Forgetting that P(A') = 1 − P(A).",
+    "Using the complement rule even when direct calculation is simpler."
+  ],
+  "learning_objectives": [
+    "Calculate probabilities using the complement rule.",
+    "Identify when complement is the easiest method.",
+    "Interpret complementary events correctly."
+  ],
+  "revision_suggestions": [
+    "Practice 'at least one' and 'none' type questions.",
+    "Draw sample spaces showing an event and its complement.",
+    "Verify that complementary probabilities add up to 1."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_PROB_06",
+  "chapter": "Probability",
+  "grade": 11,
+  "description": "Equally likely outcomes are outcomes that have the same chance of occurring. Classical probability assumes all outcomes in the sample space are equally likely, allowing probability to be calculated as the ratio of favourable outcomes to total outcomes.",
+  "keywords": [
+    "equally likely outcomes",
+    "classical probability",
+    "favourable outcomes",
+    "sample space",
+    "fair coin",
+    "fair dice",
+    "equally probable",
+    "probability formula"
+  ],
+  "misconceptions": [
+    "Assuming every real-world experiment has equally likely outcomes.",
+    "Confusing favourable outcomes with total outcomes.",
+    "Applying the classical probability formula when outcomes are not equally likely."
+  ],
+  "learning_objectives": [
+    "Identify equally likely outcomes.",
+    "Compute classical probability correctly.",
+    "Recognize situations where the assumption of equal likelihood is invalid."
+  ],
+  "revision_suggestions": [
+    "Practice probability questions involving coins, dice, and playing cards.",
+    "List favourable and total outcomes before calculating probability.",
+    "Discuss examples where outcomes are not equally likely."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_11_PROB_07",
+  "chapter": "Probability",
+  "grade": 11,
+  "description": "Theoretical probability is calculated using mathematical reasoning under the assumption of equally likely outcomes, whereas experimental probability is determined from the results of repeated trials or observations. As the number of trials increases, the experimental probability generally approaches the theoretical probability.",
+  "keywords": [
+    "experimental probability",
+    "theoretical probability",
+    "observed frequency",
+    "relative frequency",
+    "repeated trials",
+    "law of large numbers",
+    "actual results",
+    "expected probability",
+    "coin experiment",
+    "dice experiment"
+  ],
+  "misconceptions": [
+    "Believing experimental probability must always equal theoretical probability.",
+    "Assuming a small number of trials always produces accurate probabilities.",
+    "Confusing observed frequency with theoretical probability."
+  ],
+  "learning_objectives": [
+    "Differentiate between theoretical and experimental probability.",
+    "Calculate experimental probability using observed data.",
+    "Compare experimental results with theoretical predictions."
+  ],
+  "revision_suggestions": [
+    "Perform repeated coin toss or dice experiments and compare the observed probability with the theoretical value.",
+    "Create a table showing how experimental probability changes as the number of trials increases.",
+    "Discuss situations where theoretical probability cannot be applied directly because outcomes are not equally likely."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_12_PROB_01",
+  "chapter": "Probability",
+  "grade": 12,
+  "description": "Conditional probability measures the probability of an event occurring given that another event has already occurred. The reduced sample space changes the likelihood of outcomes and forms the basis for advanced probability concepts such as Bayes' Theorem and statistical inference.",
+  "keywords": [
+    "conditional probability",
+    "given that",
+    "reduced sample space",
+    "P(A|B)",
+    "condition given",
+    "dependent events",
+    "probability given event",
+    "conditional event",
+    "given B find A"
+  ],
+  "misconceptions": [
+    "Treating conditional probability as ordinary probability.",
+    "Ignoring the reduction in the sample space after the given condition.",
+    "Confusing conditional probability with the multiplication theorem."
+  ],
+  "learning_objectives": [
+    "Define conditional probability.",
+    "Calculate conditional probability using the standard formula.",
+    "Interpret conditional probability using reduced sample spaces."
+  ],
+  "revision_suggestions": [
+    "Draw Venn diagrams before applying the conditional probability formula.",
+    "Practice identifying the reduced sample space in word problems.",
+    "Compare ordinary probability with conditional probability using similar examples."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_PROB_02",
+  "chapter": "Probability",
+  "grade": 12,
+  "description": "The Multiplication Theorem is used to determine the probability that two events occur together. It combines conditional probability with joint probability and applies to both dependent and independent events.",
+  "keywords": [
+    "multiplication theorem",
+    "joint probability",
+    "P(A and B)",
+    "probability of both events",
+    "dependent events",
+    "independent events",
+    "product rule",
+    "and probability"
+  ],
+  "misconceptions": [
+    "Multiplying probabilities directly without checking independence.",
+    "Using the multiplication theorem instead of the addition theorem.",
+    "Confusing 'and' with 'or' in probability questions."
+  ],
+  "learning_objectives": [
+    "Apply the multiplication theorem to dependent events.",
+    "Differentiate between multiplication and addition theorems.",
+    "Interpret joint probabilities correctly."
+  ],
+  "revision_suggestions": [
+    "Underline keywords such as 'and' before choosing a probability formula.",
+    "Solve separate examples involving dependent and independent events.",
+    "Draw probability trees for multi-stage experiments."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_PROB_03",
+  "chapter": "Probability",
+  "grade": 12,
+  "description": "Two events are independent if the occurrence of one event does not affect the probability of the other. Independence is determined mathematically using probability relationships rather than intuition.",
+  "keywords": [
+    "independent events",
+    "event independence",
+    "P(A and B)",
+    "P(A)P(B)",
+    "does not affect",
+    "probability independence",
+    "independent probability",
+    "difference between independent and mutually exclusive"
+  ],
+  "misconceptions": [
+    "Believing mutually exclusive events are always independent.",
+    "Judging independence based only on common sense instead of probability definitions.",
+    "Applying the independence formula to dependent events."
+  ],
+  "learning_objectives": [
+    "Determine whether two events are independent.",
+    "Apply the independence condition correctly.",
+    "Differentiate independent events from mutually exclusive events."
+  ],
+  "revision_suggestions": [
+    "Create a comparison table between independent and mutually exclusive events.",
+    "Practice identifying independence from probability values.",
+    "Review examples where intuition differs from the mathematical definition."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_12_PROB_04",
+  "chapter": "Probability",
+  "grade": 12,
+  "description": "Bayes' Theorem provides a systematic method for updating the probability of an event when new information becomes available. It relates conditional probabilities and is widely used in decision-making, medical diagnosis, machine learning, and statistical inference.",
+  "keywords": [
+    "Bayes theorem",
+    "Bayes rule",
+    "posterior probability",
+    "prior probability",
+    "conditional probability",
+    "reverse probability",
+    "medical diagnosis probability",
+    "probability update",
+    "Bayes formula"
+  ],
+  "misconceptions": [
+    "Confusing P(A|B) with P(B|A).",
+    "Applying Bayes' Theorem without identifying prior and conditional probabilities correctly.",
+    "Using Bayes' Theorem when simple conditional probability is sufficient."
+  ],
+  "learning_objectives": [
+    "State and apply Bayes' Theorem.",
+    "Differentiate prior, likelihood, and posterior probabilities.",
+    "Solve probability problems involving updated information."
+  ],
+  "revision_suggestions": [
+    "Draw probability trees before applying Bayes' Theorem.",
+    "Practice identifying known and unknown probabilities from word problems.",
+    "Compare Bayes' Theorem with ordinary conditional probability."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_PROB_05",
+  "chapter": "Probability",
+  "grade": 12,
+  "description": "A random variable assigns a numerical value to each outcome of a random experiment. Its probability distribution describes the probability associated with every possible value of the random variable and forms the basis for statistical analysis.",
+  "keywords": [
+    "random variable",
+    "probability distribution",
+    "discrete random variable",
+    "probability table",
+    "distribution function",
+    "expected values",
+    "random experiment",
+    "numerical outcomes"
+  ],
+  "misconceptions": [
+    "Thinking a random variable is itself an event.",
+    "Confusing the value of a random variable with its probability.",
+    "Assigning probabilities that do not sum to one."
+  ],
+  "learning_objectives": [
+    "Define a discrete random variable.",
+    "Construct probability distributions.",
+    "Interpret probability distribution tables correctly."
+  ],
+  "revision_suggestions": [
+    "Create probability tables from simple experiments.",
+    "Verify that probabilities sum to one.",
+    "Practice distinguishing outcomes from random variable values."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_PROB_06",
+  "chapter": "Probability",
+  "grade": 12,
+  "description": "The mean of a random variable represents its expected value, while the variance measures the spread of its probability distribution around the mean. These numerical measures summarize the long-term behavior of random experiments.",
+  "keywords": [
+    "expected value",
+    "mean of random variable",
+    "variance",
+    "probability distribution",
+    "expected outcome",
+    "spread",
+    "dispersion",
+    "statistical measures"
+  ],
+  "misconceptions": [
+    "Assuming the expected value must always be one of the possible outcomes.",
+    "Confusing variance with standard deviation.",
+    "Using incorrect probability values while calculating the mean."
+  ],
+  "learning_objectives": [
+    "Calculate the mean of a discrete random variable.",
+    "Compute the variance of a probability distribution.",
+    "Interpret the meaning of expected value and variance."
+  ],
+  "revision_suggestions": [
+    "Construct probability distribution tables before calculation.",
+    "Verify intermediate calculations while computing expected value.",
+    "Compare probability distributions having the same mean but different variances."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_12_PROB_07",
+  "chapter": "Probability",
+  "grade": 12,
+  "description": "A Bernoulli trial is a random experiment with exactly two possible outcomes: success and failure. A sequence of independent Bernoulli trials with a constant probability of success follows the Binomial Distribution, which is used to calculate the probability of obtaining a specific number of successes in a fixed number of trials.",
+  "keywords": [
+    "Bernoulli trial",
+    "Binomial distribution",
+    "success and failure",
+    "independent trials",
+    "fixed number of trials",
+    "binomial probability",
+    "n trials",
+    "probability of success",
+    "exactly k successes",
+    "binomial experiment"
+  ],
+  "misconceptions": [
+    "Assuming every repeated experiment follows a Binomial Distribution.",
+    "Ignoring that the probability of success must remain constant across all trials.",
+    "Applying the binomial formula when trials are not independent.",
+    "Confusing Bernoulli trials with general random experiments."
+  ],
+  "learning_objectives": [
+    "Identify experiments that satisfy the conditions of Bernoulli trials.",
+    "Recognize when a Binomial Distribution can be applied.",
+    "Calculate the probability of obtaining a specified number of successes using the binomial formula.",
+    "Differentiate binomial experiments from other probability models."
+  ],
+  "revision_suggestions": [
+    "Verify the four conditions of a binomial experiment before applying the formula.",
+    "Practice problems involving coin tosses, quality testing, and multiple-choice guessing.",
+    "Compare Bernoulli trials with experiments where the probability of success changes between trials.",
+    "Review the relationship between nCr and the binomial probability formula."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_11_CN_01",
+  "chapter": "Complex Numbers and Quadratic Equations",
+  "grade": 11,
+  "description": "The imaginary unit, denoted by i, is defined as the square root of −1 and extends the real number system to form complex numbers. Powers of i follow a repeating cycle of four, allowing higher powers to be simplified efficiently during calculations.",
+  "keywords": [
+    "imaginary unit",
+    "i",
+    "square root of minus one",
+    "powers of i",
+    "cycle of i",
+    "complex number basics",
+    "why sqrt minus one",
+    "imaginary numbers"
+  ],
+  "misconceptions": [
+    "Believing √−1 is undefined in every number system.",
+    "Thinking i behaves like an ordinary variable.",
+    "Assuming powers of i increase indefinitely instead of repeating every four powers."
+  ],
+  "learning_objectives": [
+    "Define the imaginary unit i.",
+    "Simplify higher powers of i using cyclic properties.",
+    "Explain why complex numbers extend the real number system."
+  ],
+  "revision_suggestions": [
+    "Memorize the four-term cycle of powers of i.",
+    "Practice simplifying expressions involving higher powers of i.",
+    "Compare real and complex number systems using simple examples."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_CN_02",
+  "chapter": "Complex Numbers and Quadratic Equations",
+  "grade": 11,
+  "description": "A complex number is expressed in the form a + ib, where a is the real part and b is the imaginary part. Addition, subtraction, multiplication, and division of complex numbers follow algebraic rules while preserving this standard form.",
+  "keywords": [
+    "complex number",
+    "a plus ib",
+    "real part",
+    "imaginary part",
+    "complex arithmetic",
+    "addition of complex numbers",
+    "multiplication of complex numbers",
+    "division of complex numbers"
+  ],
+  "misconceptions": [
+    "Adding real and imaginary parts incorrectly.",
+    "Treating i² as +1 instead of −1.",
+    "Leaving answers in non-standard form."
+  ],
+  "learning_objectives": [
+    "Represent complex numbers in standard form.",
+    "Perform arithmetic operations on complex numbers.",
+    "Simplify complex expressions correctly."
+  ],
+  "revision_suggestions": [
+    "Practice all four arithmetic operations separately.",
+    "Always simplify i² before completing calculations.",
+    "Verify the final answer is written in a + ib form."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_CN_03",
+  "chapter": "Complex Numbers and Quadratic Equations",
+  "grade": 11,
+  "description": "The modulus of a complex number represents its distance from the origin in the Argand plane. It is calculated using the Pythagorean theorem and is always a non-negative real number.",
+  "keywords": [
+    "modulus",
+    "absolute value",
+    "distance from origin",
+    "Argand plane",
+    "modulus formula",
+    "complex magnitude",
+    "length of complex number",
+    "absolute value of complex number"
+  ],
+  "misconceptions": [
+    "Confusing modulus with the real part.",
+    "Assuming the modulus can be negative.",
+    "Ignoring the geometric meaning of modulus."
+  ],
+  "learning_objectives": [
+    "Calculate the modulus of a complex number.",
+    "Interpret modulus geometrically in the Argand plane.",
+    "Relate modulus to distance from the origin."
+  ],
+  "revision_suggestions": [
+    "Draw complex numbers on the Argand plane before calculating modulus.",
+    "Practice using the modulus formula with different examples.",
+    "Compare modulus with ordinary distance in coordinate geometry."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_11_CN_04",
+  "chapter": "Complex Numbers and Quadratic Equations",
+  "grade": 11,
+  "description": "The argument of a complex number is the angle formed by the line joining the origin to the point representing the complex number in the Argand plane with the positive real axis. It specifies the direction of the complex number and is usually measured in radians.",
+  "keywords": [
+    "argument of complex number",
+    "arg z",
+    "theta",
+    "angle of complex number",
+    "principal argument",
+    "Argand plane",
+    "direction of complex number",
+    "polar angle"
+  ],
+  "misconceptions": [
+    "Confusing the argument with the modulus of a complex number.",
+    "Measuring the angle from the imaginary axis instead of the real axis.",
+    "Ignoring the correct quadrant while determining the argument."
+  ],
+  "learning_objectives": [
+    "Define the argument of a complex number.",
+    "Determine the argument from the coordinates of a complex number.",
+    "Relate the argument to the position of the point in the Argand plane."
+  ],
+  "revision_suggestions": [
+    "Draw complex numbers in different quadrants and determine their arguments.",
+    "Practice distinguishing between modulus and argument.",
+    "Review angle measurement in radians using the unit circle."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_CN_05",
+  "chapter": "Complex Numbers and Quadratic Equations",
+  "grade": 11,
+  "description": "The Argand plane is a graphical representation of complex numbers where the horizontal axis represents the real part and the vertical axis represents the imaginary part. It allows complex numbers to be visualized as points or vectors in a two-dimensional plane.",
+  "keywords": [
+    "Argand plane",
+    "complex plane",
+    "real axis",
+    "imaginary axis",
+    "plot complex numbers",
+    "graph of complex numbers",
+    "complex coordinate system",
+    "visualizing complex numbers"
+  ],
+  "misconceptions": [
+    "Interchanging the real and imaginary axes.",
+    "Treating the Argand plane like an ordinary Cartesian graph without interpreting complex components.",
+    "Confusing the coordinates (a, b) with ordered pairs unrelated to complex numbers."
+  ],
+  "learning_objectives": [
+    "Plot complex numbers on the Argand plane.",
+    "Identify the real and imaginary axes.",
+    "Interpret geometric properties of complex numbers."
+  ],
+  "revision_suggestions": [
+    "Practice plotting complex numbers with positive and negative real and imaginary parts.",
+    "Label each quadrant correctly on the Argand plane.",
+    "Relate graphical representation to algebraic form a + ib."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_CN_06",
+  "chapter": "Complex Numbers and Quadratic Equations",
+  "grade": 11,
+  "description": "The conjugate of a complex number is obtained by changing the sign of its imaginary part while keeping the real part unchanged. Complex conjugates are useful in simplifying division, finding moduli, and solving algebraic expressions involving complex numbers.",
+  "keywords": [
+    "complex conjugate",
+    "conjugate of complex number",
+    "a minus ib",
+    "rationalization",
+    "division of complex numbers",
+    "complex arithmetic",
+    "modulus using conjugate",
+    "conjugate property"
+  ],
+  "misconceptions": [
+    "Changing the sign of the real part instead of the imaginary part.",
+    "Believing the conjugate changes the modulus of a complex number.",
+    "Using the conjugate incorrectly while simplifying complex fractions."
+  ],
+  "learning_objectives": [
+    "Find the conjugate of any complex number.",
+    "Apply conjugates while dividing complex numbers.",
+    "Use conjugates to simplify algebraic expressions involving complex numbers."
+  ],
+  "revision_suggestions": [
+    "Practice finding conjugates of different complex numbers.",
+    "Solve division problems using conjugate multiplication.",
+    "Verify that a complex number and its conjugate have the same modulus."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_11_CN_07",
+  "chapter": "Complex Numbers and Quadratic Equations",
+  "grade": 11,
+  "description": "The discriminant of a quadratic equation determines the nature of its roots without solving the equation. Depending on whether the discriminant is positive, zero, or negative, the equation has distinct real roots, equal real roots, or complex conjugate roots respectively.",
+  "keywords": [
+    "discriminant",
+    "nature of roots",
+    "quadratic equation",
+    "b square minus 4ac",
+    "real roots",
+    "equal roots",
+    "complex roots",
+    "how to identify roots"
+  ],
+  "misconceptions": [
+    "Believing a negative discriminant means the equation has no solution.",
+    "Confusing equal roots with repeated calculations instead of repeated values.",
+    "Thinking every quadratic equation always has real roots."
+  ],
+  "learning_objectives": [
+    "Calculate the discriminant of a quadratic equation.",
+    "Determine the nature of roots using the discriminant.",
+    "Relate discriminant values to graphical interpretations of quadratic functions."
+  ],
+  "revision_suggestions": [
+    "Prepare a summary table showing the relationship between discriminant values and the nature of roots.",
+    "Practice identifying root types before solving quadratic equations.",
+    "Compare algebraic results with graphs of quadratic functions."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_CN_08",
+  "chapter": "Complex Numbers and Quadratic Equations",
+  "grade": 11,
+  "description": "When the discriminant of a quadratic equation is negative, the equation has a pair of complex conjugate roots. These roots extend the solution set beyond real numbers and ensure that every quadratic equation has exactly two roots in the complex number system.",
+  "keywords": [
+    "complex roots",
+    "quadratic equations",
+    "complex conjugate roots",
+    "negative discriminant",
+    "imaginary roots",
+    "solve quadratic equation",
+    "roots involving i",
+    "complex solutions"
+  ],
+  "misconceptions": [
+    "Assuming quadratic equations with negative discriminants have no roots.",
+    "Forgetting that complex roots always occur as conjugate pairs for equations with real coefficients.",
+    "Treating complex roots as invalid mathematical solutions."
+  ],
+  "learning_objectives": [
+    "Solve quadratic equations with complex roots.",
+    "Express solutions in standard complex form.",
+    "Recognize the relationship between discriminant and complex conjugate roots."
+  ],
+  "revision_suggestions": [
+    "Practice solving quadratic equations with negative discriminants.",
+    "Verify solutions by substituting complex roots back into the original equation.",
+    "Compare equations with real roots and complex roots to understand the role of the discriminant."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_12_MAT_01",
+  "chapter": "Matrices",
+  "grade": 12,
+  "description": "A matrix is a rectangular arrangement of numbers, symbols, or algebraic expressions organized into rows and columns. The order of a matrix is represented as m × n, where m is the number of rows and n is the number of columns. The order determines which matrix operations are possible.",
+  "keywords": [
+    "matrix",
+    "order of matrix",
+    "rows and columns",
+    "matrix notation",
+    "m by n matrix",
+    "types of matrices",
+    "matrix basics",
+    "matrix dimensions"
+  ],
+  "misconceptions": [
+    "Confusing rows with columns.",
+    "Writing the order as columns × rows instead of rows × columns.",
+    "Assuming matrices of different orders can always be added."
+  ],
+  "learning_objectives": [
+    "Define a matrix and its order.",
+    "Represent matrices using standard notation.",
+    "Determine the order of a given matrix."
+  ],
+  "revision_suggestions": [
+    "Practice identifying rows, columns, and matrix order.",
+    "Classify matrices by their dimensions.",
+    "Review notation used for matrices."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_MAT_02",
+  "chapter": "Matrices",
+  "grade": 12,
+  "description": "Matrix addition is defined only for matrices of the same order and is performed by adding corresponding elements. Scalar multiplication involves multiplying every element of a matrix by the same constant.",
+  "keywords": [
+    "matrix addition",
+    "scalar multiplication",
+    "same order matrices",
+    "add matrices",
+    "multiply matrix by scalar",
+    "matrix operations",
+    "corresponding elements",
+    "matrix arithmetic"
+  ],
+  "misconceptions": [
+    "Adding matrices of different orders.",
+    "Multiplying only selected elements during scalar multiplication.",
+    "Confusing scalar multiplication with matrix multiplication."
+  ],
+  "learning_objectives": [
+    "Add matrices of the same order.",
+    "Perform scalar multiplication correctly.",
+    "Recognize when matrix addition is undefined."
+  ],
+  "revision_suggestions": [
+    "Practice addition problems involving different matrix sizes.",
+    "Review scalar multiplication with positive and negative constants.",
+    "Verify matrix orders before performing operations."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_MAT_03",
+  "chapter": "Matrices",
+  "grade": 12,
+  "description": "Matrix multiplication is defined only when the number of columns of the first matrix equals the number of rows of the second matrix. Unlike ordinary multiplication, matrix multiplication is generally not commutative, meaning AB is not necessarily equal to BA.",
+  "keywords": [
+    "matrix multiplication",
+    "AB not equal BA",
+    "matrix product",
+    "matrix multiplication condition",
+    "columns equals rows",
+    "non commutative",
+    "order of multiplication",
+    "compatible matrices"
+  ],
+  "misconceptions": [
+    "Trying to multiply matrices with incompatible orders.",
+    "Assuming AB always equals BA.",
+    "Multiplying corresponding elements instead of using row-column multiplication."
+  ],
+  "learning_objectives": [
+    "Determine whether two matrices can be multiplied.",
+    "Perform matrix multiplication correctly.",
+    "Explain why matrix multiplication is generally non-commutative."
+  ],
+  "revision_suggestions": [
+    "Check matrix compatibility before multiplying.",
+    "Practice row-by-column multiplication.",
+    "Compare AB and BA using simple examples."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_12_MAT_04",
+  "chapter": "Matrices",
+  "grade": 12,
+  "description": "The transpose of a matrix is obtained by interchanging its rows and columns. If A is an m × n matrix, then its transpose Aᵀ is an n × m matrix. The transpose operation preserves addition and scalar multiplication and reverses the order of matrix multiplication.",
+  "keywords": [
+    "transpose of matrix",
+    "A transpose",
+    "rows become columns",
+    "columns become rows",
+    "matrix transpose",
+    "transpose properties",
+    "Aᵀ",
+    "transpose operation"
+  ],
+  "misconceptions": [
+    "Changing the values of matrix elements instead of only their positions.",
+    "Assuming the transpose has the same order as the original matrix.",
+    "Believing (AB)ᵀ = AᵀBᵀ instead of (AB)ᵀ = BᵀAᵀ."
+  ],
+  "learning_objectives": [
+    "Find the transpose of any matrix.",
+    "Determine the order of the transpose matrix.",
+    "Apply the basic properties of matrix transposition."
+  ],
+  "revision_suggestions": [
+    "Practice finding transposes of rectangular and square matrices.",
+    "Verify transpose properties using small matrices.",
+    "Compare a matrix with its transpose visually."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_MAT_05",
+  "chapter": "Matrices",
+  "grade": 12,
+  "description": "A square matrix is symmetric if its transpose equals the original matrix, and skew-symmetric if its transpose equals the negative of the original matrix. These special matrices have important algebraic properties and applications in higher mathematics.",
+  "keywords": [
+    "symmetric matrix",
+    "skew symmetric matrix",
+    "A transpose equals A",
+    "A transpose equals minus A",
+    "square matrix",
+    "matrix properties",
+    "transpose comparison",
+    "special matrices"
+  ],
+  "misconceptions": [
+    "Applying the definitions to non-square matrices.",
+    "Confusing symmetric and skew-symmetric matrices.",
+    "Forgetting that diagonal elements of a skew-symmetric matrix are always zero."
+  ],
+  "learning_objectives": [
+    "Identify symmetric and skew-symmetric matrices.",
+    "Verify symmetry using the transpose definition.",
+    "Distinguish between the two matrix types."
+  ],
+  "revision_suggestions": [
+    "Practice classifying square matrices as symmetric or skew-symmetric.",
+    "Review transpose properties before solving classification problems.",
+    "Observe why diagonal entries of skew-symmetric matrices are zero."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_MAT_06",
+  "chapter": "Matrices",
+  "grade": 12,
+  "description": "The identity matrix is a square matrix with ones on the principal diagonal and zeros elsewhere. The inverse of a non-singular matrix is another matrix that, when multiplied by the original matrix, produces the identity matrix. Matrix inverses are used to solve systems of linear equations and perform matrix algebra.",
+  "keywords": [
+    "identity matrix",
+    "inverse matrix",
+    "non singular matrix",
+    "matrix inverse",
+    "AI equals I",
+    "multiplicative inverse",
+    "invertible matrix",
+    "matrix equation"
+  ],
+  "misconceptions": [
+    "Assuming every square matrix has an inverse.",
+    "Confusing the inverse of a matrix with its transpose.",
+    "Thinking matrix division is performed like ordinary number division.",
+    "Ignoring the requirement that the determinant must be non-zero for an inverse to exist."
+  ],
+  "learning_objectives": [
+    "Identify the identity matrix.",
+    "Determine whether a matrix is invertible.",
+    "Understand the relationship between a matrix and its inverse."
+  ],
+  "revision_suggestions": [
+    "Verify inverses by checking whether AA⁻¹ = I.",
+    "Practice identifying singular and non-singular matrices.",
+    "Review the role of determinants in finding inverses."
+  ],
+  "embedding": []
+}
+
 ]
