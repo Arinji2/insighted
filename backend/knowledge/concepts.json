@@ -349,4 +349,325 @@
     ],
     "embedding": []
   }
+  ,
+{
+  "id": "NCERT_MATH_12_CONT_01",
+  "chapter": "Continuity and Differentiability",
+  "grade": 12,
+  "description": "A function is continuous at a point if its value, left-hand limit, and right-hand limit all exist and are equal at that point. Continuity describes an unbroken graph with no jumps, holes, or abrupt interruptions.",
+  "keywords": [
+    "continuity",
+    "continuous function",
+    "continuous at a point",
+    "LHL equals RHL",
+    "function value",
+    "hole in graph",
+    "jump discontinuity",
+    "is this function continuous"
+  ],
+  "misconceptions": [
+    "Believing a graph is continuous simply because it can be drawn without lifting the pencil.",
+    "Assuming continuity depends only on the existence of the function value.",
+    "Thinking equal left-hand and right-hand limits alone guarantee continuity."
+  ],
+  "learning_objectives": [
+    "State the mathematical conditions for continuity at a point.",
+    "Determine whether a function is continuous using limits and function values.",
+    "Interpret continuity using graphs."
+  ],
+  "revision_suggestions": [
+    "Practice identifying holes, jumps, and removable discontinuities from graphs.",
+    "Verify continuity using the three mathematical conditions.",
+    "Compare continuous and discontinuous functions graphically."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_CONT_02",
+  "chapter": "Continuity and Differentiability",
+  "grade": 12,
+  "description": "Continuous functions remain continuous under algebraic operations such as addition, subtraction, multiplication, composition, and division wherever the denominator is non-zero. These properties simplify the analysis of complex functions.",
+  "keywords": [
+    "algebra of continuous functions",
+    "sum of continuous functions",
+    "product of continuous functions",
+    "quotient of continuous functions",
+    "composition of functions",
+    "continuous operations",
+    "continuity rules"
+  ],
+  "misconceptions": [
+    "Assuming every quotient of continuous functions is continuous.",
+    "Ignoring points where the denominator becomes zero.",
+    "Believing continuity is lost whenever multiple functions are combined."
+  ],
+  "learning_objectives": [
+    "Apply continuity properties to combined functions.",
+    "Identify restrictions on continuity for quotient functions.",
+    "Analyze continuity after algebraic operations."
+  ],
+  "revision_suggestions": [
+    "Solve continuity questions involving composite functions.",
+    "Identify domain restrictions before applying continuity rules.",
+    "Review examples involving rational functions."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_CONT_03",
+  "chapter": "Continuity and Differentiability",
+  "grade": 12,
+  "description": "A function is differentiable at a point if its derivative exists at that point. Differentiability implies that the function has a unique tangent and changes smoothly without sharp corners, cusps, or vertical tangents.",
+  "keywords": [
+    "differentiability",
+    "derivative exists",
+    "smooth curve",
+    "tangent",
+    "sharp corner",
+    "cusp",
+    "is this function differentiable",
+    "derivative at a point"
+  ],
+  "misconceptions": [
+    "Believing every continuous function is differentiable.",
+    "Thinking sharp corners still have derivatives.",
+    "Confusing continuity with differentiability."
+  ],
+  "learning_objectives": [
+    "Define differentiability at a point.",
+    "Identify graphs where derivatives do not exist.",
+    "Differentiate between continuous and differentiable functions."
+  ],
+  "revision_suggestions": [
+    "Study graphs with cusps, corners, and vertical tangents.",
+    "Compare differentiable and non-differentiable functions visually.",
+    "Practice identifying differentiability before calculating derivatives."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_CONT_04",
+  "chapter": "Continuity and Differentiability",
+  "grade": 12,
+  "description": "Every differentiable function is continuous, but the converse is not always true. A function may be continuous yet fail to be differentiable due to sharp turns, cusps, or abrupt changes in direction.",
+  "keywords": [
+    "continuity vs differentiability",
+    "differentiable implies continuous",
+    "continuous not differentiable",
+    "corner point",
+    "cusp",
+    "relationship",
+    "continuity theorem"
+  ],
+  "misconceptions": [
+    "Believing continuity automatically guarantees differentiability.",
+    "Assuming differentiability and continuity are identical concepts.",
+    "Ignoring graphical features that prevent differentiability."
+  ],
+  "learning_objectives": [
+    "Explain the relationship between continuity and differentiability.",
+    "Provide examples where continuity does not imply differentiability.",
+    "Interpret the relationship using graphical reasoning."
+  ],
+  "revision_suggestions": [
+    "Compare graphs that are continuous but not differentiable.",
+    "Summarize the implication 'Differentiable ⇒ Continuous' with examples.",
+    "Solve conceptual questions distinguishing the two properties."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_12_CONT_05",
+  "chapter": "Continuity and Differentiability",
+  "grade": 12,
+  "description": "The Chain Rule is used to differentiate composite functions where one function is nested inside another. Instead of differentiating the entire expression directly, the derivative is obtained by multiplying the derivative of the outer function by the derivative of the inner function.",
+  "keywords": [
+    "chain rule",
+    "composite function",
+    "nested function",
+    "outer function",
+    "inner function",
+    "differentiation",
+    "composite differentiation",
+    "function inside function"
+  ],
+  "misconceptions": [
+    "Differentiating only the outer function and ignoring the inner function.",
+    "Applying the Chain Rule to functions that are not composite.",
+    "Confusing the Chain Rule with the Product Rule."
+  ],
+  "learning_objectives": [
+    "Identify composite functions that require the Chain Rule.",
+    "Apply the Chain Rule correctly to differentiate composite functions.",
+    "Distinguish between Chain Rule and other differentiation rules."
+  ],
+  "revision_suggestions": [
+    "Practice identifying inner and outer functions before differentiating.",
+    "Compare Chain Rule problems with Product Rule examples.",
+    "Solve increasingly complex composite function questions."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_CONT_06",
+  "chapter": "Continuity and Differentiability",
+  "grade": 12,
+  "description": "Implicit differentiation is used when a relationship between variables is given without expressing one variable explicitly as a function of the other. By differentiating both sides with respect to the independent variable and applying differentiation rules, the required derivative can be obtained.",
+  "keywords": [
+    "implicit differentiation",
+    "implicit function",
+    "dy/dx",
+    "differentiate both sides",
+    "implicit equation",
+    "chain rule",
+    "derivative",
+    "equation involving x and y"
+  ],
+  "misconceptions": [
+    "Treating y as a constant while differentiating.",
+    "Forgetting to multiply by dy/dx when differentiating terms containing y.",
+    "Attempting to rewrite every implicit equation into explicit form before differentiating."
+  ],
+  "learning_objectives": [
+    "Recognize equations requiring implicit differentiation.",
+    "Differentiate implicit functions correctly.",
+    "Solve for dy/dx after differentiating both sides."
+  ],
+  "revision_suggestions": [
+    "Practice implicit differentiation using circles and conic equations.",
+    "Review Chain Rule applications involving dependent variables.",
+    "Verify solutions by checking the final expression for dy/dx."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_CONT_07",
+  "chapter": "Continuity and Differentiability",
+  "grade": 12,
+  "description": "Derivatives of inverse trigonometric functions are obtained using standard differentiation formulas under their principal value domains. These derivatives are widely used in calculus problems involving composite functions and implicit differentiation.",
+  "keywords": [
+    "inverse trigonometric derivatives",
+    "sin inverse",
+    "cos inverse",
+    "tan inverse",
+    "principal value",
+    "inverse trigonometric functions",
+    "standard derivative formulas",
+    "arc functions"
+  ],
+  "misconceptions": [
+    "Confusing inverse trigonometric functions with reciprocal trigonometric functions.",
+    "Ignoring domain restrictions while applying derivative formulas.",
+    "Using incorrect signs in inverse trigonometric derivative formulas."
+  ],
+  "learning_objectives": [
+    "Apply derivative formulas for inverse trigonometric functions.",
+    "Differentiate between inverse and reciprocal trigonometric functions.",
+    "Use inverse trigonometric derivatives within composite functions."
+  ],
+  "revision_suggestions": [
+    "Prepare a summary sheet of inverse trigonometric derivative formulas.",
+    "Practice mixed differentiation problems involving inverse trigonometric functions.",
+    "Review principal value branches before solving derivative questions."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_12_CONT_08",
+  "chapter": "Continuity and Differentiability",
+  "grade": 12,
+  "description": "Logarithmic differentiation is a technique used to differentiate functions where both the base and exponent involve variables or when a function is expressed as a product, quotient, or power of several factors. Taking the natural logarithm simplifies the expression before differentiation.",
+  "keywords": [
+    "logarithmic differentiation",
+    "natural logarithm",
+    "ln",
+    "variable exponent",
+    "power function",
+    "product of functions",
+    "quotient of functions",
+    "differentiate using logarithms"
+  ],
+  "misconceptions": [
+    "Applying logarithmic differentiation to every function unnecessarily.",
+    "Forgetting to differentiate both sides after taking logarithms.",
+    "Ignoring logarithmic properties while simplifying expressions."
+  ],
+  "learning_objectives": [
+    "Identify functions that require logarithmic differentiation.",
+    "Apply logarithmic properties before differentiation.",
+    "Differentiate exponential and variable-power functions correctly."
+  ],
+  "revision_suggestions": [
+    "Practice problems involving x^x and similar variable exponent functions.",
+    "Review logarithm identities before differentiation.",
+    "Compare ordinary differentiation with logarithmic differentiation for the same function."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_CONT_09",
+  "chapter": "Continuity and Differentiability",
+  "grade": 12,
+  "description": "Parametric differentiation is used when both x and y are expressed as functions of a third variable. The derivative dy/dx is obtained by dividing dy/dt by dx/dt, provided dx/dt is non-zero.",
+  "keywords": [
+    "parametric differentiation",
+    "parametric equations",
+    "dy by dx",
+    "dx by dt",
+    "dy by dt",
+    "parameter",
+    "parametric curve",
+    "chain rule"
+  ],
+  "misconceptions": [
+    "Differentiating y directly with respect to x instead of the parameter.",
+    "Forgetting to divide dy/dt by dx/dt.",
+    "Ignoring cases where dx/dt equals zero."
+  ],
+  "learning_objectives": [
+    "Recognize parametric equations.",
+    "Compute dy/dx using parametric differentiation.",
+    "Interpret the derivative of a parametric curve geometrically."
+  ],
+  "revision_suggestions": [
+    "Practice differentiating common parametric curves.",
+    "Review Chain Rule concepts before solving parametric problems.",
+    "Verify each step by calculating both dy/dt and dx/dt separately."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_CONT_10",
+  "chapter": "Continuity and Differentiability",
+  "grade": 12,
+  "description": "The second-order derivative measures how the first derivative changes with respect to the independent variable. It provides information about the curvature of a graph and is widely used to study concavity, points of inflection, and optimization problems.",
+  "keywords": [
+    "second order derivative",
+    "second derivative",
+    "d2y by dx2",
+    "curvature",
+    "concavity",
+    "point of inflection",
+    "higher order derivatives",
+    "optimization"
+  ],
+  "misconceptions": [
+    "Thinking the second derivative is simply the square of the first derivative.",
+    "Confusing first-order and second-order derivatives.",
+    "Using the second derivative test without checking whether the first derivative is zero."
+  ],
+  "learning_objectives": [
+    "Compute second-order derivatives correctly.",
+    "Interpret the physical and graphical meaning of the second derivative.",
+    "Use second-order derivatives in curve analysis and optimization."
+  ],
+  "revision_suggestions": [
+    "Practice differentiating functions twice.",
+    "Relate second derivatives to graph concavity using graphical examples.",
+    "Solve optimization problems using both first and second derivative tests."
+  ],
+  "embedding": []
+}
 ]
