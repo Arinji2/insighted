@@ -4,28 +4,38 @@ from uuid import uuid4
 from sklearn.preprocessing import normalize
 from models.schemas import EmbeddedDoubt, Cluster
 
-def semantic_clustering(doubts: list[EmbeddedDoubt], min_cluster_size: int = 2) -> list[Cluster]:
+def semantic_clustering(
+    doubts: list[EmbeddedDoubt], 
+    min_cluster_size: int = 2,
+    cluster_selection_epsilon: float = 0.25  
+) -> list[Cluster]:
     """
-    Takes a list of EmbeddedDoubts, groups them using HDBSCAN based on Cosine Similarity,
-    calculates centroids, and returns a list of Cluster objects.
+    Takes EmbeddedDoubts and groups them into fine-grained conceptual clusters using HDBSCAN.
     """
     if not doubts:
         return []
 
     embeddings = np.array([doubt.embedding for doubt in doubts])
-    
     normalized_embeddings = normalize(embeddings, norm='l2')
 
     effective_min_size = min(min_cluster_size, len(doubts))
     
-    if effective_min_size < 2:
+    if len(doubts) < 3:
         labels = np.zeros(len(doubts), dtype=int)
     else:
-        clusterer = hdbscan.HDBSCAN(min_cluster_size=effective_min_size, metric='euclidean')
+       
+        clusterer = hdbscan.HDBSCAN(
+            min_cluster_size=effective_min_size,
+            min_samples=1,
+            metric='euclidean',
+            cluster_selection_epsilon=cluster_selection_epsilon,
+            allow_single_cluster=False
+        )
         labels = clusterer.fit_predict(normalized_embeddings)
 
     clusters_dict = {}
     for doubt, label in zip(doubts, labels):
+       
         if label not in clusters_dict:
             clusters_dict[label] = []
         clusters_dict[label].append(doubt)
