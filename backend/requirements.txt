@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+google-generativeai
+scikit-learn
+hdbscan
+numpy
+pandas
+python-multipart
