@@ -1,12 +1,8 @@
 from google import genai
 from google.genai import types
-from models.schemas import GroundedCluster, Insight
+from models.schemas import GroundedCluster, Insight, RemedialWorksheet
 
 def generate_insights(grounded_clusters: list[GroundedCluster]) -> list[Insight]:
-    """
-    Takes GroundedClusters, analyzes student doubts against NCERT concepts,
-    and uses Gemini Flash to generate pedagogical insights.
-    """
     if not grounded_clusters:
         return []
 
@@ -15,8 +11,7 @@ def generate_insights(grounded_clusters: list[GroundedCluster]) -> list[Insight]
 
     for gc in grounded_clusters:
         cluster_id = gc.cluster.id
-        
-        doubts_text = "\n".join([f"- {d.text}" for d in gc.cluster.doubts])
+        doubts_text = "\n".join([f"- [Student: {d.metadata.student_id or d.id}] {d.text} (Translated: {d.metadata.english_translation})" for d in gc.cluster.doubts])
         
         concepts_text = ""
         for c in gc.concepts:
@@ -36,7 +31,7 @@ def generate_insights(grounded_clusters: list[GroundedCluster]) -> list[Insight]
         {concepts_text if concepts_text.strip() else "No direct concepts retrieved."}
 
         TASK:
-        Generate a teaching insight in JSON format. 
+        Generate a teaching insight in JSON format matching the Insight schema:
         - title: A short 3-5 word summary of the issue.
         - misconception: The core misunderstanding the students are facing.
         - explanation: How a teacher should explain this concept to clear the doubt.
@@ -63,3 +58,39 @@ def generate_insights(grounded_clusters: list[GroundedCluster]) -> list[Insight]
         insights.append(insight)
 
     return insights
+
+
+def generate_worksheet(insight: Insight) -> RemedialWorksheet:
+    """FEATURE 1: Zero-Click Remedial Worksheet Generation."""
+    client = genai.Client()
+
+    prompt = f"""
+    You are an expert NCERT Mathematics master teacher. Create a targeted, 5-question remedial practice worksheet and complete step-by-step solution key to help students fix a specific misconception.
+
+    TOPIC: {insight.title}
+    CORE MISCONCEPTION: {insight.misconception}
+    EXPLANATION: {insight.explanation}
+
+    TASK:
+    Generate a JSON object conforming strictly to the RemedialWorksheet schema:
+    - cluster_id: "{insight.cluster_id}"
+    - topic: "{insight.title}"
+    - misconception: "{insight.misconception}"
+    - questions: Exactly 5 clear, targeted practice questions (use standard LaTeX math notation e.g., lim x->0 (sin x / x)).
+    - answers: Exactly 5 detailed step-by-step answer explanations corresponding to each question.
+    """
+
+    response = client.models.generate_content(
+        model='gemini-3.6-flash',
+        contents=prompt,
+        config=types.GenerateContentConfig(
+            response_mime_type="application/json",
+            response_schema=RemedialWorksheet,
+            temperature=0.2
+        )
+    )
+
+    if not response.text:
+        raise ValueError("Gemini returned an empty response for worksheet generation")
+
+    return RemedialWorksheet.model_validate_json(response.text)

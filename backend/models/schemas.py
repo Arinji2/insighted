@@ -4,14 +4,17 @@ from typing import List, Optional
 class RawDoubt(BaseModel):
     id: str
     text: str
+    student_id: Optional[str] = None
 
 class MetadataDoubt(BaseModel):
     id: str
     text: str
+    student_id: Optional[str] = None
     language: str
     subject: str
     grade: int
     keywords: List[str]
+    english_translation: str
 
 class EmbeddedDoubt(BaseModel):
     id: str
@@ -48,6 +51,19 @@ class Insight(BaseModel):
     diagnostic_questions: List[str]
     revision_plan: List[str]
 
+class RemedialWorksheet(BaseModel):
+    cluster_id: str
+    topic: str
+    misconception: str
+    questions: List[str]
+    answers: List[str]
+
+class PeerPairing(BaseModel):
+    mentor_student_id: str
+    struggling_student_id: str
+    topic: str
+    reason: str
+
 class Summary(BaseModel):
     total_students: int
     total_doubts: int
@@ -59,3 +75,4 @@ class Dashboard(BaseModel):
     chapter_distribution: list
     misconception_distribution: list
     insights: List[Insight]
+    peer_pairings: List[PeerPairing] = []
