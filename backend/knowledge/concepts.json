@@ -2009,5 +2009,264 @@
   ],
   "embedding": []
 }
+,
+{
+  "id": "NCERT_MATH_11_CN_01",
+  "chapter": "Complex Numbers and Quadratic Equations",
+  "grade": 11,
+  "description": "The imaginary unit, denoted by i, is defined as the square root of −1 and extends the real number system to form complex numbers. Powers of i follow a repeating cycle of four, allowing higher powers to be simplified efficiently during calculations.",
+  "keywords": [
+    "imaginary unit",
+    "i",
+    "square root of minus one",
+    "powers of i",
+    "cycle of i",
+    "complex number basics",
+    "why sqrt minus one",
+    "imaginary numbers"
+  ],
+  "misconceptions": [
+    "Believing √−1 is undefined in every number system.",
+    "Thinking i behaves like an ordinary variable.",
+    "Assuming powers of i increase indefinitely instead of repeating every four powers."
+  ],
+  "learning_objectives": [
+    "Define the imaginary unit i.",
+    "Simplify higher powers of i using cyclic properties.",
+    "Explain why complex numbers extend the real number system."
+  ],
+  "revision_suggestions": [
+    "Memorize the four-term cycle of powers of i.",
+    "Practice simplifying expressions involving higher powers of i.",
+    "Compare real and complex number systems using simple examples."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_CN_02",
+  "chapter": "Complex Numbers and Quadratic Equations",
+  "grade": 11,
+  "description": "A complex number is expressed in the form a + ib, where a is the real part and b is the imaginary part. Addition, subtraction, multiplication, and division of complex numbers follow algebraic rules while preserving this standard form.",
+  "keywords": [
+    "complex number",
+    "a plus ib",
+    "real part",
+    "imaginary part",
+    "complex arithmetic",
+    "addition of complex numbers",
+    "multiplication of complex numbers",
+    "division of complex numbers"
+  ],
+  "misconceptions": [
+    "Adding real and imaginary parts incorrectly.",
+    "Treating i² as +1 instead of −1.",
+    "Leaving answers in non-standard form."
+  ],
+  "learning_objectives": [
+    "Represent complex numbers in standard form.",
+    "Perform arithmetic operations on complex numbers.",
+    "Simplify complex expressions correctly."
+  ],
+  "revision_suggestions": [
+    "Practice all four arithmetic operations separately.",
+    "Always simplify i² before completing calculations.",
+    "Verify the final answer is written in a + ib form."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_CN_03",
+  "chapter": "Complex Numbers and Quadratic Equations",
+  "grade": 11,
+  "description": "The modulus of a complex number represents its distance from the origin in the Argand plane. It is calculated using the Pythagorean theorem and is always a non-negative real number.",
+  "keywords": [
+    "modulus",
+    "absolute value",
+    "distance from origin",
+    "Argand plane",
+    "modulus formula",
+    "complex magnitude",
+    "length of complex number",
+    "absolute value of complex number"
+  ],
+  "misconceptions": [
+    "Confusing modulus with the real part.",
+    "Assuming the modulus can be negative.",
+    "Ignoring the geometric meaning of modulus."
+  ],
+  "learning_objectives": [
+    "Calculate the modulus of a complex number.",
+    "Interpret modulus geometrically in the Argand plane.",
+    "Relate modulus to distance from the origin."
+  ],
+  "revision_suggestions": [
+    "Draw complex numbers on the Argand plane before calculating modulus.",
+    "Practice using the modulus formula with different examples.",
+    "Compare modulus with ordinary distance in coordinate geometry."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_11_CN_04",
+  "chapter": "Complex Numbers and Quadratic Equations",
+  "grade": 11,
+  "description": "The argument of a complex number is the angle formed by the line joining the origin to the point representing the complex number in the Argand plane with the positive real axis. It specifies the direction of the complex number and is usually measured in radians.",
+  "keywords": [
+    "argument of complex number",
+    "arg z",
+    "theta",
+    "angle of complex number",
+    "principal argument",
+    "Argand plane",
+    "direction of complex number",
+    "polar angle"
+  ],
+  "misconceptions": [
+    "Confusing the argument with the modulus of a complex number.",
+    "Measuring the angle from the imaginary axis instead of the real axis.",
+    "Ignoring the correct quadrant while determining the argument."
+  ],
+  "learning_objectives": [
+    "Define the argument of a complex number.",
+    "Determine the argument from the coordinates of a complex number.",
+    "Relate the argument to the position of the point in the Argand plane."
+  ],
+  "revision_suggestions": [
+    "Draw complex numbers in different quadrants and determine their arguments.",
+    "Practice distinguishing between modulus and argument.",
+    "Review angle measurement in radians using the unit circle."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_CN_05",
+  "chapter": "Complex Numbers and Quadratic Equations",
+  "grade": 11,
+  "description": "The Argand plane is a graphical representation of complex numbers where the horizontal axis represents the real part and the vertical axis represents the imaginary part. It allows complex numbers to be visualized as points or vectors in a two-dimensional plane.",
+  "keywords": [
+    "Argand plane",
+    "complex plane",
+    "real axis",
+    "imaginary axis",
+    "plot complex numbers",
+    "graph of complex numbers",
+    "complex coordinate system",
+    "visualizing complex numbers"
+  ],
+  "misconceptions": [
+    "Interchanging the real and imaginary axes.",
+    "Treating the Argand plane like an ordinary Cartesian graph without interpreting complex components.",
+    "Confusing the coordinates (a, b) with ordered pairs unrelated to complex numbers."
+  ],
+  "learning_objectives": [
+    "Plot complex numbers on the Argand plane.",
+    "Identify the real and imaginary axes.",
+    "Interpret geometric properties of complex numbers."
+  ],
+  "revision_suggestions": [
+    "Practice plotting complex numbers with positive and negative real and imaginary parts.",
+    "Label each quadrant correctly on the Argand plane.",
+    "Relate graphical representation to algebraic form a + ib."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_CN_06",
+  "chapter": "Complex Numbers and Quadratic Equations",
+  "grade": 11,
+  "description": "The conjugate of a complex number is obtained by changing the sign of its imaginary part while keeping the real part unchanged. Complex conjugates are useful in simplifying division, finding moduli, and solving algebraic expressions involving complex numbers.",
+  "keywords": [
+    "complex conjugate",
+    "conjugate of complex number",
+    "a minus ib",
+    "rationalization",
+    "division of complex numbers",
+    "complex arithmetic",
+    "modulus using conjugate",
+    "conjugate property"
+  ],
+  "misconceptions": [
+    "Changing the sign of the real part instead of the imaginary part.",
+    "Believing the conjugate changes the modulus of a complex number.",
+    "Using the conjugate incorrectly while simplifying complex fractions."
+  ],
+  "learning_objectives": [
+    "Find the conjugate of any complex number.",
+    "Apply conjugates while dividing complex numbers.",
+    "Use conjugates to simplify algebraic expressions involving complex numbers."
+  ],
+  "revision_suggestions": [
+    "Practice finding conjugates of different complex numbers.",
+    "Solve division problems using conjugate multiplication.",
+    "Verify that a complex number and its conjugate have the same modulus."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_11_CN_07",
+  "chapter": "Complex Numbers and Quadratic Equations",
+  "grade": 11,
+  "description": "The discriminant of a quadratic equation determines the nature of its roots without solving the equation. Depending on whether the discriminant is positive, zero, or negative, the equation has distinct real roots, equal real roots, or complex conjugate roots respectively.",
+  "keywords": [
+    "discriminant",
+    "nature of roots",
+    "quadratic equation",
+    "b square minus 4ac",
+    "real roots",
+    "equal roots",
+    "complex roots",
+    "how to identify roots"
+  ],
+  "misconceptions": [
+    "Believing a negative discriminant means the equation has no solution.",
+    "Confusing equal roots with repeated calculations instead of repeated values.",
+    "Thinking every quadratic equation always has real roots."
+  ],
+  "learning_objectives": [
+    "Calculate the discriminant of a quadratic equation.",
+    "Determine the nature of roots using the discriminant.",
+    "Relate discriminant values to graphical interpretations of quadratic functions."
+  ],
+  "revision_suggestions": [
+    "Prepare a summary table showing the relationship between discriminant values and the nature of roots.",
+    "Practice identifying root types before solving quadratic equations.",
+    "Compare algebraic results with graphs of quadratic functions."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_CN_08",
+  "chapter": "Complex Numbers and Quadratic Equations",
+  "grade": 11,
+  "description": "When the discriminant of a quadratic equation is negative, the equation has a pair of complex conjugate roots. These roots extend the solution set beyond real numbers and ensure that every quadratic equation has exactly two roots in the complex number system.",
+  "keywords": [
+    "complex roots",
+    "quadratic equations",
+    "complex conjugate roots",
+    "negative discriminant",
+    "imaginary roots",
+    "solve quadratic equation",
+    "roots involving i",
+    "complex solutions"
+  ],
+  "misconceptions": [
+    "Assuming quadratic equations with negative discriminants have no roots.",
+    "Forgetting that complex roots always occur as conjugate pairs for equations with real coefficients.",
+    "Treating complex roots as invalid mathematical solutions."
+  ],
+  "learning_objectives": [
+    "Solve quadratic equations with complex roots.",
+    "Express solutions in standard complex form.",
+    "Recognize the relationship between discriminant and complex conjugate roots."
+  ],
+  "revision_suggestions": [
+    "Practice solving quadratic equations with negative discriminants.",
+    "Verify solutions by substituting complex roots back into the original equation.",
+    "Compare equations with real roots and complex roots to understand the role of the discriminant."
+  ],
+  "embedding": []
+}
 
 ]
