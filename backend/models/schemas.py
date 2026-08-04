@@ -1,5 +1,5 @@
-from pydantic import BaseModel
-from typing import List
+from pydantic import BaseModel, Field
+from typing import List, Optional
 
 class RawDoubt(BaseModel):
     id: str
@@ -27,13 +27,13 @@ class Cluster(BaseModel):
 class Concept(BaseModel):
     id: str
     chapter: str
-    title: str
+    title: Optional[str] = ""
     description: str
     keywords: List[str]
     misconceptions: List[str]
     learning_objectives: List[str]
     revision_suggestions: List[str]
-    embedding: List[float]
+    embedding: List[float] = []
 
 class GroundedCluster(BaseModel):
     cluster: Cluster
