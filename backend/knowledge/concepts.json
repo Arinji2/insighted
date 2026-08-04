@@ -670,4 +670,298 @@
   ],
   "embedding": []
 }
+,
+{
+  "id": "NCERT_MATH_12_INT_01",
+  "chapter": "Integrals",
+  "grade": 12,
+  "description": "Integration is the inverse process of differentiation. If differentiating a function produces another function, integration is used to recover the original function, known as the antiderivative. Since the derivative of a constant is zero, every indefinite integral includes an arbitrary constant of integration (C).",
+  "keywords": [
+    "integration",
+    "antiderivative",
+    "inverse of differentiation",
+    "indefinite integral",
+    "constant of integration",
+    "integral meaning",
+    "what is integration",
+    "recover original function",
+    "integration basics"
+  ],
+  "misconceptions": [
+    "Believing integration simply reverses differentiation without adding the constant of integration.",
+    "Thinking every function has only one antiderivative.",
+    "Confusing indefinite integrals with definite integrals."
+  ],
+  "learning_objectives": [
+    "Explain integration as the inverse operation of differentiation.",
+    "Determine antiderivatives of elementary functions.",
+    "Understand the necessity of the constant of integration."
+  ],
+  "revision_suggestions": [
+    "Create a comparison chart between differentiation and integration.",
+    "Practice finding antiderivatives of basic polynomial functions.",
+    "Review why different antiderivatives differ only by a constant."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_INT_02",
+  "chapter": "Integrals",
+  "grade": 12,
+  "description": "The method of substitution simplifies an integral by replacing a complicated expression with a new variable. This technique is especially useful when the integrand contains a composite function whose derivative is also present.",
+  "keywords": [
+    "integration by substitution",
+    "u substitution",
+    "change of variable",
+    "composite function",
+    "when to use substitution",
+    "u method",
+    "chain rule reverse",
+    "integration technique"
+  ],
+  "misconceptions": [
+    "Choosing substitution even when the derivative of the inner function is absent.",
+    "Forgetting to change the differential while substituting.",
+    "Failing to substitute back into the original variable after integration."
+  ],
+  "learning_objectives": [
+    "Identify integrals suitable for substitution.",
+    "Apply substitution correctly to simplify integrals.",
+    "Convert the final answer back to the original variable."
+  ],
+  "revision_suggestions": [
+    "Practice recognizing composite functions before selecting substitution.",
+    "Compare substitution problems with integration by parts questions.",
+    "Create a checklist for applying substitution correctly."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_INT_03",
+  "chapter": "Integrals",
+  "grade": 12,
+  "description": "Integration by partial fractions is used to integrate rational functions by decomposing them into simpler fractions. The method requires factorizing the denominator completely before expressing the function as a sum of simpler rational expressions.",
+  "keywords": [
+    "partial fractions",
+    "rational function",
+    "factorization",
+    "integration of rational functions",
+    "proper fraction",
+    "improper fraction",
+    "partial fraction decomposition",
+    "when to use partial fractions"
+  ],
+  "misconceptions": [
+    "Applying partial fractions before factorizing the denominator completely.",
+    "Using partial fractions for expressions that are not rational functions.",
+    "Ignoring improper fractions that should first be converted into proper fractions."
+  ],
+  "learning_objectives": [
+    "Recognize rational functions suitable for partial fraction decomposition.",
+    "Decompose rational expressions into simpler fractions.",
+    "Integrate each partial fraction accurately."
+  ],
+  "revision_suggestions": [
+    "Review factorization techniques before practicing partial fractions.",
+    "Solve examples with repeated and distinct linear factors.",
+    "Practice deciding whether substitution or partial fractions is the better method."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_12_INT_04",
+  "chapter": "Integrals",
+  "grade": 12,
+  "description": "Integration by parts is based on the reverse application of the Product Rule of differentiation. It is particularly useful when the integrand is a product of two functions where one function becomes simpler upon differentiation and the other can be integrated easily.",
+  "keywords": [
+    "integration by parts",
+    "product rule reverse",
+    "LIATE rule",
+    "ILATE rule",
+    "when to use integration by parts",
+    "product of functions",
+    "integration technique",
+    "uv formula"
+  ],
+  "misconceptions": [
+    "Applying integration by parts when substitution is a simpler method.",
+    "Choosing the wrong function as the first function (u).",
+    "Forgetting the negative sign while applying the formula.",
+    "Stopping after one application when repeated application is required."
+  ],
+  "learning_objectives": [
+    "Identify integrals suitable for integration by parts.",
+    "Select appropriate functions using LIATE/ILATE guidelines.",
+    "Apply the integration by parts formula accurately."
+  ],
+  "revision_suggestions": [
+    "Create a decision tree for choosing between substitution and integration by parts.",
+    "Practice selecting the correct function as u before solving.",
+    "Solve examples requiring repeated application of integration by parts."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_INT_05",
+  "chapter": "Integrals",
+  "grade": 12,
+  "description": "Some integrals involving rational, irrational, exponential, logarithmic, or trigonometric expressions require special algebraic identities or standard transformations before integration. Selecting the appropriate technique is often the most important step in solving these problems.",
+  "keywords": [
+    "special integrals",
+    "irrational functions",
+    "rational functions",
+    "trigonometric integrals",
+    "logarithmic integrals",
+    "standard forms",
+    "which integration method",
+    "integration techniques"
+  ],
+  "misconceptions": [
+    "Trying to solve every integral using the same method.",
+    "Ignoring algebraic simplification before integration.",
+    "Applying standard formulas without checking whether the expression matches the required form."
+  ],
+  "learning_objectives": [
+    "Recognize different categories of special integrals.",
+    "Choose appropriate integration techniques based on the integrand.",
+    "Apply algebraic simplifications before integration whenever necessary."
+  ],
+  "revision_suggestions": [
+    "Prepare a chart matching common integral forms with suitable methods.",
+    "Practice identifying the first step before performing calculations.",
+    "Review standard trigonometric identities used in integration."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_INT_06",
+  "chapter": "Integrals",
+  "grade": 12,
+  "description": "A definite integral can be interpreted as the limit of a sum of infinitely many small quantities. This interpretation provides the mathematical foundation for calculating areas, accumulated quantities, and other applications of integration.",
+  "keywords": [
+    "definite integral",
+    "limit of a sum",
+    "riemann sum",
+    "area under curve",
+    "accumulation",
+    "partition",
+    "small intervals",
+    "integration meaning"
+  ],
+  "misconceptions": [
+    "Thinking a definite integral is simply an indefinite integral with limits.",
+    "Ignoring the geometric interpretation of the definite integral.",
+    "Confusing the interval of integration with the function being integrated."
+  ],
+  "learning_objectives": [
+    "Interpret a definite integral as the limit of a Riemann sum.",
+    "Relate definite integrals to accumulated quantities.",
+    "Connect the geometric meaning of integration with area."
+  ],
+  "revision_suggestions": [
+    "Draw rectangles under curves to visualize Riemann sums.",
+    "Study how increasing the number of partitions improves approximation.",
+    "Compare numerical approximations with exact integral values."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_12_INT_07",
+  "chapter": "Integrals",
+  "grade": 12,
+  "description": "The Fundamental Theorem of Calculus establishes the connection between differentiation and definite integration. It states that differentiation and integration are inverse processes under appropriate conditions, allowing definite integrals to be evaluated using antiderivatives.",
+  "keywords": [
+    "fundamental theorem of calculus",
+    "FTC",
+    "integration and differentiation",
+    "inverse operations",
+    "definite integral evaluation",
+    "antiderivative",
+    "calculus theorem",
+    "evaluation of definite integrals"
+  ],
+  "misconceptions": [
+    "Believing the theorem applies to every function without continuity conditions.",
+    "Confusing the Fundamental Theorem of Calculus with the definition of an indefinite integral.",
+    "Thinking differentiation and integration always cancel each other without considering limits."
+  ],
+  "learning_objectives": [
+    "State the Fundamental Theorem of Calculus.",
+    "Explain the relationship between differentiation and definite integration.",
+    "Evaluate definite integrals using antiderivatives."
+  ],
+  "revision_suggestions": [
+    "Review the connection between derivatives and antiderivatives using graphical examples.",
+    "Practice evaluating definite integrals directly using the theorem.",
+    "Compare numerical area estimation with exact evaluation using the theorem."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_INT_08",
+  "chapter": "Integrals",
+  "grade": 12,
+  "description": "Definite integrals satisfy several algebraic and symmetry properties that simplify calculations without performing complete integration. These include interval reversal, additive properties over adjacent intervals, and symmetry identities for even and odd functions.",
+  "keywords": [
+    "properties of definite integrals",
+    "symmetry",
+    "even function",
+    "odd function",
+    "interval reversal",
+    "integral properties",
+    "definite integral identities",
+    "shortcut methods"
+  ],
+  "misconceptions": [
+    "Applying symmetry properties to functions that are neither even nor odd.",
+    "Ignoring changes in sign when reversing the limits of integration.",
+    "Memorizing properties without understanding when they apply."
+  ],
+  "learning_objectives": [
+    "Apply standard properties of definite integrals correctly.",
+    "Recognize symmetry in integrals involving even and odd functions.",
+    "Simplify definite integrals using algebraic identities."
+  ],
+  "revision_suggestions": [
+    "Prepare a summary sheet of important definite integral properties.",
+    "Practice identifying symmetry before attempting calculations.",
+    "Solve problems that can be simplified using interval properties."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_12_INT_09",
+  "chapter": "Integrals",
+  "grade": 12,
+  "description": "Definite integrals involving substitution require changing both the variable and the corresponding limits of integration. Updating the limits correctly eliminates the need to substitute back into the original variable after integration.",
+  "keywords": [
+    "definite integral substitution",
+    "change of limits",
+    "u substitution",
+    "variable substitution",
+    "definite integration",
+    "change of variable",
+    "integration technique",
+    "updating limits"
+  ],
+  "misconceptions": [
+    "Changing the variable but forgetting to change the limits of integration.",
+    "Substituting back into the original variable after already changing the limits.",
+    "Using the original limits after substitution."
+  ],
+  "learning_objectives": [
+    "Apply substitution correctly in definite integrals.",
+    "Update integration limits after changing variables.",
+    "Evaluate definite integrals efficiently without unnecessary back-substitution."
+  ],
+  "revision_suggestions": [
+    "Practice substitution problems where the limits change after variable transformation.",
+    "Create a step-by-step checklist for definite integral substitution.",
+    "Compare solutions using changed limits versus back-substitution to understand both approaches."
+  ],
+  "embedding": []
+}
+
 ]
