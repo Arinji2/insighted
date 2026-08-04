@@ -1254,5 +1254,296 @@
   ],
   "embedding": []
 }
+,
+{
+  "id": "NCERT_MATH_11_PNC_01",
+  "chapter": "Permutations and Combinations",
+  "grade": 11,
+  "description": "The Fundamental Principle of Counting states that if one task can be completed in m ways and another independent task can be completed in n ways, then both tasks together can be completed in m × n ways. It forms the foundation for solving counting problems before applying permutations or combinations.",
+  "keywords": [
+    "fundamental principle of counting",
+    "counting principle",
+    "multiplication principle",
+    "counting methods",
+    "number of ways",
+    "independent events",
+    "arrangements",
+    "basic counting"
+  ],
+  "misconceptions": [
+    "Adding the number of ways instead of multiplying for sequential independent tasks.",
+    "Applying the counting principle when choices are not independent.",
+    "Using permutations when simple counting is sufficient."
+  ],
+  "learning_objectives": [
+    "Apply the Fundamental Principle of Counting to multi-step problems.",
+    "Distinguish between addition and multiplication principles.",
+    "Recognize situations where direct counting is sufficient."
+  ],
+  "revision_suggestions": [
+    "Draw tree diagrams before applying counting rules.",
+    "Practice multi-stage counting problems.",
+    "Compare counting principle problems with permutation questions."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_PNC_02",
+  "chapter": "Permutations and Combinations",
+  "grade": 11,
+  "description": "Factorial notation represents the product of all positive integers from 1 to a given natural number. Factorials are widely used in counting arrangements, permutations, combinations, and probability calculations.",
+  "keywords": [
+    "factorial",
+    "n factorial",
+    "0 factorial",
+    "factorial notation",
+    "counting",
+    "permutations",
+    "combinations",
+    "factorial formula"
+  ],
+  "misconceptions": [
+    "Believing 0! equals 0 instead of 1.",
+    "Confusing n! with n × n.",
+    "Applying factorial notation to negative integers."
+  ],
+  "learning_objectives": [
+    "Evaluate factorial expressions accurately.",
+    "Explain why 0! is defined as 1.",
+    "Use factorials in permutation and combination formulas."
+  ],
+  "revision_suggestions": [
+    "Practice simplifying factorial expressions through cancellation.",
+    "Review the mathematical reasoning behind 0! = 1.",
+    "Solve problems involving factorial identities."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_PNC_03",
+  "chapter": "Permutations and Combinations",
+  "grade": 11,
+  "description": "A permutation is an arrangement of objects in which the order of selection matters. Different arrangements of the same objects are considered different permutations, making order the defining feature of permutation problems.",
+  "keywords": [
+    "permutation",
+    "order matters",
+    "arrangement",
+    "nPr",
+    "distinct objects",
+    "arranging objects",
+    "ordered selection",
+    "permutation formula"
+  ],
+  "misconceptions": [
+    "Treating permutations and combinations as the same concept.",
+    "Ignoring the importance of order in arrangement problems.",
+    "Using the permutation formula when repetition is allowed."
+  ],
+  "learning_objectives": [
+    "Identify problems involving permutations.",
+    "Apply the permutation formula correctly.",
+    "Recognize when the order of selection is important."
+  ],
+  "revision_suggestions": [
+    "Compare problems where order matters and where it does not.",
+    "Practice arranging letters and numbers using permutations.",
+    "Create a decision chart for choosing between permutations and combinations."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_11_PNC_04",
+  "chapter": "Permutations and Combinations",
+  "grade": 11,
+  "description": "Permutations with repetition involve arranging objects when one or more objects may appear multiple times in an arrangement. The counting method differs from ordinary permutations because repeated selections or repeated objects affect the total number of distinct arrangements.",
+  "keywords": [
+    "permutations with repetition",
+    "repeated objects",
+    "repetition allowed",
+    "arrangements with repetition",
+    "counting repeated objects",
+    "repeated letters",
+    "permutation with duplicates",
+    "repetition formula"
+  ],
+  "misconceptions": [
+    "Using the ordinary permutation formula when repetition is allowed.",
+    "Assuming repeated objects always create different arrangements.",
+    "Confusing repetition in selection with repetition of identical objects."
+  ],
+  "learning_objectives": [
+    "Identify situations where repetition is allowed.",
+    "Distinguish between ordinary permutations and permutations involving repetition.",
+    "Apply the appropriate counting method for repeated selections."
+  ],
+  "revision_suggestions": [
+    "Compare problems with and without repetition.",
+    "Practice arranging letters of words containing repeated characters.",
+    "Review examples involving repeated selections in counting problems."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_PNC_05",
+  "chapter": "Permutations and Combinations",
+  "grade": 11,
+  "description": "Permutation problems with restrictions require arranging objects while satisfying given conditions, such as specific objects remaining together, staying apart, or occupying fixed positions. Correct interpretation of the restriction is essential before applying permutation formulas.",
+  "keywords": [
+    "permutations with restrictions",
+    "arrangements with conditions",
+    "objects together",
+    "objects apart",
+    "fixed positions",
+    "restricted arrangements",
+    "counting with conditions",
+    "conditional permutations"
+  ],
+  "misconceptions": [
+    "Ignoring the given restriction before calculating permutations.",
+    "Treating grouped objects as separate instead of a single unit when required.",
+    "Applying unrestricted permutation formulas directly."
+  ],
+  "learning_objectives": [
+    "Interpret restrictions in arrangement problems correctly.",
+    "Solve permutation problems involving grouped or fixed objects.",
+    "Apply suitable counting strategies for restricted arrangements."
+  ],
+  "revision_suggestions": [
+    "Practice problems involving people sitting together or apart.",
+    "Draw simple arrangement diagrams before solving.",
+    "Compare unrestricted and restricted permutation problems."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_PNC_06",
+  "chapter": "Permutations and Combinations",
+  "grade": 11,
+  "description": "A combination is a selection of objects in which the order of selection does not matter. Different arrangements of the same selected objects are considered identical, making combinations suitable for choosing rather than arranging.",
+  "keywords": [
+    "combination",
+    "nCr",
+    "selection",
+    "order does not matter",
+    "choose objects",
+    "combination formula",
+    "unordered selection",
+    "selection problems"
+  ],
+  "misconceptions": [
+    "Using permutations when order is irrelevant.",
+    "Believing combinations count different arrangements of the same objects.",
+    "Confusing the combination formula with the permutation formula."
+  ],
+  "learning_objectives": [
+    "Identify problems involving combinations.",
+    "Apply the combination formula correctly.",
+    "Recognize situations where order is not important."
+  ],
+  "revision_suggestions": [
+    "Compare selection problems with arrangement problems.",
+    "Practice choosing committees, teams, and groups.",
+    "Create examples illustrating when order does and does not matter."
+  ],
+  "embedding": []
+}
+,
+{
+  "id": "NCERT_MATH_11_PNC_07",
+  "chapter": "Permutations and Combinations",
+  "grade": 11,
+  "description": "The key distinction between permutations and combinations is whether the order of selection matters. Permutations count ordered arrangements, whereas combinations count unordered selections. Choosing the correct approach is the first step in solving counting problems.",
+  "keywords": [
+    "permutation vs combination",
+    "nPr vs nCr",
+    "order matters",
+    "order does not matter",
+    "arrangement or selection",
+    "which formula to use",
+    "counting problems",
+    "difference between nPr and nCr"
+  ],
+  "misconceptions": [
+    "Using nPr when the problem only requires selecting objects.",
+    "Assuming every counting problem requires permutations.",
+    "Believing permutations and combinations always produce similar answers."
+  ],
+  "learning_objectives": [
+    "Differentiate between permutations and combinations.",
+    "Identify whether order is important in a counting problem.",
+    "Select the correct counting formula based on the problem statement."
+  ],
+  "revision_suggestions": [
+    "Solve mixed problems and justify whether permutations or combinations should be used.",
+    "Create a comparison table highlighting the differences between nPr and nCr.",
+    "Underline keywords in questions that indicate whether order matters."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_PNC_08",
+  "chapter": "Permutations and Combinations",
+  "grade": 11,
+  "description": "Circular permutations involve arranging objects around a circle, where rotations of the same arrangement are considered identical. Unlike linear arrangements, there is no fixed starting position, reducing the total number of distinct arrangements.",
+  "keywords": [
+    "circular permutation",
+    "arrangement in circle",
+    "round table",
+    "clockwise arrangement",
+    "anticlockwise arrangement",
+    "circular seating",
+    "rotational symmetry",
+    "round arrangement"
+  ],
+  "misconceptions": [
+    "Applying the linear permutation formula to circular arrangements.",
+    "Treating rotated arrangements as different.",
+    "Confusing circular arrangements with reflection-based arrangements."
+  ],
+  "learning_objectives": [
+    "Identify situations involving circular permutations.",
+    "Apply the formula for circular arrangements correctly.",
+    "Distinguish between linear and circular arrangements."
+  ],
+  "revision_suggestions": [
+    "Practice seating arrangement problems involving round tables.",
+    "Draw circular diagrams before applying formulas.",
+    "Compare linear and circular arrangement examples."
+  ],
+  "embedding": []
+},
+{
+  "id": "NCERT_MATH_11_PNC_09",
+  "chapter": "Permutations and Combinations",
+  "grade": 11,
+  "description": "When identical objects are present, the total number of distinct permutations decreases because exchanging identical objects does not create a new arrangement. The formula for permutations of non-distinct objects accounts for repeated elements by dividing by the factorial of each repeated frequency.",
+  "keywords": [
+    "non distinct objects",
+    "identical objects",
+    "repeated letters",
+    "duplicate objects",
+    "arrangements of letters",
+    "multiset permutation",
+    "word arrangement",
+    "identical permutations"
+  ],
+  "misconceptions": [
+    "Counting arrangements obtained by swapping identical objects as different.",
+    "Applying the ordinary permutation formula without accounting for repeated objects.",
+    "Confusing repeated selections with repeated identical objects."
+  ],
+  "learning_objectives": [
+    "Calculate permutations involving identical objects.",
+    "Apply the appropriate formula for repeated elements.",
+    "Explain why repeated objects reduce the number of distinct arrangements."
+  ],
+  "revision_suggestions": [
+    "Practice arranging words containing repeated letters such as 'BALLOON' or 'MISSISSIPPI'.",
+    "Compare arrangements of distinct and identical objects.",
+    "Review why division by factorials removes duplicate arrangements."
+  ],
+  "embedding": []
+}
 
 ]
