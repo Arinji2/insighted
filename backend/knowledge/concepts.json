@@ -2,7 +2,7 @@
   {
     "id": "NCERT_MATH_11_LIM_01",
     "chapter": "Limits and Derivatives",
-    "title": "Intuitive Idea of Limits and Direct Substitution",
+    "grade": 12,
     "description": "Understanding that the limit of f(x) as x approaches 'a' represents the value f(x) gets close to, not necessarily f(a). Direct substitution works only when the function is continuous at that point.",
     "keywords": [
       "limit",
@@ -24,112 +24,6 @@
     "revision_suggestions": [
       "Graph f(x) = (x^2 - 4)/(x - 2) and highlight the hole at x = 2.",
       "Demonstrate tabular evaluation by plugging in values very close to x=2 (e.g., 1.999, 2.001)."
-    ],
-    "embedding": []
-  },
-  {
-    "id": "NCERT_MATH_12_DIFF_02",
-    "chapter": "Continuity and Differentiability",
-    "title": "Chain Rule of Differentiation",
-    "description": "Method for computing the derivative of a composite function. If y = f(g(x)), then dy/dx = f'(g(x)) * g'(x).",
-    "keywords": [
-      "differentiation",
-      "derivative",
-      "chain rule",
-      "composite function",
-      "inner function",
-      "outer function"
-    ],
-    "misconceptions": [
-      "Differentiating only the outer function while leaving the inner function unchanged without multiplying by its derivative.",
-      "Applying the product rule instead of the chain rule on composite functions like sin(x^2)."
-    ],
-    "learning_objectives": [
-      "Decompose a composite function into outer f(u) and inner u(x) components.",
-      "Correctly apply the chain rule formula to trigonometric, exponential, and polynomial composite functions."
-    ],
-    "revision_suggestions": [
-      "Use color coding for inner function u(x) vs outer function f(u).",
-      "Walk through step-by-step substitution u = x^2 before introducing shortcuts."
-    ],
-    "embedding": []
-  },
-  {
-    "id": "NCERT_PHYS_12_ELEC_01",
-    "chapter": "Electric Charges and Fields",
-    "title": "Coulomb's Law and Electrostatic Force",
-    "description": "Quantifies the force between two stationary point charges. F = k * (|q1 * q2|) / r^2 along the line joining the charges.",
-    "keywords": [
-      "coulomb law",
-      "electric force",
-      "charge",
-      "permittivity",
-      "inverse square law",
-      "vectors"
-    ],
-    "misconceptions": [
-      "Treating electrostatic force as a scalar quantity and ignoring direction.",
-      "Assuming Coulomb's law applies directly to large, arbitrary continuous charge distributions without integration."
-    ],
-    "learning_objectives": [
-      "Calculate magnitude and vector direction of electrostatic forces between multiple point charges using superposition."
-    ],
-    "revision_suggestions": [
-      "Solve a 2D vector triangle problem on the board.",
-      "Emphasize sign conventions (like charges repel, opposite charges attract)."
-    ],
-    "embedding": []
-  },
-  {
-    "id": "NCERT_MATH_10_QUAD_01",
-    "chapter": "Quadratic Equations",
-    "title": "Nature of Roots and Discriminant",
-    "description": "Determining the number and type of roots for ax^2 + bx + c = 0 using the discriminant D = b^2 - 4ac.",
-    "keywords": [
-      "quadratic equation",
-      "discriminant",
-      "roots",
-      "real roots",
-      "complex roots",
-      "parabola"
-    ],
-    "misconceptions": [
-      "Thinking a negative discriminant means the equation has 'no solution' rather than 'no real roots' (no x-intercepts).",
-      "Forgetting to check if a = 0 before using the quadratic formula."
-    ],
-    "learning_objectives": [
-      "Calculate the discriminant D = b^2 - 4ac.",
-      "Interpret D > 0 (two real roots), D = 0 (one repeated root), and D < 0 (complex roots)."
-    ],
-    "revision_suggestions": [
-      "Show three parabolic graphs: intersecting x-axis twice, touching once, and floating above."
-    ],
-    "embedding": []
-  },
-  {
-    "id": "NCERT_PHYS_11_LAWS_01",
-    "chapter": "Laws of Motion",
-    "title": "Newton's Third Law and Action-Reaction Pairs",
-    "description": "To every action, there is an equal and opposite reaction. Action and reaction forces always act on two different bodies.",
-    "keywords": [
-      "newton laws",
-      "action reaction",
-      "force pair",
-      "free body diagram",
-      "equilibrium",
-      "normal force"
-    ],
-    "misconceptions": [
-      "Believing action and reaction forces cancel each other out on the same object.",
-      "Thinking the normal force on an object resting on a table is always the reaction pair to gravity."
-    ],
-    "learning_objectives": [
-      "Identify action-reaction force pairs across separate objects.",
-      "Draw accurate Free Body Diagrams (FBD) displaying forces acting on a single body."
-    ],
-    "revision_suggestions": [
-      "Ask: 'If a horse pulls a cart, why does the cart move if forces are equal and opposite?'",
-      "Isolate cart FBD vs horse FBD on the blackboard."
     ],
     "embedding": []
   }
