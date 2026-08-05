@@ -8,3 +8,5 @@ hdbscan
 numpy
 pandas
 python-multipart
+fastmcp
+

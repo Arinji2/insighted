@@ -17,7 +17,7 @@ def generate_dashboard(
     total_clusters = len(insights)
     avg_confidence = sum(i.confidence for i in insights) / total_clusters
 
-    # Chapter Distribution
+    
     chapter_counter = Counter()
     for insight in insights:
         chapter_counter[insight.title] += 1
@@ -27,7 +27,7 @@ def generate_dashboard(
         for chapter, count in chapter_counter.most_common()
     ]
 
-    # Misconception Distribution
+    
     misconception_counter = Counter()
     for insight in insights:
         misconception_counter[insight.misconception] += 1
@@ -37,12 +37,12 @@ def generate_dashboard(
         for misconception, count in misconception_counter.most_common()
     ]
 
-    # --- FEATURE 4: Student-Pairing Matrix Logic ---
+    
     peer_pairings: list[PeerPairing] = []
     all_students = set()
 
     if grounded_clusters:
-        cluster_student_map = {} # cluster_id -> set of student_ids
+        cluster_student_map = {} 
 
         for gc in grounded_clusters:
             c_id = gc.cluster.id
@@ -53,7 +53,7 @@ def generate_dashboard(
                 all_students.add(s_id)
             cluster_student_map[c_id] = students_in_cluster
 
-        # Find mentors (students present in class but NOT in this misconception cluster)
+        
         for insight in insights:
             struggling_students = list(cluster_student_map.get(insight.cluster_id, set()))
             potential_mentors = list(all_students - cluster_student_map.get(insight.cluster_id, set()))
@@ -81,6 +81,6 @@ def generate_dashboard(
         summary=summary,
         chapter_distribution=chapter_distribution,
         misconception_distribution=misconception_distribution,
-        insights=insights,
-        peer_pairings=peer_pairings
+        insights=insights[:6],           
+        peer_pairings=peer_pairings[:8]
     )
