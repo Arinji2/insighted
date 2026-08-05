@@ -25,17 +25,17 @@ export default function PipelineLoader() {
   const progressPct = Math.round(((currentStage + 1) / STAGES.length) * 100);
 
   return (
-    <div className="mx-auto my-auto w-full max-w-2xl rounded-2xl border border-[var(--outline-variant)] bg-[var(--surface-container-lowest)] p-8 shadow-lg">
+    <div className="mx-auto my-auto w-full max-w-2xl rounded-2xl border border-(--outline-variant) bg-(--surface-container-lowest) p-8 shadow-lg">
       <header className="mb-8 flex flex-col items-center text-center">
-        <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-[var(--surface-container)]">
-          <span className="material-symbols-outlined animate-pulse text-3xl text-[var(--tertiary)]">
+        <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-(--surface-container)">
+          <span className="material-symbols-outlined animate-pulse text-(--tertiary) text-3xl">
             model_training
           </span>
         </div>
-        <h1 className="mb-1 font-bold font-display text-2xl text-[var(--on-surface)]">
+        <h1 className="mb-1 font-bold font-display text-(--on-surface) text-2xl">
           Analyzing Classroom Data
         </h1>
-        <p className="text-[var(--on-surface-variant)] text-sm">
+        <p className="text-(--on-surface-variant) text-sm">
           InsightED AI is extracting actionable pedagogical metrics...
         </p>
       </header>
@@ -43,23 +43,23 @@ export default function PipelineLoader() {
       {/* Progress Bar */}
       <section className="mb-8">
         <div className="mb-2 flex items-end justify-between">
-          <span className="font-mono-data text-[var(--on-surface-variant)] text-xs uppercase tracking-wider">
+          <span className="font-mono-data text-(--on-surface-variant) text-xs uppercase tracking-wider">
             Overall Pipeline Progress
           </span>
-          <span className="font-bold font-mono-data text-[var(--tertiary)] text-lg">
+          <span className="font-bold font-mono-data text-(--tertiary) text-lg">
             {progressPct}%
           </span>
         </div>
-        <div className="h-2 w-full overflow-hidden rounded-full bg-[var(--surface-variant)]">
+        <div className="h-2 w-full overflow-hidden rounded-full bg-(--surface-variant)">
           <div
-            className="ai-processing-bg h-full rounded-full bg-gradient-to-r from-[var(--primary)] to-[var(--tertiary)] transition-all duration-500"
+            className="ai-processing-bg h-full rounded-full bg-linear-to-r from-(--primary) to-(--tertiary) transition-all duration-500"
             style={{ width: `${progressPct}%` }}
           />
         </div>
       </section>
 
       {/* Steps Checklist */}
-      <section className="rounded-xl border border-[var(--outline-variant)] bg-[var(--bg-surface)] p-4">
+      <section className="rounded-xl border border-(--outline-variant) bg-(--bg-surface) p-4">
         <ul className="flex flex-col gap-2">
           {STAGES.map((stage, idx) => {
             const isDone = idx < currentStage;
@@ -70,36 +70,36 @@ export default function PipelineLoader() {
                 key={stage}
                 className={`flex items-center gap-3 rounded-lg p-2.5 transition-all ${
                   isActive
-                    ? "border-[var(--tertiary)] border-l-4 bg-[var(--tertiary-container)]/10"
+                    ? "border-(--tertiary) border-l-4 bg-(--tertiary-container)/10"
                     : ""
                 }`}
               >
                 {isDone ? (
-                  <span className="material-symbols-outlined fill text-[var(--secondary)]">
+                  <span className="material-symbols-outlined fill text-(--secondary)">
                     check_circle
                   </span>
                 ) : isActive ? (
-                  <span className="material-symbols-outlined animate-spin text-[var(--tertiary)]">
+                  <span className="material-symbols-outlined animate-spin text-(--tertiary)">
                     progress_activity
                   </span>
                 ) : (
-                  <span className="material-symbols-outlined text-[var(--outline)]">
+                  <span className="material-symbols-outlined text-(--outline)">
                     radio_button_unchecked
                   </span>
                 )}
                 <span
                   className={`flex-1 text-sm ${
                     isActive
-                      ? "font-semibold text-[var(--on-surface)]"
+                      ? "font-semibold text-(--on-surface)"
                       : isDone
-                        ? "text-[var(--on-surface-variant)]"
-                        : "text-[var(--outline)]"
+                        ? "text-(--on-surface-variant)"
+                        : "text-(--outline)"
                   }`}
                 >
                   {stage}
                 </span>
                 {isActive && (
-                  <span className="rounded bg-[var(--surface-container-lowest)] px-2 py-0.5 font-bold font-mono-data text-[10px] text-[var(--tertiary)] uppercase">
+                  <span className="rounded bg-(--surface-container-lowest) px-2 py-0.5 font-bold font-mono-data text-(--tertiary) text-[10px] uppercase">
                     Processing
                   </span>
                 )}

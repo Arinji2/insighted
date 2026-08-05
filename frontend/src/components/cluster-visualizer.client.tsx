@@ -3,13 +3,20 @@
 import type React from "react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
+export type InsightType = {
+  cluster_id?: string;
+  title?: string;
+  misconception?: string;
+  [key: string]: unknown;
+};
+
 type ClusterVisualizerProps = {
-  insights: any[];
+  insights: InsightType[];
 };
 
 type VizNode = {
   id: string;
-  clusterId: any;
+  clusterId: string | number;
   title: string;
   misconception?: string;
   studentId?: string;
@@ -39,13 +46,7 @@ export default function ClusterVisualizer({
   const containerRef = useRef<HTMLDivElement | null>(null);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
 
-  // Measured (CSS-pixel) size of the canvas — drives both drawing and layout,
-  // so mouse coordinates always line up with what's on screen.
   const [size, setSize] = useState({ width: 700, height: CANVAS_HEIGHT });
-
-  // Hover is tracked in a ref for the animation loop (so we don't tear down /
-  // rebuild requestAnimationFrame on every mousemove) and mirrored into state
-  // only for the parts of the UI that actually need to re-render (tooltip).
   const hoveredRef = useRef<VizNode | null>(null);
   const [hoveredNode, setHoveredNode] = useState<VizNode | null>(null);
   const [selectedNode, setSelectedNode] = useState<VizNode | null>(null);
@@ -53,8 +54,6 @@ export default function ClusterVisualizer({
 
   const nodesRef = useRef<VizNode[]>([]);
 
-  // Keep canvas backing-store size synced to its rendered CSS size (with DPR
-  // for crispness) so click/hover math never drifts from what's drawn.
   useEffect(() => {
     const container = containerRef.current;
     const canvas = canvasRef.current;
@@ -82,8 +81,6 @@ export default function ClusterVisualizer({
     return () => ro.disconnect();
   }, []);
 
-  // Build nodes whenever insights or the measured canvas size changes, so the
-  // cluster layout always fills the available space instead of a hardcoded 700px grid.
   const nodes = useMemo(() => {
     if (!insights || insights.length === 0) return [];
 
@@ -144,8 +141,6 @@ export default function ClusterVisualizer({
     nodesRef.current = nodes;
   }, [nodes]);
 
-  // Single, stable animation loop — set up once and left alone. Hover state is
-  // read from a ref each frame, so hovering doesn't restart the loop.
   useEffect(() => {
     const canvas = canvasRef.current;
     if (!canvas) return;
@@ -167,7 +162,6 @@ export default function ClusterVisualizer({
       const hovered = hoveredRef.current;
       const t = now / 1000;
 
-      // Connection lines
       currentNodes.forEach((node) => {
         if (!node.isCentroid) {
           const parent = currentNodes.find(
@@ -177,14 +171,13 @@ export default function ClusterVisualizer({
             ctx.beginPath();
             ctx.moveTo(node.x, node.y);
             ctx.lineTo(parent.x, parent.y);
-            ctx.strokeStyle = node.color + "2e";
+            ctx.strokeStyle = `${node.color}2e`;
             ctx.lineWidth = 1;
             ctx.stroke();
           }
         }
       });
 
-      // Nodes
       currentNodes.forEach((node) => {
         node.x += node.vx * dt;
         node.y += node.vy * dt;
@@ -248,7 +241,6 @@ export default function ClusterVisualizer({
 
   const findNodeAt = useCallback((mouseX: number, mouseY: number) => {
     const currentNodes = nodesRef.current;
-    // Search in reverse so visually "top" nodes (drawn last) win ties.
     for (let i = currentNodes.length - 1; i >= 0; i--) {
       const n = currentNodes[i];
       const dx = n.x - mouseX;
@@ -289,7 +281,6 @@ export default function ClusterVisualizer({
   }, [insights]);
 
   const tooltipNode = hoveredNode;
-  // Keep the tooltip inside the canvas bounds instead of running off the edge.
   const tooltipLeft = Math.min(
     Math.max(tooltipPos.x + 14, 8),
     size.width - 190,
@@ -297,18 +288,18 @@ export default function ClusterVisualizer({
   const tooltipTop = Math.min(Math.max(tooltipPos.y - 10, 8), size.height - 90);
 
   return (
-    <div className="flex flex-col gap-4 rounded-2xl border border-[var(--outline-variant)] bg-[var(--surface-container-lowest)] p-6 shadow-sm">
+    <div className="flex flex-col gap-4 rounded-2xl border border-(--outline-variant) bg-(--surface-container-lowest) p-6 shadow-sm">
       <div className="flex flex-col items-start justify-between gap-2 sm:flex-row sm:items-center">
         <div>
           <div className="flex items-center gap-2">
-            <span className="material-symbols-outlined text-[var(--tertiary)] text-xl">
+            <span className="material-symbols-outlined text-(--tertiary) text-xl">
               hub
             </span>
-            <h3 className="font-bold font-display text-[var(--on-surface)] text-lg">
+            <h3 className="font-bold font-display text-(--on-surface) text-lg">
               Real-Time Vector Embedding & Cluster Space
             </h3>
           </div>
-          <p className="text-[var(--on-surface-variant)] text-xs">
+          <p className="text-(--on-surface-variant) text-xs">
             High-dimensional doubt vectors projected into 2D cluster manifolds
             (Gemini Embedding v2 + HDBSCAN)
           </p>
@@ -326,7 +317,7 @@ export default function ClusterVisualizer({
         className="relative w-full overflow-hidden rounded-xl border border-slate-800 bg-slate-950"
       >
         {nodes.length === 0 ? (
-          <div className="flex h-[320px] w-full flex-col items-center justify-center gap-2 text-slate-500">
+          <div className="flex h-80 w-full flex-col items-center justify-center gap-2 text-slate-500">
             <span className="material-symbols-outlined text-3xl opacity-60">
               scatter_plot
             </span>
@@ -344,7 +335,7 @@ export default function ClusterVisualizer({
 
         {tooltipNode && (
           <div
-            className="pointer-events-none absolute w-[180px] rounded-xl border border-slate-700 bg-slate-900/95 p-3 text-white text-xs shadow-xl backdrop-blur-md"
+            className="pointer-events-none absolute w-45 rounded-xl border border-slate-700 bg-slate-900/95 p-3 text-white text-xs shadow-xl backdrop-blur-md"
             style={{ left: tooltipLeft, top: tooltipTop }}
           >
             <div className="mb-1 flex items-center gap-1.5 font-bold text-blue-400">
@@ -377,7 +368,7 @@ export default function ClusterVisualizer({
           {clusterLegend.map((c) => (
             <span
               key={c.title}
-              className="flex items-center gap-1.5 text-[11px] text-[var(--on-surface-variant)]"
+              className="flex items-center gap-1.5 text-(--on-surface-variant) text-[11px]"
             >
               <span
                 className="h-2 w-2 rounded-full"
@@ -390,9 +381,9 @@ export default function ClusterVisualizer({
       )}
 
       {selectedNode && (
-        <div className="flex items-start justify-between gap-3 rounded-xl border border-[var(--outline-variant)] bg-[var(--surface-container-low)] p-3">
+        <div className="flex items-start justify-between gap-3 rounded-xl border border-(--outline-variant) bg-(--surface-container-low) p-3">
           <div>
-            <div className="mb-1 flex items-center gap-1.5 font-bold text-[var(--tertiary)] text-xs">
+            <div className="mb-1 flex items-center gap-1.5 font-bold text-(--tertiary) text-xs">
               <span className="material-symbols-outlined text-sm">
                 push_pin
               </span>
@@ -400,7 +391,7 @@ export default function ClusterVisualizer({
                 ? "Pinned centroid"
                 : `Pinned query (${selectedNode.studentId})`}
             </div>
-            <p className="font-semibold text-[var(--on-surface)] text-sm">
+            <p className="font-semibold text-(--on-surface) text-sm">
               {selectedNode.title}
             </p>
             {selectedNode.isCentroid && selectedNode.misconception && (
@@ -409,14 +400,15 @@ export default function ClusterVisualizer({
               </p>
             )}
             {!selectedNode.isCentroid && selectedNode.text && (
-              <p className="mt-1 text-[var(--on-surface-variant)] text-xs">
+              <p className="mt-1 text-(--on-surface-variant) text-xs">
                 {selectedNode.text}
               </p>
             )}
           </div>
           <button
+            type="button"
             onClick={() => setSelectedNode(null)}
-            className="shrink-0 text-[var(--on-surface-variant)] hover:text-[var(--on-surface)]"
+            className="shrink-0 text-(--on-surface-variant) hover:text-(--on-surface)"
             aria-label="Close pinned node"
           >
             <span className="material-symbols-outlined text-lg">close</span>
