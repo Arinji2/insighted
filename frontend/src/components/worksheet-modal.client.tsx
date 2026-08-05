@@ -1,6 +1,5 @@
 "use client";
 
-import { CheckCircle, Eye, EyeOff, FileText, Printer, X } from "lucide-react";
 import { useState } from "react";
 
 type RemedialWorksheet = {
@@ -20,60 +19,66 @@ export default function WorksheetModal({
 }) {
   const [showAnswers, setShowAnswers] = useState(false);
 
-  const handlePrint = () => {
-    window.print();
-  };
-
   return (
-    <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto animate-in fade-in duration-200">
-      <div className="bg-white dark:bg-slate-900 w-full max-w-3xl rounded-2xl shadow-2xl border border-slate-200 dark:border-slate-800 overflow-hidden flex flex-col max-h-[90vh]">
-        {/* Header */}
-        <div className="p-6 bg-slate-50 dark:bg-slate-800/50 border-b border-slate-200 dark:border-slate-800 flex justify-between items-center print:bg-white print:border-none">
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm overflow-y-auto">
+      <div className="bg-[var(--surface-container-lowest)] w-full max-w-4xl min-h-[80vh] rounded-2xl shadow-2xl border border-[var(--outline-variant)] flex flex-col relative my-auto overflow-hidden">
+        {/* Modal Header */}
+        <header className="flex items-start justify-between p-6 border-b border-[var(--outline-variant)] bg-[var(--surface-container-low)] sticky top-0 z-10">
           <div>
-            <div className="flex items-center gap-2 text-xs font-semibold text-blue-600 dark:text-blue-400 uppercase tracking-wider mb-1">
-              <FileText className="w-4 h-4" /> Remedial Intervention Practice
+            <div className="flex items-center gap-1.5 text-[var(--tertiary)] mb-1">
+              <span className="material-symbols-outlined fill text-sm">
+                auto_awesome
+              </span>
+              <span className="font-mono-data text-xs font-bold uppercase tracking-wider">
+                AI-Generated Remedial Intervention
+              </span>
             </div>
-            <h2 className="text-2xl font-bold text-slate-900 dark:text-white">
+            <h1 className="font-display text-2xl font-bold text-[var(--on-surface)]">
               {worksheet.topic}
-            </h2>
-            <p className="text-xs text-rose-600 dark:text-rose-400 font-medium mt-1">
+            </h1>
+            <p className="text-xs text-[var(--error)] font-medium flex items-center gap-1 mt-1">
+              <span className="material-symbols-outlined text-sm">warning</span>
               Target Misconception: {worksheet.misconception}
             </p>
           </div>
 
-          <div className="flex items-center gap-2 print:hidden">
+          <div className="flex items-center gap-3">
             <button
               onClick={() => setShowAnswers(!showAnswers)}
-              className="px-3 py-1.5 text-xs font-semibold rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center gap-1.5 transition-colors"
+              className="px-3.5 py-2 text-xs font-mono-data uppercase font-bold rounded-xl border border-[var(--outline-variant)] hover:bg-[var(--surface-variant)] flex items-center gap-1.5 transition-colors"
             >
-              {showAnswers ? (
-                <EyeOff className="w-3.5 h-3.5" />
-              ) : (
-                <Eye className="w-3.5 h-3.5" />
-              )}
+              <span className="material-symbols-outlined text-sm">
+                {showAnswers ? "visibility_off" : "visibility"}
+              </span>
               {showAnswers ? "Hide Solutions" : "Show Solutions"}
             </button>
+
             <button
-              onClick={handlePrint}
-              className="px-3 py-1.5 text-xs font-semibold rounded-lg bg-blue-600 hover:bg-blue-700 text-white flex items-center gap-1.5 transition-colors"
+              onClick={() => window.print()}
+              className="px-3.5 py-2 text-xs font-mono-data uppercase font-bold rounded-xl bg-[var(--primary)] text-white flex items-center gap-1.5 hover:bg-[var(--primary)]/90 transition-colors shadow-sm"
             >
-              <Printer className="w-3.5 h-3.5" /> Print
+              <span className="material-symbols-outlined text-sm">print</span>
+              Print
             </button>
+
             <button
               onClick={onClose}
-              className="p-1.5 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 rounded-lg"
+              className="p-2 text-[var(--on-surface-variant)] hover:text-[var(--on-surface)] rounded-xl"
             >
-              <X className="w-5 h-5" />
+              <span className="material-symbols-outlined">close</span>
             </button>
           </div>
-        </div>
+        </header>
 
-        {/* Content */}
-        <div className="p-6 overflow-y-auto space-y-6 flex-1 print:p-0">
-          <div className="border-b border-slate-100 dark:border-slate-800 pb-4 print:border-slate-300">
-            <p className="text-xs text-slate-500">
-              <strong>Instructions:</strong> Solve the following 5 diagnostic
-              questions. Show complete steps for full credit.
+        {/* Modal Worksheet Content */}
+        <div className="p-8 space-y-8 overflow-y-auto flex-1">
+          <div className="p-4 bg-[var(--surface-container-low)] rounded-xl border border-[var(--outline-variant)] ai-border">
+            <h2 className="font-mono-data text-xs uppercase font-bold text-[var(--on-surface)] mb-1">
+              Instructions
+            </h2>
+            <p className="text-xs text-[var(--on-surface-variant)]">
+              Solve the following 5 diagnostic practice questions. Show complete
+              step-by-step working.
             </p>
           </div>
 
@@ -81,19 +86,36 @@ export default function WorksheetModal({
             {worksheet.questions.map((q, idx) => (
               <div
                 key={idx}
-                className="p-4 bg-slate-50 dark:bg-slate-800/30 rounded-xl border border-slate-100 dark:border-slate-800/80 print:bg-white print:border-slate-300"
+                className="p-5 bg-[var(--surface-container-lowest)] rounded-xl border border-[var(--outline-variant)] flex flex-col gap-3"
               >
-                <p className="font-semibold text-slate-900 dark:text-white text-base mb-2">
-                  Q{idx + 1}. {q}
-                </p>
-                <div className="h-16 border-b border-dashed border-slate-200 dark:border-slate-700 print:h-24"></div>
+                <div className="flex gap-3">
+                  <span className="font-mono-data text-lg font-bold text-[var(--outline)]">
+                    Q{idx + 1}.
+                  </span>
+                  <div className="flex-1">
+                    <p className="font-mono-data text-base font-semibold text-[var(--on-surface)]">
+                      {q}
+                    </p>
+                  </div>
+                </div>
+
+                {!showAnswers && (
+                  <div className="h-28 border-2 border-dashed border-[var(--outline-variant)] rounded-xl p-4 flex items-center justify-center text-xs italic text-[var(--outline)] bg-[var(--surface-container-low)]/50">
+                    Show step-by-step working here...
+                  </div>
+                )}
 
                 {showAnswers && (
-                  <div className="mt-3 p-3 bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-900/50 rounded-lg text-xs text-emerald-900 dark:text-emerald-200 animate-in fade-in duration-150">
-                    <strong className="flex items-center gap-1 mb-1 text-emerald-700 dark:text-emerald-400 font-bold">
-                      <CheckCircle className="w-3.5 h-3.5" /> Solution / Key:
-                    </strong>
-                    {worksheet.answers[idx]}
+                  <div className="p-4 bg-[var(--secondary-container)]/20 border-l-4 border-[var(--secondary)] rounded-xl text-xs space-y-1">
+                    <div className="font-mono-data text-xs font-bold text-[var(--secondary)] flex items-center gap-1 mb-1">
+                      <span className="material-symbols-outlined text-sm fill">
+                        check_circle
+                      </span>
+                      Step-by-Step Solution Key
+                    </div>
+                    <p className="text-[var(--on-surface)] leading-relaxed">
+                      {worksheet.answers[idx]}
+                    </p>
                   </div>
                 )}
               </div>
