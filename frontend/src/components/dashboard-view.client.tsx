@@ -370,7 +370,7 @@ export default function DashboardView({ data }: { data: DashboardData }) {
 
                   <div className="my-3 flex items-center justify-between">
                     <div className="flex flex-col items-center">
-                      <div className="mb-1 flex h-9 w-9 items-center justify-center rounded-full bg-(--primary-container) font-bold font-mono-data text-(--on-primary-container) text-xs">
+                      <div className="mb-1 flex aspect-square items-center justify-center rounded-full bg-(--primary-container) p-1 font-bold font-mono-data text-(--on-primary-container) text-xs">
                         {pairing.mentor_student_id}
                       </div>
                       <span className="font-mono-data text-(--on-surface-variant) text-[10px] uppercase">
@@ -383,7 +383,7 @@ export default function DashboardView({ data }: { data: DashboardData }) {
                     </span>
 
                     <div className="flex flex-col items-center">
-                      <div className="mb-1 flex h-9 w-9 items-center justify-center rounded-full bg-(--error-container) font-bold font-mono-data text-(--on-error-container) text-xs">
+                      <div className="mb-1 flex aspect-square items-center justify-center rounded-full bg-(--error-container) p-1 font-bold font-mono-data text-(--on-error-container) text-xs">
                         {pairing.struggling_student_id}
                       </div>
                       <span className="font-mono-data text-(--on-surface-variant) text-[10px] uppercase">
