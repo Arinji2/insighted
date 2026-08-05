@@ -25,7 +25,7 @@ def ground_clusters(clusters: list[Cluster], top_k: int = 3) -> list[GroundedClu
 
     raw_concepts = load_ncert_concepts()
     
-    # Filter concepts that have valid non-empty embeddings
+    
     valid_concepts = [c for c in raw_concepts if c.get("embedding") and len(c["embedding"]) > 0]
     
     if not valid_concepts:

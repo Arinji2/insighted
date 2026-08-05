@@ -1,59 +1,37 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider.client";
-import { ThemeToggle } from "@/components/theme-toggle.client";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+import Sidebar from "@/components/sidebar.client";
 
 export const metadata: Metadata = {
-  title: "InsightED | AI Classroom Assistant",
-  description: "Semantic doubt clustering and NCERT grounding.",
+  title: "InsightED | Classroom Intelligence Platform",
+  description:
+    "Semantic Doubt Clustering & NCERT Grounding for Bharat Classrooms",
 };
 
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html
-      lang="en"
-      suppressHydrationWarning
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">
+    <html lang="en" suppressHydrationWarning className="h-full">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin=""
+        />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+          rel="stylesheet"
+        />
+      </head>
+      <body className="h-full antialiased overflow-x-hidden flex flex-col md:flex-row">
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
-          <header className="flex items-center justify-between px-6 py-4 border-b border-slate-200 dark:border-slate-800 bg-white/50 dark:bg-slate-950/50 backdrop-blur-sm sticky top-0 z-50">
-            <div className="flex items-center gap-2">
-              <div className="bg-blue-600 text-white p-1.5 rounded-lg">
-                <svg
-                  className="w-5 h-5"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"
-                  />
-                </svg>
-              </div>
-              <h1 className="text-xl font-bold tracking-tight text-slate-900 dark:text-white">
-                InsightED
-              </h1>
-            </div>
-            <ThemeToggle />
-          </header>
-          <main className="flex-1 flex flex-col">{children}</main>
+          <Sidebar />
+          <main className="flex-1 md:ml-64 min-h-screen flex flex-col bg-[var(--bg-surface)]">
+            {children}
+          </main>
         </ThemeProvider>
       </body>
     </html>
