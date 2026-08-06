@@ -374,9 +374,9 @@ export default function DashboardView({ data }: { data: DashboardData }) {
             </div>
 
             <div className="flex flex-col divide-y divide-(--outline-variant)">
-              {data.peer_pairings.map((pairing) => (
+              {data.peer_pairings.map((pairing, i) => (
                 <div
-                  key={`${pairing.mentor_student_id}-${pairing.struggling_student_id}`}
+                  key={`${i}-${pairing.mentor_student_id}-${pairing.struggling_student_id}`}
                   className="p-4 transition-colors hover:bg-(--surface-container-low)/50"
                 >
                   <div className="mb-2 flex items-center justify-between">
