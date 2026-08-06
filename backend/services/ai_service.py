@@ -28,7 +28,7 @@ def execute_with_fallback(call_fn, max_retries=5):
         client = genai.Client()
         return call_fn(client)
         
-    last_err = None
+    last_err: Exception | None = None
     for attempt in range(max_retries):
         key = random.choice(API_KEYS)
         client = genai.Client(api_key=key)
@@ -43,10 +43,12 @@ def execute_with_fallback(call_fn, max_retries=5):
                 time.sleep(sleep_time)
                 continue
             else:
-                
                 raise e
+
     logger.error("Max retries exceeded for LLM call.")
-    raise last_err
+    if last_err is not None:
+        raise last_err
+    raise RuntimeError("Max retries exceeded for LLM call.")
 
 
 def generate_embeddings_for_doubts(doubts: list[MetadataDoubt]) -> list[EmbeddedDoubt]:
@@ -55,7 +57,6 @@ def generate_embeddings_for_doubts(doubts: list[MetadataDoubt]) -> list[Embedded
 
     embedded_doubts = []
     logger.info(f"🚀 Generating embeddings for {len(doubts)} doubts using Batch mode...")
-    
     
     contents_to_embed = []
     for d in doubts:
@@ -83,16 +84,17 @@ def generate_embeddings_for_doubts(doubts: list[MetadataDoubt]) -> list[Embedded
             
         try:
             response = execute_with_fallback(_embed_call)
-            for doubt, embedding_obj in zip(chunk_doubts, response.embeddings):
-                if embedding_obj.values:
-                    embedded_doubts.append(
-                        EmbeddedDoubt(
-                            id=doubt.id,
-                            text=doubt.text,
-                            metadata=doubt,
-                            embedding=embedding_obj.values
+            if response and response.embeddings:
+                for doubt, embedding_obj in zip(chunk_doubts, response.embeddings):
+                    if embedding_obj.values:
+                        embedded_doubts.append(
+                            EmbeddedDoubt(
+                                id=doubt.id,
+                                text=doubt.text,
+                                metadata=doubt,
+                                embedding=embedding_obj.values
+                            )
                         )
-                    )
         except Exception as e:
             logger.error(f"Error generating embeddings for batch {i}: {e}")
             
