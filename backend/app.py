@@ -1,9 +1,11 @@
+
 from fastapi import FastAPI
 from dotenv import load_dotenv
 from fastapi.middleware.cors import CORSMiddleware
-from routers.pipeline import router as pipeline_router
 
 load_dotenv()
+
+from routers.pipeline import router as pipeline_router
 
 app = FastAPI(title="InsightED API", version="MVP v1.0")
 

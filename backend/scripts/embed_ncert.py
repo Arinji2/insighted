@@ -48,11 +48,11 @@ def main():
     skipped_count = 0
 
     try:
-        # 3. Iterate and Embed
+        
         for i, concept in enumerate(concepts):
             concept_id = concept.get("id", f"UNKNOWN_{i}")
             
-            # Skip if already embedded
+        
             if concept.get("embedding") and len(concept["embedding"]) > 0:
                 skipped_count += 1
                 continue
@@ -61,25 +61,24 @@ def main():
             
             text_to_embed = build_concept_text(concept)
             
-            # 4. Call Gemini Embedding 2
+            
             response = client.models.embed_content(
                 model='gemini-embedding-2', 
                 contents=text_to_embed,
                 config=types.EmbedContentConfig(
                     output_dimensionality=768,
-                    # task_type "RETRIEVAL_DOCUMENT" tells the model this is the knowledge base being searched
+                    
                     task_type="RETRIEVAL_DOCUMENT" 
                 )
             )
             
             if response.embeddings and len(response.embeddings) > 0:
-                # Store the vector in the dict
                 concept["embedding"] = response.embeddings[0].values
                 updated_count += 1
             else:
                 print(f"⚠️ Warning: No embedding returned for {concept_id}")
 
-            # 5. Brief sleep to avoid API rate limits (adjust if you have a paid tier)
+            
             time.sleep(0.5)
 
     except KeyboardInterrupt:
@@ -88,7 +87,7 @@ def main():
         print(f"\n❌ Error occurred during embedding: {e}")
         print("Saving progress before exiting...")
 
-    # 6. Save back to concepts.json
+    
     with open(CONCEPTS_FILE, "w", encoding="utf-8") as f:
         json.dump(concepts, f, indent=2)
 

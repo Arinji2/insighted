@@ -7,7 +7,7 @@ from models.schemas import EmbeddedDoubt, Cluster
 def semantic_clustering(
     doubts: list[EmbeddedDoubt], 
     min_cluster_size: int = 2,
-    cluster_selection_epsilon: float = 0.55  
+    cluster_selection_epsilon: float = 0.25  
 ) -> list[Cluster]:
     """
     Groups EmbeddedDoubts into fine-grained conceptual clusters using HDBSCAN.
@@ -28,13 +28,12 @@ def semantic_clustering(
             min_samples=1,
             metric='euclidean',
             cluster_selection_epsilon=cluster_selection_epsilon,
-            allow_single_cluster=True
+            allow_single_cluster=False 
         )
         labels = clusterer.fit_predict(normalized_embeddings)
 
     clusters_dict = {}
     for doubt, label in zip(doubts, labels):
-        # Group noise/outliers into individual distinct clusters or by label
         key = label if label != -1 else f"outlier-{doubt.id}"
         if key not in clusters_dict:
             clusters_dict[key] = []

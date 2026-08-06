@@ -50,7 +50,7 @@ def trace_prerequisites(grounded_clusters: list[GroundedCluster]) -> list[Insigh
 
     client = genai.Client()
 
-    # Build the prompt payload from grounded clusters
+    
     payload = []
     for gc in grounded_clusters:
         cluster_data = {
@@ -78,13 +78,13 @@ def trace_prerequisites(grounded_clusters: list[GroundedCluster]) -> list[Insigh
     )
 
     response = client.models.generate_content(
-        model='gemini-3.6-flash',
+        model='gemini-flash-lite-latest',
         contents=user_prompt,
         config=types.GenerateContentConfig(
             system_instruction=SYSTEM_INSTRUCTION,
             temperature=0.2,
             max_output_tokens=8192,
-            # Force structured JSON output from Gemini
+            
             response_mime_type="application/json",
         ),
     )
@@ -97,19 +97,19 @@ def trace_prerequisites(grounded_clusters: list[GroundedCluster]) -> list[Insigh
 
     results = []
     for item in items:
-        # Coerce confidence to float
+        
         try:
             item["confidence"] = float(item.get("confidence", 0.5))
         except (ValueError, TypeError):
             item["confidence"] = 0.5
 
-        # Ensure list fields are always lists
+        
         if not isinstance(item.get("diagnostic_questions"), list):
             item["diagnostic_questions"] = []
         if not isinstance(item.get("revision_plan"), list):
             item["revision_plan"] = []
 
-        # root_cause_prerequisite can be null/None — that's valid
+       
         if item.get("root_cause_prerequisite") == "null":
             item["root_cause_prerequisite"] = None
 
