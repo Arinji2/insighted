@@ -2,7 +2,6 @@ import jsPDF from "jspdf";
 import autoTable from "jspdf-autotable";
 
 export function generatePDFReport(data: any) {
-  // Initialize A4 PDF
   const doc = new jsPDF({
     orientation: "portrait",
     unit: "mm",
@@ -12,7 +11,6 @@ export function generatePDFReport(data: any) {
   const pageWidth = doc.internal.pageSize.getWidth();
   let currentY = 15;
 
-  // --- 1. HEADER SECTION ---
   doc.setFillColor(37, 99, 235); // Primary Blue
   doc.rect(0, 0, pageWidth, 25, "F");
 
@@ -27,7 +25,6 @@ export function generatePDFReport(data: any) {
 
   currentY = 35;
 
-  // --- 2. SUMMARY METRICS CARDS ---
   doc.setTextColor(30, 41, 59); // Dark slate
   doc.setFontSize(14);
   doc.setFont("helvetica", "bold");
@@ -51,17 +48,14 @@ export function generatePDFReport(data: any) {
   metrics.forEach((metric, index) => {
     const x = 14 + (cardWidth + 4.5) * index;
 
-    // Draw Card Background
     doc.setDrawColor(203, 213, 225);
     doc.setFillColor(248, 250, 252);
     doc.roundedRect(x, cardY, cardWidth, cardHeight, 2, 2, "FD");
 
-    // Draw Label
     doc.setFontSize(9);
     doc.setTextColor(100, 116, 139);
     doc.text(metric.label, x + cardWidth / 2, cardY + 7, { align: "center" });
 
-    // Draw Value
     doc.setFontSize(16);
     doc.setTextColor(15, 23, 42);
     doc.setFont("helvetica", "bold");
@@ -70,7 +64,6 @@ export function generatePDFReport(data: any) {
 
   currentY = cardY + cardHeight + 15;
 
-  // --- 3. DISTRIBUTION BAR CHART ---
   doc.setFontSize(14);
   doc.setFont("helvetica", "bold");
   doc.text("Doubt Distribution by Topic", 14, currentY);
@@ -85,7 +78,6 @@ export function generatePDFReport(data: any) {
       const barY = currentY + i * 12;
       const barWidth = (item.count / maxCount) * maxBarWidth;
 
-      // Label
       doc.setFontSize(10);
       doc.setFont("helvetica", "normal");
       doc.setTextColor(51, 65, 85);
@@ -95,11 +87,9 @@ export function generatePDFReport(data: any) {
           : item.chapter;
       doc.text(truncatedLabel, 14, barY + 4);
 
-      // Bar
       doc.setFillColor(59, 130, 246); // Blue bar
       doc.rect(90, barY - 1, barWidth, 6, "F");
 
-      // Number
       doc.setFontSize(9);
       doc.setFont("helvetica", "bold");
       doc.text(String(item.count), 90 + barWidth + 3, barY + 4);
@@ -108,7 +98,6 @@ export function generatePDFReport(data: any) {
     currentY += chapters.length * 12 + 15;
   }
 
-  // --- 4. PEDAGOGICAL INSIGHTS TABLE ---
   doc.setFontSize(14);
   doc.setFont("helvetica", "bold");
   doc.setTextColor(30, 41, 59);
@@ -134,8 +123,6 @@ export function generatePDFReport(data: any) {
   // @ts-expect-error - jspdf-autotable adds lastAutoTable to doc
   currentY = doc.lastAutoTable.finalY + 15;
 
-  // --- 5. PEER MENTORSHIP MATRIX TABLE ---
-  // Check if we need a new page for the next section
   if (currentY > 250) {
     doc.addPage();
     currentY = 20;
@@ -169,6 +156,5 @@ export function generatePDFReport(data: any) {
     margin: { left: 14, right: 14 },
   });
 
-  // Save the document
   doc.save("InsightED_Classroom_Intelligence_Report.pdf");
 }

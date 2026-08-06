@@ -1,7 +1,7 @@
 "use client";
 
 type ConfidenceGaugeProps = {
-  value: number; // 0 to 1
+  value: number;
   size?: number;
   label?: string;
 };

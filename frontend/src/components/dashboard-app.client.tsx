@@ -45,14 +45,13 @@ export default function DashboardApp() {
       const decoder = new TextDecoder();
       let buffer = "";
 
-      // Stream processor
       while (true) {
         const { done, value } = await reader.read();
         if (done) break;
 
         buffer += decoder.decode(value, { stream: true });
         const parts = buffer.split("\n\n");
-        buffer = parts.pop() || ""; // Keep the last incomplete chunk in the buffer
+        buffer = parts.pop() || "";
 
         for (const part of parts) {
           if (part.startsWith("data: ")) {
@@ -62,12 +61,20 @@ export default function DashboardApp() {
             if (data.error) throw new Error(data.error);
 
             if (data.result) {
-              setDashboardData(data.result);
-              setAppState("RESULTS");
+              setPipelineState((prev) => ({
+                ...prev,
+                stage: 7,
+                message: "Finalizing Dashboard & Generating Matrix...",
+              }));
+
+              setTimeout(() => {
+                setDashboardData(data.result);
+                setAppState("RESULTS");
+              }, 1200);
             } else {
               setPipelineState((prev) => {
                 const newPeeks = data.sneak_peek
-                  ? [data.sneak_peek, ...prev.sneakPeeks].slice(0, 3) // Keep latest 3 insights
+                  ? [data.sneak_peek, ...prev.sneakPeeks].slice(0, 3)
                   : prev.sneakPeeks;
                 return {
                   stage: data.stage,
@@ -102,7 +109,7 @@ export default function DashboardApp() {
 
       {appState === "RESULTS" && dashboardData && (
         <div className="w-full space-y-6">
-          <div className="flex justify-end">
+          <div className="fade-in flex animate-in justify-end duration-700">
             <button
               type="button"
               onClick={handleReset}
@@ -119,7 +126,7 @@ export default function DashboardApp() {
       )}
 
       {appState === "ERROR" && (
-        <div className="my-auto w-full max-w-lg rounded-2xl border border-(--error)/40 bg-(--error-container)/20 p-8 text-center">
+        <div className="zoom-in-95 my-auto w-full max-w-lg animate-in rounded-2xl border border-(--error)/40 bg-(--error-container)/20 p-8 text-center">
           <span className="material-symbols-outlined mb-2 text-(--error) text-4xl">
             warning
           </span>

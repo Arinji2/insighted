@@ -125,7 +125,6 @@ export default function DashboardView({ data }: { data: DashboardData }) {
   const handleExportPDF = async () => {
     setIsExportingPDF(true);
     try {
-      // Small timeout allows UI to show loading state before thread blocks for generation
       setTimeout(() => {
         generatePDFReport(data);
         setIsExportingPDF(false);
