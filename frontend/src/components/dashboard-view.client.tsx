@@ -4,6 +4,9 @@ import { useState } from "react";
 import { generateWorksheetAction } from "@/actions/pipeline.action";
 import { generatePDFReport } from "@/utils/pdf-generator";
 import ClusterVisualizer from "./cluster-visualizer.client";
+import ConfidenceGauge from "./confidence-gauge.client";
+import MentorshipNetwork from "./mentorship-network.client";
+import PrerequisiteFlow from "./prerequisite-flow.client";
 import WorksheetModal from "./worksheet-modal.client";
 
 type Insight = {
@@ -46,9 +49,14 @@ export default function DashboardView({ data }: { data: DashboardData }) {
     setLoadingClusterId(insight.cluster_id);
     try {
       const worksheet = await generateWorksheetAction(insight);
+      if (!worksheet || !worksheet.questions?.length) {
+        throw new Error("Worksheet generation returned no questions.");
+      }
       setActiveWorksheet(worksheet);
-    } catch {
-      alert("Failed to generate worksheet.");
+    } catch (err) {
+      alert(
+        err instanceof Error ? err.message : "Failed to generate worksheet.",
+      );
     } finally {
       setLoadingClusterId(null);
     }
@@ -172,7 +180,6 @@ export default function DashboardView({ data }: { data: DashboardData }) {
           </button>
         </div>
       </div>
-
       {/* Top Metrics Cards Grid */}
       <div className="grid grid-cols-1 gap-4 md:grid-cols-4">
         <div className="flex flex-col justify-between rounded-2xl border border-(--outline-variant) bg-(--surface-container-lowest) p-5 shadow-sm">
@@ -223,25 +230,23 @@ export default function DashboardView({ data }: { data: DashboardData }) {
           </div>
         </div>
 
-        <div className="ai-border flex flex-col justify-between rounded-2xl border border-(--outline-variant) bg-(--surface-container-lowest) p-5 shadow-sm">
-          <div className="flex items-start justify-between">
+        <div className="ai-border flex items-center justify-between rounded-2xl border border-(--outline-variant) bg-(--surface-container-lowest) p-5 shadow-sm">
+          <div className="flex flex-col justify-between self-stretch">
             <span className="flex items-center gap-1 font-mono-data text-(--tertiary) text-xs uppercase tracking-wider">
               <span className="material-symbols-outlined text-sm">
                 auto_awesome
               </span>{" "}
               AI Confidence
             </span>
-          </div>
-          <div className="mt-2">
-            <span className="font-bold font-mono-data text-(--on-surface) text-3xl">
+            <span className="mt-2 font-bold font-mono-data text-(--on-surface) text-3xl">
               {(data.summary.average_confidence * 100).toFixed(0)}%
             </span>
           </div>
+          <ConfidenceGauge value={data.summary.average_confidence} size={52} />
         </div>
       </div>
-
+      <PrerequisiteFlow insights={data.insights} />
       <ClusterVisualizer insights={data.insights} />
-
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
         {/* Pedagogical Insights Column */}
         <div className="flex flex-col gap-6 lg:col-span-8">
@@ -249,10 +254,11 @@ export default function DashboardView({ data }: { data: DashboardData }) {
             Pedagogical Insights
           </h3>
 
-          {data.insights.map((insight) => (
+          {data.insights.map((insight, idx) => (
             <div
               key={insight.cluster_id}
-              className="ai-accent-bar flex flex-col gap-4 rounded-2xl border border-(--outline-variant) bg-(--surface-container-lowest) p-6 pl-8 shadow-sm"
+              className="insight-card-enter ai-accent-bar flex flex-col gap-4 rounded-2xl border border-(--outline-variant) bg-(--surface-container-lowest) p-6 pl-8 shadow-sm"
+              style={{ animationDelay: `${idx * 90}ms` }}
             >
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex items-center gap-2">
@@ -265,6 +271,18 @@ export default function DashboardView({ data }: { data: DashboardData }) {
                     </span>{" "}
                     Bharat Multilingual
                   </span>
+                </div>
+
+                <div className="flex items-center gap-3">
+                  {insight.root_cause_prerequisite && (
+                    <span className="flex items-center gap-1 rounded-lg border border-amber-500/20 bg-amber-500/10 px-2.5 py-1 font-bold font-mono-data text-amber-600 text-xs">
+                      <span className="material-symbols-outlined text-sm">
+                        history_edu
+                      </span>{" "}
+                      Gap: {insight.root_cause_prerequisite}
+                    </span>
+                  )}
+                  <ConfidenceGauge value={insight.confidence} size={40} />
                 </div>
 
                 {insight.root_cause_prerequisite && (
@@ -341,12 +359,12 @@ export default function DashboardView({ data }: { data: DashboardData }) {
             </div>
           ))}
         </div>
-
-        {/* Peer Mentorship Matrix Column */}
         <div className="flex flex-col gap-6 lg:col-span-4">
           <h3 className="border-(--outline-variant) border-b pb-3 font-bold font-display text-(--on-surface) text-xl">
             Peer Mentorship Matrix
           </h3>
+
+          <MentorshipNetwork pairings={data.peer_pairings} />
 
           <div className="overflow-hidden rounded-2xl border border-(--outline-variant) bg-(--surface-container-lowest) shadow-sm">
             <div className="border-(--outline-variant) border-b bg-(--surface-container-low) p-4">
@@ -405,8 +423,8 @@ export default function DashboardView({ data }: { data: DashboardData }) {
             </div>
           </div>
         </div>
+        ;
       </div>
-
       {activeWorksheet && (
         <WorksheetModal
           worksheet={activeWorksheet as any}

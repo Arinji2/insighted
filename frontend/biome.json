@@ -23,6 +23,9 @@
     "enabled": true,
 
     "rules": {
+      "a11y": {
+        "noSvgWithoutTitle": "off"
+      },
       "nursery": {
         "useSortedClasses": {
           "level": "error",

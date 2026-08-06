@@ -19,24 +19,28 @@ export default function WorksheetModal({
 }) {
   const [showAnswers, setShowAnswers] = useState(false);
 
+  if (!worksheet || !worksheet.questions || !worksheet.answers) {
+    return null;
+  }
+
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm overflow-y-auto">
-      <div className="bg-[var(--surface-container-lowest)] w-full max-w-4xl min-h-[80vh] rounded-2xl shadow-2xl border border-[var(--outline-variant)] flex flex-col relative my-auto overflow-hidden">
+    <div className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-slate-950/60 p-4 backdrop-blur-sm">
+      <div className="relative my-auto flex min-h-[80vh] w-full max-w-4xl flex-col overflow-hidden rounded-2xl border border-[var(--outline-variant)] bg-[var(--surface-container-lowest)] shadow-2xl">
         {/* Modal Header */}
-        <header className="flex items-start justify-between p-6 border-b border-[var(--outline-variant)] bg-[var(--surface-container-low)] sticky top-0 z-10">
+        <header className="sticky top-0 z-10 flex items-start justify-between border-[var(--outline-variant)] border-b bg-[var(--surface-container-low)] p-6">
           <div>
-            <div className="flex items-center gap-1.5 text-[var(--tertiary)] mb-1">
+            <div className="mb-1 flex items-center gap-1.5 text-[var(--tertiary)]">
               <span className="material-symbols-outlined fill text-sm">
                 auto_awesome
               </span>
-              <span className="font-mono-data text-xs font-bold uppercase tracking-wider">
+              <span className="font-bold font-mono-data text-xs uppercase tracking-wider">
                 AI-Generated Remedial Intervention
               </span>
             </div>
-            <h1 className="font-display text-2xl font-bold text-[var(--on-surface)]">
+            <h1 className="font-bold font-display text-2xl text-[var(--on-surface)]">
               {worksheet.topic}
             </h1>
-            <p className="text-xs text-[var(--error)] font-medium flex items-center gap-1 mt-1">
+            <p className="mt-1 flex items-center gap-1 font-medium text-[var(--error)] text-xs">
               <span className="material-symbols-outlined text-sm">warning</span>
               Target Misconception: {worksheet.misconception}
             </p>
@@ -45,7 +49,7 @@ export default function WorksheetModal({
           <div className="flex items-center gap-3">
             <button
               onClick={() => setShowAnswers(!showAnswers)}
-              className="px-3.5 py-2 text-xs font-mono-data uppercase font-bold rounded-xl border border-[var(--outline-variant)] hover:bg-[var(--surface-variant)] flex items-center gap-1.5 transition-colors"
+              className="flex items-center gap-1.5 rounded-xl border border-[var(--outline-variant)] px-3.5 py-2 font-bold font-mono-data text-xs uppercase transition-colors hover:bg-[var(--surface-variant)]"
             >
               <span className="material-symbols-outlined text-sm">
                 {showAnswers ? "visibility_off" : "visibility"}
@@ -55,7 +59,7 @@ export default function WorksheetModal({
 
             <button
               onClick={() => window.print()}
-              className="px-3.5 py-2 text-xs font-mono-data uppercase font-bold rounded-xl bg-[var(--primary)] text-white flex items-center gap-1.5 hover:bg-[var(--primary)]/90 transition-colors shadow-sm"
+              className="flex items-center gap-1.5 rounded-xl bg-[var(--primary)] px-3.5 py-2 font-bold font-mono-data text-white text-xs uppercase shadow-sm transition-colors hover:bg-[var(--primary)]/90"
             >
               <span className="material-symbols-outlined text-sm">print</span>
               Print
@@ -63,7 +67,7 @@ export default function WorksheetModal({
 
             <button
               onClick={onClose}
-              className="p-2 text-[var(--on-surface-variant)] hover:text-[var(--on-surface)] rounded-xl"
+              className="rounded-xl p-2 text-[var(--on-surface-variant)] hover:text-[var(--on-surface)]"
             >
               <span className="material-symbols-outlined">close</span>
             </button>
@@ -71,12 +75,12 @@ export default function WorksheetModal({
         </header>
 
         {/* Modal Worksheet Content */}
-        <div className="p-8 space-y-8 overflow-y-auto flex-1">
-          <div className="p-4 bg-[var(--surface-container-low)] rounded-xl border border-[var(--outline-variant)] ai-border">
-            <h2 className="font-mono-data text-xs uppercase font-bold text-[var(--on-surface)] mb-1">
+        <div className="flex-1 space-y-8 overflow-y-auto p-8">
+          <div className="ai-border rounded-xl border border-[var(--outline-variant)] bg-[var(--surface-container-low)] p-4">
+            <h2 className="mb-1 font-bold font-mono-data text-[var(--on-surface)] text-xs uppercase">
               Instructions
             </h2>
-            <p className="text-xs text-[var(--on-surface-variant)]">
+            <p className="text-[var(--on-surface-variant)] text-xs">
               Solve the following 5 diagnostic practice questions. Show complete
               step-by-step working.
             </p>
@@ -86,29 +90,29 @@ export default function WorksheetModal({
             {worksheet.questions.map((q, idx) => (
               <div
                 key={idx}
-                className="p-5 bg-[var(--surface-container-lowest)] rounded-xl border border-[var(--outline-variant)] flex flex-col gap-3"
+                className="flex flex-col gap-3 rounded-xl border border-[var(--outline-variant)] bg-[var(--surface-container-lowest)] p-5"
               >
                 <div className="flex gap-3">
-                  <span className="font-mono-data text-lg font-bold text-[var(--outline)]">
+                  <span className="font-bold font-mono-data text-[var(--outline)] text-lg">
                     Q{idx + 1}.
                   </span>
                   <div className="flex-1">
-                    <p className="font-mono-data text-base font-semibold text-[var(--on-surface)]">
+                    <p className="font-mono-data font-semibold text-[var(--on-surface)] text-base">
                       {q}
                     </p>
                   </div>
                 </div>
 
                 {!showAnswers && (
-                  <div className="h-28 border-2 border-dashed border-[var(--outline-variant)] rounded-xl p-4 flex items-center justify-center text-xs italic text-[var(--outline)] bg-[var(--surface-container-low)]/50">
+                  <div className="flex h-28 items-center justify-center rounded-xl border-2 border-[var(--outline-variant)] border-dashed bg-[var(--surface-container-low)]/50 p-4 text-[var(--outline)] text-xs italic">
                     Show step-by-step working here...
                   </div>
                 )}
 
                 {showAnswers && (
-                  <div className="p-4 bg-[var(--secondary-container)]/20 border-l-4 border-[var(--secondary)] rounded-xl text-xs space-y-1">
-                    <div className="font-mono-data text-xs font-bold text-[var(--secondary)] flex items-center gap-1 mb-1">
-                      <span className="material-symbols-outlined text-sm fill">
+                  <div className="space-y-1 rounded-xl border-[var(--secondary)] border-l-4 bg-[var(--secondary-container)]/20 p-4 text-xs">
+                    <div className="mb-1 flex items-center gap-1 font-bold font-mono-data text-[var(--secondary)] text-xs">
+                      <span className="material-symbols-outlined fill text-sm">
                         check_circle
                       </span>
                       Step-by-Step Solution Key

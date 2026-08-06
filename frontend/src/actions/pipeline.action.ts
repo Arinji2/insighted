@@ -35,5 +35,9 @@ export async function generateWorksheetAction(insight: any) {
     throw new Error(errorText || "Failed to generate worksheet");
   }
 
-  return await response.json();
+  const data = await response.json();
+  if (!data || !data.questions) {
+    throw new Error("Backend returned an incomplete worksheet.");
+  }
+  return data;
 }
